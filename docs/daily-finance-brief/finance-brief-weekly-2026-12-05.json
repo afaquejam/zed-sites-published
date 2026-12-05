@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T09:30:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The **S&P 500** ended the week flat at 7,297 and the Nasdaq edged up **0.2%** to 24,187, after Friday's chip rout wiped out early-week gains.",
+          "why": "Friday's 1.5% S&P drop, led by AI and chip stocks, cancelled out the gains from earlier in the week.",
+          "sourceName": "AP via Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "Chips took the hit: the Philadelphia Semiconductor Index plunged **6.4%** Friday as Nvidia sank **7.8%** on news it will delay its quarterly filing.",
+          "why": "The delay and a report that OpenAI revenue ran nearly 20% below target revived doubts about AI spending.",
+          "sourceName": "Futu News",
+          "sourceUrl": "https://news.futunn.com/en/post/1006557841/us-stocks-close-ai-trading-hit-again-chip-stocks-plunge"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "November payrolls fell by **6,000** against forecasts of about 90,000, yet markets still see a Fed rate hike on December 9 as nearly certain.",
+          "why": "The weak report mostly cut bets on more hikes in 2027 rather than on next week's move.",
+          "sourceName": "Morningstar",
+          "sourceUrl": "https://www.morningstar.com/economy/novembers-weak-jobs-report-seen-slowing-2027-rate-hikes"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Emerging markets held a small weekly gain, with the iShares MSCI EM ETF up **1.8%** to $59.13, though the index fell about **2%** on Friday.",
+          "why": "New doubts about AI spending on Friday reversed a push higher early in the week.",
+          "sourceName": "Emergent",
+          "sourceUrl": "https://emergent.sh/news/emerging-market-stocks-slide-ai-doubts-grow"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Nifty 50** recovered from three down days to finish the week up **0.4%** at 25,699, as banks rallied after the RBI raised rates.",
+          "why": "The RBI raised the repo rate 50 basis points to 6% to fight inflation, which helps bank lending margins.",
+          "sourceName": "The Tribune",
+          "sourceUrl": "https://www.tribuneindia.com/news/amol-athawale/sensex-nifty-end-volatile-week-with-modest-gains-as-profit-booking-caps-rally"
+        },
+        {
+          "emoji": "🔄",
+          "detail": "The US **Russell 2000** rose **0.8%** on the week to 2,772.90, beating the flat S&P 500 and slipping only 0.2% in Friday's selloff.",
+          "why": "Smaller companies with little AI exposure avoided most of the chip rout that hit the big indices.",
+          "sourceName": "AP via Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** crashed from about $61,000 on Monday to near **$43,000** by Saturday, its lowest level since January 2024.",
+          "why": "A US government warning about AI-driven code-breaking set off quantum fears and about $3.8 billion in forced liquidations.",
+          "sourceName": "The Crypto Times",
+          "sourceUrl": "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/"
+        },
+        {
+          "emoji": "💎",
+          "detail": "**Ether** fell below $1,500 and then $1,300, dropping as much as **19%** in a day as the selloff deepened.",
+          "why": "Close to $780 million in leveraged ETH bets were wiped out as the quantum scare spread from bitcoin.",
+          "sourceName": "The Crypto Times",
+          "sourceUrl": "https://www.cryptotimes.io/2026/12/05/ethereum-price-crashes-19-below-1300-as-eth-liquidations-reach-780m/"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** lost about a fifth of its value this week, falling below $60 and touching **$52.10**, its lowest since November 2023.",
+          "why": "Liquidations swept the whole market and spread into Solana's DeFi lending, forcing more selling.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/solana-crash-liquidations-solana-price-below-60-dollars"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "Spot **gold** posted a second straight weekly gain, rising about **3.5%** to near $3,770 an ounce.",
+          "why": "Weak jobs data pulled down Treasury yields and eased worries that the Fed keeps raising rates beyond December.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Doubts about AI hit risk assets: Nvidia's delayed filing and weak OpenAI revenue sank chips and EM, a quantum-cryptography scare crashed crypto, and a weak jobs report pulled yields down, lifting gold."
+}
