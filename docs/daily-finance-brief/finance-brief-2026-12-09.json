@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T10:30:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📈",
+          "detail": "The **S&P 500** rose 0.48% to 7,257.08 on Tuesday and the Nasdaq gained 0.84%, ending a two-day selloff hours before the Fed's decision.",
+          "why": "Buyers stepped back into beaten-down tech shares after Monday's slide, while trading stayed cautious ahead of Wednesday's expected rate hike.",
+          "sourceName": "Reuters via Free Malaysia Today",
+          "sourceUrl": "https://www.freemalaysiatoday.com/category/business/2026/12/09/wall-street-indexes-advance-as-tech-rebounds-ahead-of-fed-decision"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "**Nvidia** swung between small gains and losses on Tuesday after losing more than **16%** over the previous four sessions.",
+          "why": "The selling paused, but its delayed quarterly filing and the review of Taiwan chip shipments are still unresolved.",
+          "sourceName": "Reuters via Investing.com",
+          "sourceUrl": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "The Fed announces its decision at 2 p.m. ET today, and CME futures give a quarter-point hike **94%** odds, with a 6% chance of a half-point move.",
+          "why": "Markets see the hike as settled, so Chair Warsh's 2027 projections and Thursday's CPI will set the next move.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "Asian chip markets fell again Wednesday, with Korea's **Kospi** down 1.27% to 5,260.88 and Taiwan's Taiex off about 0.9%, ignoring Wall Street's tech bounce.",
+          "why": "Foreigners sold Samsung and SK Hynix ahead of the Fed, because Nvidia's delayed filing is still unresolved.",
+          "sourceName": "IBTimes Australia",
+          "sourceUrl": "https://ibtimes.com.au/south-korea-kospi-falls-ahead-nvidia-fed-decision-1880128"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Sensex** gave back its Tuesday morning gains and closed down 71 points at 84,406.94, while the Nifty finished flat at 25,935 after touching 26,142.",
+          "why": "Foreign investors sold ₹10,230 crore, mostly in one Adani Power block, and domestic funds absorbed it by buying ₹14,879 crore.",
+          "sourceName": "Daily Financial",
+          "sourceUrl": "https://dailyfinancial.in/nifty-knocks-on-26000-again-as-diis-absorb-a-%E2%82%B910230-crore-fii-exit-what-will-the-fed-decide-tonight/"
+        },
+        {
+          "emoji": "🐢",
+          "detail": "The US **Russell 2000** slipped another 0.32% to 2,716.49 on Tuesday, missing the large-cap rebound, and is now down about 2% this week.",
+          "why": "Small firms carry far more debt than large ones, so a near-certain Fed hike hurts them more.",
+          "sourceName": "Wisevoter",
+          "sourceUrl": "https://wisevoter.com/world/us/2026/12/08/russell-2000-closes-lower-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** is holding near **$47,000** ahead of the Fed, after GameStop disclosed it sold all 3,858 of its coins at about $85,200 each.",
+          "why": "Traders are holding back before the rate hike, and a big company dumping its bitcoin added to the gloom.",
+          "sourceName": "CoinDesk",
+          "sourceUrl": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
+        },
+        {
+          "emoji": "🔷",
+          "detail": "**Ether** is stuck near **$1,417**, though that is 14% above Friday's low of $1,242, its lowest level since January 2023.",
+          "why": "US ether ETFs had their 17th straight day of outflows on Tuesday, losing $10.4 million.",
+          "sourceName": "KuCoin News",
+          "sourceUrl": "https://www.kucoin.com/news/flash/ethereum-spot-etfs-record-10-4m-net-outflow-on-december-8-marking-17th-consecutive-day-of-outflows"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** is flat at about **$59**, still down roughly 15% over the past week and lagging bitcoin's recovery.",
+          "why": "Traders in the Solana ecosystem are still cutting leveraged bets, and the fear around the Fed is limiting new buying.",
+          "sourceName": "Binance",
+          "sourceUrl": "https://www.binance.com/en/price/solana"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** rose 0.6% to **$3,779.51** on Wednesday morning, regaining Tuesday's dip as traders waited for the Fed decision.",
+          "why": "With a hike fully expected, some traders are betting on a relief rally once the decision is out.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Markets are waiting on today's near-certain Fed hike, so Wall Street's small bounce has not spread to Asian chip stocks, small caps or crypto, which are still weighed down by high yields and Nvidia's unresolved filing."
+}
