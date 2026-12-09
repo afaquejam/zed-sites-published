@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tech News — 2026-12-05</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&display=swap" rel="stylesheet" />
+<style>
+  /* ---------- Material Design 3 — dark by default, light on OS preference ----------
+     Same system as the finance brief; violet primary so the two sites read as
+     siblings but are never confused. Each topic has its own accent (--topic). */
+  :root {
+    --md-sys-color-surface: #0f0f15;
+    --md-sys-color-surface-container-low: #17171f;
+    --md-sys-color-surface-container: #1d1d27;
+    --md-sys-color-surface-container-high: #272733;
+    --md-sys-color-surface-container-highest: #323240;
+    --md-sys-color-on-surface: #e6e4ee;
+    --md-sys-color-on-surface-variant: #c6c3d3;
+    --md-sys-color-outline: #918ea0;
+    --md-sys-color-outline-variant: #3d3b4b;
+    --md-sys-color-primary: #b39dff;
+    --md-sys-color-primary-container: #4b2fa8;
+    --md-sys-color-on-primary-container: #ebe3ff;
+    --md-sys-color-secondary-container: #2c2645;
+    --md-sys-color-on-secondary-container: #e6defc;
+    --topic-ai: #b39dff;
+    --topic-swe: #57d9a3;
+    --topic-cloud: #5bb4ff;
+    --topic-consumer: #ffb35c;
+    --topic-business: #e3c35a;
+    --topic-other: #918ea0;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --md-sys-color-surface: #fcfbff;
+      --md-sys-color-surface-container-low: #f3f1fa;
+      --md-sys-color-surface-container: #ebe8f5;
+      --md-sys-color-surface-container-high: #e5e2f0;
+      --md-sys-color-surface-container-highest: #dfdbec;
+      --md-sys-color-on-surface: #1b1a22;
+      --md-sys-color-on-surface-variant: #46444f;
+      --md-sys-color-outline: #77748a;
+      --md-sys-color-outline-variant: #c8c4d6;
+      --md-sys-color-primary: #6a3fd6;
+      --md-sys-color-primary-container: #e8deff;
+      --md-sys-color-on-primary-container: #22005d;
+      --md-sys-color-secondary-container: #e6defc;
+      --md-sys-color-on-secondary-container: #1e1636;
+      --topic-ai: #6a3fd6;
+      --topic-swe: #0f7a52;
+      --topic-cloud: #0b5fb0;
+    --topic-consumer: #b35a00;
+      --topic-business: #876600;
+      --topic-other: #77748a;
+      color-scheme: light;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: "Roboto Flex", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-optical-sizing: auto;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 840px; margin: 0 auto; padding: 0 16px 56px; }
+
+  /* ---------- Top app bar ---------- */
+  .app-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--md-sys-color-surface);
+    padding: 28px 0 0;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+  .app-bar-inner { max-width: 840px; margin: 0 auto; padding: 0 16px; }
+  .eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--md-sys-color-primary);
+    margin: 0 0 4px;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  h1 .date { color: var(--md-sys-color-primary); }
+
+  /* ---------- Topic jump nav (inside the app bar) ----------
+     Chips wrap onto a second row instead of scrolling sideways, so every topic
+     stays visible and clickable at any width. */
+  nav.topic-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 12px 0;
+  }
+  .topic-chip {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topic-chip::before {
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--topic);
+  }
+  .topic-chip:hover { background: var(--md-sys-color-surface-container-high); }
+
+  /* ---------- Week nav (the last 8 weekly briefs, MD3 chips like the finance brief) ---------- */
+  nav.chip-nav {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 16px 0 4px;
+    margin: 0 0 8px;
+    scrollbar-width: none;
+  }
+  nav.chip-nav::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 64px;
+    padding: 8px 14px;
+    border-radius: 16px;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    text-decoration: none;
+  }
+  .chip:hover { background: var(--md-sys-color-surface-container-high); }
+  .chip .dow { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+  .chip .dom { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+  .chip .dow { white-space: nowrap; }
+  .chip.active {
+    background: var(--md-sys-color-primary-container);
+    border-color: transparent;
+    color: var(--md-sys-color-on-primary-container);
+    pointer-events: none;
+  }
+
+  /* ---------- The day's thread (lead banner) ---------- */
+  .thread {
+    display: flex;
+    gap: 12px;
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-radius: 20px;
+    padding: 18px 20px;
+    margin: 8px 0 20px;
+    font-size: 0.9375rem;
+  }
+  .thread .ct-label {
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding-top: 3px;
+  }
+  .thread strong { font-weight: 700; }
+
+  /* ---------- Topic sections ---------- */
+  section.topic {
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: 24px;
+    padding: 20px 24px 8px;
+    margin-bottom: 16px;
+    /* Clear the sticky app bar when jumped to from a topic chip. */
+    scroll-margin-top: 168px;
+  }
+  section.topic h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.375rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  section.topic h2::before {
+    content: "";
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--topic);
+  }
+  section.topic h2 .count {
+    margin-left: auto;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--md-sys-color-outline);
+  }
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  ul.items li {
+    padding: 16px 0;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+  }
+  ul.items li:first-child { border-top: none; }
+  .headline {
+    font-size: 1.0625rem;
+    font-weight: 650;
+    line-height: 1.35;
+    margin: 0 0 6px;
+  }
+  .detail {
+    font-size: 0.9375rem;
+    color: var(--md-sys-color-on-surface-variant);
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+  .detail strong { font-weight: 650; color: var(--md-sys-color-on-surface); }
+  .why {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: var(--md-sys-color-surface-container-high);
+    font-size: 0.875rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+  .why-label {
+    flex: 0 0 auto;
+    color: var(--topic);
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding-top: 2px;
+  }
+  .sources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 8px;
+    font-size: 0.75rem;
+  }
+  .sources a {
+    color: var(--md-sys-color-primary);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .sources a::after { content: " ↗"; opacity: 0.6; }
+  .sources a:hover { text-decoration: underline; }
+
+  footer {
+    margin-top: 32px;
+    color: var(--md-sys-color-outline);
+    font-size: 0.75rem;
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  /* ---------- Mobile ---------- */
+  @media (max-width: 600px) {
+    /* On phones the chips wrap to 2–3 rows; a sticky bar that tall would eat
+       the screen, so it scrolls away and sections need no offset. */
+    .app-bar { padding-top: 20px; position: static; }
+    section.topic { scroll-margin-top: 12px; }
+    .wrap { padding: 0 14px 40px; }
+    .app-bar-inner { padding: 0 14px; }
+    section.topic { padding: 16px 16px 4px; border-radius: 20px; }
+    section.topic h2 { font-size: 1.25rem; }
+    .thread { flex-direction: column; gap: 6px; }
+    .why { flex-direction: column; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+  <div class="app-bar">
+    <div class="app-bar-inner">
+      <p class="eyebrow">Weekly Tech Brief</p>
+      <h1>Tech News: <span class="date">Nov 28 – Dec 4, 2026</span></h1>
+      <nav class="topic-nav" aria-label="Topics">
+        <a class="topic-chip" style="--topic: var(--topic-ai)" href="#ai">AI</a>
+        <a class="topic-chip" style="--topic: var(--topic-consumer)" href="#consumer">Consumer Tech</a>
+        <a class="topic-chip" style="--topic: var(--topic-business)" href="#business">Business &amp; Policy</a>
+        <a class="topic-chip" style="--topic: var(--topic-swe)" href="#swe">Software Engineering</a>
+        <a class="topic-chip" style="--topic: var(--topic-cloud)" href="#cloud">Cloud &amp; Infrastructure</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <nav class="chip-nav" aria-label="Recent weeks">
+      <span class="chip active" aria-current="page"><span class="dow">Week of</span><span class="dom">Nov 28–Dec 4</span></span>
+    </nav>
+
+    <div class="thread"><span class="ct-label">This week's thread</span><span>AI codebreaking went from rumor to policy this week: labs found encryption flaws, the NSA demanded a fast post-quantum switch and developers started swapping keys, while Nvidia&#39;s China testimony unraveled.</span></div>
+
+    <section class="topic" id="ai" style="--topic: var(--topic-ai)">
+      <h2>AI <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">AI labs&#39; unreleased models find encryption flaws, and the NSA asks them to pause</p>
+          <div class="detail"><strong>Anthropic</strong> published proofs of two weaknesses in lattice-based post-quantum schemes that unreleased Claude models helped find, and said none is an imminent threat. The FT reports that a separate AI finding affects <strong>algorithms in use today</strong>. The NSA asked <strong>OpenAI</strong> and <strong>Anthropic</strong> to pause their cryptography research.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>If AI can find holes in math cryptographers trusted for decades, replacing encryption becomes urgent work instead of a slow, decade-long project.</span></div>
+          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39" target="_blank" rel="noopener noreferrer">Financial Times</a><a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html" target="_blank" rel="noopener noreferrer">The New York Times</a></div>
+        </li>
+        <li>
+          <p class="headline">Anthropic adds a 14-day pause before new models help build their successors</p>
+          <div class="detail"><strong>Anthropic</strong> will wait <strong>14 days</strong> after training each frontier model before using it for research on future models. It says this is a limit on recursive self-improvement. It also pushed pretraining of its next model to <strong>January</strong>. In a new essay, <strong>Dario Amodei</strong> asked Congress to require a longer wait of 60 to 90 days.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>It is the first time a top lab has slowed its own development loop on purpose, and it gives lawmakers a working template to copy or argue over.</span></div>
+          <div class="sources"><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei</a><a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/" target="_blank" rel="noopener noreferrer">Reuters</a><a href="https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors" target="_blank" rel="noopener noreferrer">CoinTelegraph</a></div>
+        </li>
+        <li>
+          <p class="headline">Alibaba releases Qwen4-35B-A3B, the first open-weight model in its Qwen4 family</p>
+          <div class="detail"><strong>Alibaba</strong> released <strong>Qwen4-35B-A3B</strong> under the Apache-2.0 license. It is a mixture-of-experts model with about 3B active parameters that takes text, images and video, with a <strong>1M-token</strong> context window. Artificial Analysis ranked it first among open models of its size. It drew <strong>1,032 points</strong> on Hacker News.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A small, capable model that is free to use and runs on modest hardware puts strong AI within reach of anyone who wants to run it locally.</span></div>
+          <div class="sources"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Hugging Face</a><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/" target="_blank" rel="noopener noreferrer">TechNode</a><a href="https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350" target="_blank" rel="noopener noreferrer">Let&#39;s Data Science</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="consumer" style="--topic: var(--topic-consumer)">
+      <h2>Consumer Tech <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">DoorDash says hackers using AI tools stole customer data</p>
+          <div class="detail"><strong>DoorDash</strong> disclosed that attackers used AI tools in a <strong>November</strong> breach. They took customers&#39; names, email addresses, phone numbers and delivery addresses, and passwords and payment cards were not affected. The company did not say how many people were hit and warned customers to watch for phishing.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>It&#39;s one of the first big consumer breaches openly blamed on AI-assisted hacking, a sign that attacks are getting cheaper and faster.</span></div>
+          <div class="sources"><a href="https://cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429" target="_blank" rel="noopener noreferrer">Cybersecurity Dive</a><a href="https://therecord.media/doordash-data-breach-used-ai-tools" target="_blank" rel="noopener noreferrer">The Record</a></div>
+        </li>
+        <li>
+          <p class="headline">US bank application forms sent hashed Social Security numbers to Reddit and X</p>
+          <div class="detail">Researchers at <strong>Melurna</strong> found that account forms at <strong>eight</strong> US banks and credit unions sent hashed personal data, including SSNs, to Reddit or X ad pixels before applicants clicked submit. TechCrunch confirmed it at <strong>CIT Bank</strong>, and Northwest Bank paused the campaign.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Hashing doesn&#39;t hide a number this predictable, so ad trackers on financial sites can leak the most sensitive ID Americans have.</span></div>
+          <div class="sources"><a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/" target="_blank" rel="noopener noreferrer">Melurna</a><a href="https://malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x" target="_blank" rel="noopener noreferrer">Malwarebytes</a><a href="https://www.techrepublic.com/article/news-bank-application-forms-hashed-ssns-reddit-x/" target="_blank" rel="noopener noreferrer">TechRepublic</a></div>
+        </li>
+        <li>
+          <p class="headline">Spotify Wrapped 2026 adds Audio Twins, a listening Time Machine and artist cards</p>
+          <div class="detail"><strong>Spotify</strong> released <strong>Wrapped 2026</strong> on December 2. <strong>Audio Twin</strong> matches you with an anonymous listener somewhere else in the world who has similar taste. <strong>Time Machine</strong> shows how your listening has changed since you joined. Artists and creators also get their own versions.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Wrapped is Spotify&#39;s biggest yearly marketing moment, and adding social features shows streaming apps want to be about connecting with people, not just playing music.</span></div>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes" target="_blank" rel="noopener noreferrer">Engadget</a><a href="https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-features-explained" target="_blank" rel="noopener noreferrer">Tom&#39;s Guide</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="business" style="--topic: var(--topic-business)">
+      <h2>Business &amp; Policy <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Jensen Huang admits some Nvidia chips reached China, and his top lawyer contradicts him</p>
+          <div class="detail">Under oath before House committees, <strong>Jensen Huang</strong> conceded that some Nvidia AI chips were diverted to China, reversing years of denials. A day later, general counsel <strong>Tim Teter</strong> gave testimony that lawmakers said contradicted Huang&#39;s account, and Teter raised concerns about Huang returning as CEO. A tense Senate hearing followed.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Nvidia now faces a leadership crisis and possibly tighter export rules while it is the company the AI buildout depends on most.</span></div>
+          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html" target="_blank" rel="noopener noreferrer">CNBC</a><a href="https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031" target="_blank" rel="noopener noreferrer">Politico</a></div>
+        </li>
+        <li>
+          <p class="headline">OpenAI struggles to close a smaller funding round as revenue growth stalls</p>
+          <div class="detail"><strong>OpenAI</strong> extended its deadline for investors after struggling to close a <strong>$20 billion</strong> round at a <strong>$1.25 trillion</strong> valuation, already cut from a $30 billion target. The WSJ reports it ended November at about <strong>$50 billion</strong> in annualized revenue. That is flat over two months and 20% below its own forecast.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Investors are pushing back on the biggest AI company&#39;s price, and that could make money harder to raise across the whole AI market.</span></div>
+          <div class="sources"><a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26" target="_blank" rel="noopener noreferrer">Financial Times</a><a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a><a href="https://futurism.com/artificial-intelligence/openai-financial-trouble" target="_blank" rel="noopener noreferrer">Futurism</a></div>
+        </li>
+        <li>
+          <p class="headline">NSA urges an immediate move to post-quantum encryption, backed by eight tech giants</p>
+          <div class="detail">The <strong>NSA</strong>, CISA and the National Cyber Director&#39;s office told organizations to speed up their move to post-quantum cryptography. They cited unnamed discoveries by AI labs alongside quantum risk. <strong>Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare</strong> and <strong>Oracle</strong> jointly backed adopting NIST&#39;s standards faster.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A US government deadline backed by the biggest platforms turns post-quantum migration into required work for banks, agencies and their vendors.</span></div>
+          <div class="sources"><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Anthropic</a><a href="https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a><a href="https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html" target="_blank" rel="noopener noreferrer">CSO Online</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="swe" style="--topic: var(--topic-swe)">
+      <h2>Software Engineering <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Amazon releases Ergo, an open-weight model built for coding agents</p>
+          <div class="detail">AWS released <strong>Amazon Ergo</strong> on Bedrock and Hugging Face under a free open-weight license. It is a <strong>1.1-trillion-parameter</strong> mixture-of-experts model built for agentic coding. Amazon says it leads US open models on seven coding benchmarks, though it trails China&#39;s Kimi K3.1 Pro on DeepSWE.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Amazon&#39;s entry gives developers a strong US-made open coding model, which matters as some tools drop Chinese open-weight models.</span></div>
+          <div class="sources"><a href="https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks" target="_blank" rel="noopener noreferrer">ITPro</a><a href="https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system" target="_blank" rel="noopener noreferrer">GeekWire</a><a href="https://www.nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775" target="_blank" rel="noopener noreferrer">The Next Platform</a></div>
+        </li>
+        <li>
+          <p class="headline">AWS Greenlight uses math to block AI agents from breaking business rules</p>
+          <div class="detail">AWS released <strong>Greenlight</strong> in preview. It is an automated reasoning service that turns business rules into formal logic and checks each <strong>AI agent</strong> action against them, blocking any that break a rule. It came alongside new Bedrock tools for routing and managing agents.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Provable limits on what agents can do address a big reason companies hesitate to let AI act on real systems and money.</span></div>
+          <div class="sources"><a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/" target="_blank" rel="noopener noreferrer">AWS News Blog</a><a href="https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem" target="_blank" rel="noopener noreferrer">Fast Company</a></div>
+        </li>
+        <li>
+          <p class="headline">Developers start replacing elliptic-curve keys as Tailscale ships post-quantum key exchange</p>
+          <div class="detail">After the NSA advisory, guides to finding and upgrading <strong>P-256</strong>, Ed25519 and Curve25519 SSH and PGP keys reached the top of Hacker News. A thread asking whether AI rediscovered a known attack drew <strong>1,006 points</strong>. <strong>Tailscale v1.106</strong> added post-quantum key exchange.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Swapping keys and protocols across servers, CI systems and VPNs is slow work, and engineering teams now have pressure to start it.</span></div>
+          <div class="sources"><a href="https://tailscale.com/blog/pqc-key-exchange" target="_blank" rel="noopener noreferrer">Tailscale</a><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys" target="_blank" rel="noopener noreferrer">Seth Larson</a><a href="https://news.ycombinator.com/item?id=50762585" target="_blank" rel="noopener noreferrer">Hacker News</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="cloud" style="--topic: var(--topic-cloud)">
+      <h2>Cloud &amp; Infrastructure <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">AWS re:Invent brings a faster Trainium chip, data tools for agents and AI office apps</p>
+          <div class="detail">At <strong>re:Invent</strong>, AWS showed the <strong>Trainium3SR</strong> system for faster inference and new database and analytics features that let AI agents query business data cheaply. It also announced AI-native docs, spreadsheets and slides in <strong>AWS Quick</strong>, going into preview in December and January.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AWS is betting its cloud growth on agent workloads and is now taking on Microsoft 365 and Google Workspace directly.</span></div>
+          <div class="sources"><a href="https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/" target="_blank" rel="noopener noreferrer">AWS News Blog</a><a href="https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/" target="_blank" rel="noopener noreferrer">GeekWire</a><a href="https://aa.com.tr/en/americas/amazon-unveils-open-weight-ergo-ai-model-faster-inference-chip/4144559" target="_blank" rel="noopener noreferrer">Anadolu Agency</a></div>
+        </li>
+        <li>
+          <p class="headline">Nvidia unveils Kyber Galaxy, a Rubin AI system built for orbit with SpaceX</p>
+          <div class="detail"><strong>Nvidia</strong> unveiled <strong>Kyber Galaxy</strong>, a radiation-hardened version of its Vera Rubin rack that fits <strong>72 Rubin GPUs</strong> in a third of the size. It uses deployable radiators for cooling. It&#39;s designed for SpaceX&#39;s planned AI satellites, which are set to start launching in <strong>2027</strong>.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>It&#39;s the first serious hardware for orbital data centers, a bet that power and cooling limits on Earth will push AI compute into space.</span></div>
+          <div class="sources"><a href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html" target="_blank" rel="noopener noreferrer">CNBC</a><a href="https://siliconangle.com/2026/12/01/nvidia-introduces-kyber-galaxy-computing-system-for-ai-satellites/" target="_blank" rel="noopener noreferrer">SiliconANGLE</a><a href="https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/" target="_blank" rel="noopener noreferrer">Via Satellite</a></div>
+        </li>
+        <li>
+          <p class="headline">Amazon books 120 more Blue Origin launches for its next-generation Leo satellites</p>
+          <div class="detail"><strong>Amazon</strong> ordered <strong>120</strong> additional New Glenn launches to put more than <strong>5,000</strong> second-generation and direct-to-device Leo satellites in orbit starting in 2029. The deal includes a dedicated launch pad at Cape Canaveral. New Glenn is currently grounded after a pad explosion in May.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>It&#39;s one of the largest launch orders ever and shows Amazon is committed to competing with Starlink, even though the rocket it depends on is still unproven.</span></div>
+          <div class="sources"><a href="https://aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal" target="_blank" rel="noopener noreferrer">About Amazon</a><a href="https://www.geekwire.com/2026/amazon-leo-signs-120-launch-deal-with-blue-origin-to-deploy-thousands-of-its-next-gen-satellites/" target="_blank" rel="noopener noreferrer">GeekWire</a><a href="https://www.satellitetoday.com/launch/2026/12/03/amazon-doubles-down-on-blue-origin-with-120-launch-order/" target="_blank" rel="noopener noreferrer">Via Satellite</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      Sources: Techmeme Ride Home · The Verge · AWS News Blog · Ars Technica · TechCrunch · Techmeme · Hacker News<br />
+      Generated automatically by the tech-brief pipeline &middot; 2026-12-09T08:21:52.395Z
+    </footer>
+  </div>
+</body>
+</html>
