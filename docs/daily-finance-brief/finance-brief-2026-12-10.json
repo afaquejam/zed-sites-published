@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T06:30:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "🎢",
+          "detail": "The **S&P 500** recovered from a 1.4% intraday drop to close flat at 7,258.07 on Wednesday, while the Nasdaq rose 0.16% to 24,063.38.",
+          "why": "The hike was fully expected, so dip buyers stepped in once the initial shock from the Fed's forecasts passed.",
+          "sourceName": "MarketScreener",
+          "sourceUrl": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "The Fed raised rates a quarter point to **4.00%–4.25%** in a unanimous vote, its second hike this year, and signaled two more hikes in 2027.",
+          "why": "Chair Warsh is focused on inflation, and futures slipped overnight ahead of Thursday's November CPI report.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "**Nvidia** filed its delayed quarterly report after Wednesday's close, on the last day of its extension, and its shares rose nearly **3%** after hours.",
+          "why": "Filing on time removed a deadline risk, though it disclosed federal probes and possible fines over its Taiwan shipments.",
+          "sourceName": "Axios",
+          "sourceUrl": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Asian chip markets rebounded Thursday, with Korea's **Kospi** up about 2% to around 5,370 and Taiwan gaining more than 2% early.",
+          "why": "Nvidia's filing ended the uncertainty that drove foreign selling of chipmakers, and Broadcom's strong forecast helped too.",
+          "sourceName": "Reuters via Investing.com",
+          "sourceUrl": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Sensex** rose 105 points to 84,512.45 on Wednesday and the Nifty added 0.11% to 25,963, led by PSU bank and IT shares.",
+          "why": "Investors made cautious bets ahead of the Fed decision, and IT shares rose on hopes of more US tech spending.",
+          "sourceName": "ANI",
+          "sourceUrl": "https://www.aninews.in/news/business/sensex-nifty-end-higher-in-cautious-trade-investors-await-us-fed-policy-decision20261209161500/"
+        },
+        {
+          "emoji": "📈",
+          "detail": "The US **Russell 2000** rose 0.68% to 2,734.85 on Wednesday, recovering from steep intraday losses and outperforming large caps after two losing sessions.",
+          "why": "With the hike done, investors bought back heavily sold small caps, even though the Fed's 2027 forecasts briefly hit them.",
+          "sourceName": "ad-hoc-news",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-68-prozent-higher-at-2-734-85-after-fed-hike/70661405"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** held near **$50,000** after the Fed hike, up from about $47,000 before the decision and well above its recent low of $41,310.",
+          "why": "The hike was already priced in, so it came as a relief and traders bought.",
+          "sourceName": "FXStreet",
+          "sourceUrl": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crypto-market-hold-steady-as-fed-delivers-widely-expected-rate-hike-202612100145"
+        },
+        {
+          "emoji": "💎",
+          "detail": "**Ether** climbed back above **$1,500** after the Fed decision, breaking out of its range near $1,417.",
+          "why": "Broad crypto relief after the hike outweighed ongoing US ether ETF outflows.",
+          "sourceName": "FXStreet",
+          "sourceUrl": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crypto-market-hold-steady-as-fed-delivers-widely-expected-rate-hike-202612100145"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** gained about **4%** after the Fed, rising from around $59, among the strongest major coins.",
+          "why": "Relief buying after the hike lifted Solana, even after spot Solana ETFs lost $12.22 million on Tuesday, their biggest outflow since November.",
+          "sourceName": "FXStreet",
+          "sourceUrl": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crypto-market-hold-steady-as-fed-delivers-widely-expected-rate-hike-202612100145"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** fell 1.9% to **$3,763.08** early Thursday, giving back Wednesday's jump to its highest level since November 18.",
+          "why": "The Fed's signal of more hikes in 2027 raised the cost of holding gold, which pays no interest.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "With the Fed hike out of the way and Nvidia's filing in, a relief rally spread to Asian chip stocks, small caps and crypto, but the 2027 forecast of two more hikes is pushing gold down."
+}
