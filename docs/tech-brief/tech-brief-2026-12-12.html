@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tech News — 2026-12-12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&display=swap" rel="stylesheet" />
+<style>
+  /* ---------- Material Design 3 — dark by default, light on OS preference ----------
+     Same system as the finance brief; violet primary so the two sites read as
+     siblings but are never confused. Each topic has its own accent (--topic). */
+  :root {
+    --md-sys-color-surface: #0f0f15;
+    --md-sys-color-surface-container-low: #17171f;
+    --md-sys-color-surface-container: #1d1d27;
+    --md-sys-color-surface-container-high: #272733;
+    --md-sys-color-surface-container-highest: #323240;
+    --md-sys-color-on-surface: #e6e4ee;
+    --md-sys-color-on-surface-variant: #c6c3d3;
+    --md-sys-color-outline: #918ea0;
+    --md-sys-color-outline-variant: #3d3b4b;
+    --md-sys-color-primary: #b39dff;
+    --md-sys-color-primary-container: #4b2fa8;
+    --md-sys-color-on-primary-container: #ebe3ff;
+    --md-sys-color-secondary-container: #2c2645;
+    --md-sys-color-on-secondary-container: #e6defc;
+    --topic-ai: #b39dff;
+    --topic-swe: #57d9a3;
+    --topic-cloud: #5bb4ff;
+    --topic-consumer: #ffb35c;
+    --topic-business: #e3c35a;
+    --topic-other: #918ea0;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --md-sys-color-surface: #fcfbff;
+      --md-sys-color-surface-container-low: #f3f1fa;
+      --md-sys-color-surface-container: #ebe8f5;
+      --md-sys-color-surface-container-high: #e5e2f0;
+      --md-sys-color-surface-container-highest: #dfdbec;
+      --md-sys-color-on-surface: #1b1a22;
+      --md-sys-color-on-surface-variant: #46444f;
+      --md-sys-color-outline: #77748a;
+      --md-sys-color-outline-variant: #c8c4d6;
+      --md-sys-color-primary: #6a3fd6;
+      --md-sys-color-primary-container: #e8deff;
+      --md-sys-color-on-primary-container: #22005d;
+      --md-sys-color-secondary-container: #e6defc;
+      --md-sys-color-on-secondary-container: #1e1636;
+      --topic-ai: #6a3fd6;
+      --topic-swe: #0f7a52;
+      --topic-cloud: #0b5fb0;
+    --topic-consumer: #b35a00;
+      --topic-business: #876600;
+      --topic-other: #77748a;
+      color-scheme: light;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: "Roboto Flex", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-optical-sizing: auto;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 840px; margin: 0 auto; padding: 0 16px 56px; }
+
+  /* ---------- Top app bar ---------- */
+  .app-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--md-sys-color-surface);
+    padding: 28px 0 0;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+  .app-bar-inner { max-width: 840px; margin: 0 auto; padding: 0 16px; }
+  .eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--md-sys-color-primary);
+    margin: 0 0 4px;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  h1 .date { color: var(--md-sys-color-primary); }
+
+  /* ---------- Topic jump nav (inside the app bar) ----------
+     Chips wrap onto a second row instead of scrolling sideways, so every topic
+     stays visible and clickable at any width. */
+  nav.topic-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 12px 0;
+  }
+  .topic-chip {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topic-chip::before {
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--topic);
+  }
+  .topic-chip:hover { background: var(--md-sys-color-surface-container-high); }
+
+  /* ---------- Week nav (the last 8 weekly briefs, MD3 chips like the finance brief) ---------- */
+  nav.chip-nav {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 16px 0 4px;
+    margin: 0 0 8px;
+    scrollbar-width: none;
+  }
+  nav.chip-nav::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 64px;
+    padding: 8px 14px;
+    border-radius: 16px;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    text-decoration: none;
+  }
+  .chip:hover { background: var(--md-sys-color-surface-container-high); }
+  .chip .dow { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+  .chip .dom { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+  .chip .dow { white-space: nowrap; }
+  .chip.active {
+    background: var(--md-sys-color-primary-container);
+    border-color: transparent;
+    color: var(--md-sys-color-on-primary-container);
+    pointer-events: none;
+  }
+
+  /* ---------- The day's thread (lead banner) ---------- */
+  .thread {
+    display: flex;
+    gap: 12px;
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-radius: 20px;
+    padding: 18px 20px;
+    margin: 8px 0 20px;
+    font-size: 0.9375rem;
+  }
+  .thread .ct-label {
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding-top: 3px;
+  }
+  .thread strong { font-weight: 700; }
+
+  /* ---------- Topic sections ---------- */
+  section.topic {
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: 24px;
+    padding: 20px 24px 8px;
+    margin-bottom: 16px;
+    /* Clear the sticky app bar when jumped to from a topic chip. */
+    scroll-margin-top: 168px;
+  }
+  section.topic h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.375rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  section.topic h2::before {
+    content: "";
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--topic);
+  }
+  section.topic h2 .count {
+    margin-left: auto;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--md-sys-color-outline);
+  }
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  ul.items li {
+    padding: 16px 0;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+  }
+  ul.items li:first-child { border-top: none; }
+  .headline {
+    font-size: 1.0625rem;
+    font-weight: 650;
+    line-height: 1.35;
+    margin: 0 0 6px;
+  }
+  .detail {
+    font-size: 0.9375rem;
+    color: var(--md-sys-color-on-surface-variant);
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+  .detail strong { font-weight: 650; color: var(--md-sys-color-on-surface); }
+  .why {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: var(--md-sys-color-surface-container-high);
+    font-size: 0.875rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+  .why-label {
+    flex: 0 0 auto;
+    color: var(--topic);
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding-top: 2px;
+  }
+  .sources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 8px;
+    font-size: 0.75rem;
+  }
+  .sources a {
+    color: var(--md-sys-color-primary);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .sources a::after { content: " ↗"; opacity: 0.6; }
+  .sources a:hover { text-decoration: underline; }
+
+  footer {
+    margin-top: 32px;
+    color: var(--md-sys-color-outline);
+    font-size: 0.75rem;
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  /* ---------- Mobile ---------- */
+  @media (max-width: 600px) {
+    /* On phones the chips wrap to 2–3 rows; a sticky bar that tall would eat
+       the screen, so it scrolls away and sections need no offset. */
+    .app-bar { padding-top: 20px; position: static; }
+    section.topic { scroll-margin-top: 12px; }
+    .wrap { padding: 0 14px 40px; }
+    .app-bar-inner { padding: 0 14px; }
+    section.topic { padding: 16px 16px 4px; border-radius: 20px; }
+    section.topic h2 { font-size: 1.25rem; }
+    .thread { flex-direction: column; gap: 6px; }
+    .why { flex-direction: column; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+  <div class="app-bar">
+    <div class="app-bar-inner">
+      <p class="eyebrow">Weekly Tech Brief</p>
+      <h1>Tech News: <span class="date">Dec 5 – 11, 2026</span></h1>
+      <nav class="topic-nav" aria-label="Topics">
+        <a class="topic-chip" style="--topic: var(--topic-ai)" href="#ai">AI</a>
+        <a class="topic-chip" style="--topic: var(--topic-consumer)" href="#consumer">Consumer Tech</a>
+        <a class="topic-chip" style="--topic: var(--topic-business)" href="#business">Business &amp; Policy</a>
+        <a class="topic-chip" style="--topic: var(--topic-swe)" href="#swe">Software Engineering</a>
+        <a class="topic-chip" style="--topic: var(--topic-cloud)" href="#cloud">Cloud &amp; Infrastructure</a>
+        <a class="topic-chip" style="--topic: var(--topic-other)" href="#other">Other</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <nav class="chip-nav" aria-label="Recent weeks">
+      <span class="chip active" aria-current="page"><span class="dow">Week of</span><span class="dom">Dec 5–11</span></span>
+      <a class="chip" href="tech-brief-2026-12-05.html"><span class="dow">Week of</span><span class="dom">Nov 28–Dec 4</span></a>
+    </nav>
+
+    <div class="thread"><span class="ct-label">This week's thread</span><span>This was the week AI&#39;s power started meeting hard limits: Anthropic barred Claude from encryption-breaking work, Microsoft asked Congress for power to halt model releases, and AI-driven attacks knocked state unemployment systems offline.</span></div>
+
+    <section class="topic" id="ai" style="--topic: var(--topic-ai)">
+      <h2>AI <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">OpenAI releases GPT-6.3 Astra, which natively understands video and audio</p>
+          <div class="detail">OpenAI&#39;s new flagship, <strong>GPT-6.3 Astra</strong>, takes in <strong>audio and video</strong> directly and adds a <strong>persistent Codex mode</strong> that can work for more than 24 hours. OpenAI rates it at the <strong>Critical</strong> threshold for cybersecurity capabilities. It beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A model that its own maker rates critical for cyber risk is rolling out widely just as Washington debates tighter control of frontier labs.</span></div>
+          <div class="sources"><a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI</a><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">The Verge</a></div>
+        </li>
+        <li>
+          <p class="headline">Anthropic bans using Claude to develop ways to break widely used encryption</p>
+          <div class="detail">Since <strong>December 8</strong>, Anthropic&#39;s usage policy has barred using Claude to develop new attacks on widely used cryptography or to solve the math behind it. The ban covers every user, including members of its <strong>Cyber Verification Program</strong>. The NYT reports that Anthropic found an elliptic-curve weakness in <strong>October</strong>, and OpenAI largely replicated it in November.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI labs are now closing off whole research areas themselves, while cryptographers warn that defenders could be shut out too.</span></div>
+          <div class="sources"><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener noreferrer">Claude changelog</a><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ" target="_blank" rel="noopener noreferrer">The New York Times</a></div>
+        </li>
+        <li>
+          <p class="headline">AI models settle a run of long-open math problems and find a dwarf planet</p>
+          <div class="detail">Nature reports OpenAI showed that a <strong>four-dimensional sphere</strong> can exist in infinitely many distinct forms, settling a decades-old question. One analysis counts <strong>32 of the 100</strong> most-studied open math problems solved since May, typically for about <strong>$100</strong> of compute. A PhD student also used Claude to find a new dwarf planet candidate.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI is moving from helping with research to producing results, which changes how science gets done and who gets credit.</span></div>
+          <div class="sources"><a href="https://www.nature.com/articles/d41586-026-03994-0" target="_blank" rel="noopener noreferrer">Nature</a><a href="https://defensesindepth.bio/quantifying-the-mathocalypse/" target="_blank" rel="noopener noreferrer">Defenses in Depth</a><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener noreferrer">Anthropic</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="consumer" style="--topic: var(--topic-consumer)">
+      <h2>Consumer Tech <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Samsung and Google&#39;s first Android XR glasses go on sale</p>
+          <div class="detail">Samsung&#39;s first <strong>Android XR</strong> glasses, built with Google, went on sale on <strong>December 10</strong> in the US and South Korea. They have no display and rely on audio. Warby Parker frames start at <strong>$395</strong>, Gentle Monster frames run up to $489, and the glasses also work with recent iPhones.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Google finally has a smart-glasses rival to Ray-Ban Meta on store shelves, and it costs less.</span></div>
+          <div class="sources"><a href="https://www.androidcentral.com/wearables/google-and-samsungs-smart-glasses-are-here-and-theyre-cheaper-than-metas" target="_blank" rel="noopener noreferrer">Android Central</a><a href="https://androidauthority.com/samsung-android-xr-smart-glass-pre-order-3734248" target="_blank" rel="noopener noreferrer">Android Authority</a></div>
+        </li>
+        <li>
+          <p class="headline">Rocket Money pays $27.5M to settle FTC claims it made canceling hard</p>
+          <div class="detail"><strong>Rocket Money</strong>, an app that promises to help people cancel unwanted subscriptions, will pay <strong>$27.5 million</strong> to settle FTC claims. The FTC said users had to get through as many as <strong>15 screens</strong> to cancel Rocket Money&#39;s own subscription.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>The FTC is still going after hard-to-cancel subscriptions, even from apps that sell themselves as the fix.</span></div>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+        </li>
+        <li>
+          <p class="headline">myQ backs down after claiming irrevocable rights to customers&#39; camera footage</p>
+          <div class="detail">Smart garage and camera brand <strong>myQ</strong> told customers that from <strong>January 6</strong>, using its devices would mean granting it <strong>irrevocable</strong> rights to their footage. After a backlash, the company revised the terms.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A terms-of-service update can quietly claim what your home cameras record, and public pushback is often the only check.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/" target="_blank" rel="noopener noreferrer">Ars Technica</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="business" style="--topic: var(--topic-business)">
+      <h2>Business &amp; Policy <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Tesla and SpaceX call off merger talks over valuation</p>
+          <div class="detail">Tesla ended merger talks with <strong>SpaceX</strong> on <strong>December 7</strong> after special committees at both companies couldn&#39;t agree on terms, including valuation, for a combination worth about <strong>$3.5 trillion</strong>. Tesla shares fell more than <strong>9%</strong>. The companies still plan to build their joint Terafab chip plant in Texas.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Musk&#39;s empire stays split, so Tesla shareholders won&#39;t get a stake in SpaceX&#39;s rockets, satellites and AI data centers.</span></div>
+          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.gpb.org/news/2026/12/07/tesla-and-spacex-call-off-merger-at-least-for-now" target="_blank" rel="noopener noreferrer">GPB</a></div>
+        </li>
+        <li>
+          <p class="headline">Microsoft asks Congress for power to halt dangerous AI model releases</p>
+          <div class="detail">Microsoft president <strong>Brad Smith</strong> urged Congress to pass AI safety laws in the first half of <strong>2027</strong>. His asks include government power to halt or delay frontier model releases, mandatory testing, know-your-customer rules and limits on unchecked self-improvement. He warned that AI is &quot;slipping beyond our control.&quot;</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>When a top AI investor asks for a federal brake on releases, binding US rules look much more likely than voluntary pledges.</span></div>
+          <div class="sources"><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener noreferrer">Microsoft</a><a href="https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith" target="_blank" rel="noopener noreferrer">The Guardian</a><a href="https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases" target="_blank" rel="noopener noreferrer">GeekWire</a></div>
+        </li>
+        <li>
+          <p class="headline">Washington weighs &quot;soft nationalization&quot; of AI, starting with security clearances</p>
+          <div class="detail">Axios reports that US officials and AI labs are discussing <strong>soft nationalization</strong>, such as classifying frontier research. According to Reuters, the <strong>NSA</strong> is weighing security clearances for AI cryptography researchers and an early look at their findings. Many top researchers, including foreign citizens, could struggle to get cleared.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Government control of frontier research would change who can work at AI labs and what they&#39;re allowed to publish.</span></div>
+          <div class="sources"><a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance" target="_blank" rel="noopener noreferrer">Axios</a><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener noreferrer">Reuters</a><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="swe" style="--topic: var(--topic-swe)">
+      <h2>Software Engineering <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Open-weight models now handle about 80% of tokens on OpenRouter</p>
+          <div class="detail">The WSJ reports that on model marketplace <strong>OpenRouter</strong>, open-weight models went from about 20% of token usage in early 2025 to about <strong>80%</strong> by November 2026. Closed models still take most of the spending, but their share fell from about 90% to <strong>70%</strong>.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Developers are moving everyday workloads to cheap open models, many of them Chinese, which squeezes what OpenAI and Anthropic can charge.</span></div>
+          <div class="sources"><a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a></div>
+        </li>
+        <li>
+          <p class="headline">Microsoft patches 1,300 flaws as attackers mass-exploit a critical Windows bug</p>
+          <div class="detail">Microsoft&#39;s December Patch Tuesday fixed more than <strong>1,300</strong> vulnerabilities, including actively exploited flaws in <strong>Azure API Management</strong> and Exchange Server. Separately, Ars Technica reports that <strong>dozens</strong> of attacker groups are exploiting a critical Windows vulnerability to break into organizations&#39; cloud infrastructure and steal credentials.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Teams that delay patching are now competing against many attackers working at once, often with AI help.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a href="https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/" target="_blank" rel="noopener noreferrer">CrowdStrike</a></div>
+        </li>
+        <li>
+          <p class="headline">Discord starts replacing its Electron app with a new Rust client</p>
+          <div class="detail">Discord began an early-access rollout of <strong>Phoenix</strong>, a rebuilt app written in <strong>Rust</strong>, to Nitro subscribers. The desktop client drops Electron and the bundled Chromium it requires, and promises faster startup and lower memory use. An early Windows build used about <strong>290MB</strong> of RAM.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>When one of the best-known Electron apps leaves it, other teams are likely to look harder at lighter native frameworks.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a href="https://macrumors.com/2026/12/10/discord-rebuilt-app" target="_blank" rel="noopener noreferrer">MacRumors</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="cloud" style="--topic: var(--topic-cloud)">
+      <h2>Cloud &amp; Infrastructure <span class="count">2 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">EU names AWS and Azure its first cloud gatekeepers under the DMA</p>
+          <div class="detail">On <strong>December 8</strong>, the European Commission designated <strong>AWS</strong> and <strong>Microsoft Azure</strong> as gatekeepers under the <strong>Digital Markets Act</strong>, even though neither meets the law&#39;s usual size thresholds. They have until <strong>June 2027</strong> to comply with rules on data access and portability. Amazon says it will challenge the decision.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Europe&#39;s toughest tech law now covers cloud infrastructure, which could make it easier for EU businesses to switch providers.</span></div>
+          <div class="sources"><a href="https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2704_en.pdf" target="_blank" rel="noopener noreferrer">European Commission</a><a href="https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma" target="_blank" rel="noopener noreferrer">The Next Web</a><a href="https://www.itpro.com/it-infrastructure/cloud-services/aws-and-microsoft-ordered-to-bring-cloud-services-in-line-with-dma" target="_blank" rel="noopener noreferrer">ITPro</a></div>
+        </li>
+        <li>
+          <p class="headline">Google Cloud rolls out Gemini agent and &quot;minis&quot; AI coworkers to Workspace</p>
+          <div class="detail">Google began a global rollout of its <strong>Gemini agent</strong> across Workspace on <strong>December 9</strong>. It works across Google apps and connected services like Slack. Teams can build <strong>minis</strong>, specialized agents that get their own accounts. Admins can switch to Claude models, and OpenAI&#39;s are due next week.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Google is turning Workspace into an agent platform that runs several companies&#39; models, competing directly with Microsoft Copilot for office work.</span></div>
+          <div class="sources"><a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener noreferrer">Google Workspace Blog</a><a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" target="_blank" rel="noopener noreferrer">The Verge</a><a href="https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic" target="_blank" rel="noopener noreferrer">Axios</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="other" style="--topic: var(--topic-other)">
+      <h2>Other <span class="count">1 story</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">AI-driven cyberattacks knock unemployment systems offline in at least 17 states</p>
+          <div class="detail">AI-driven cyberattacks hit unemployment benefit systems in at least <strong>17 states</strong> over six days. At least <strong>seven</strong> states took their portals offline. Maryland declared a state of emergency over what Governor Wes Moore called a &quot;coordinated, AI driven&quot; attack, and federal officials have opened a criminal investigation.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI-assisted attackers can now take down public services people rely on for income, not just private companies.</span></div>
+          <div class="sources"><a href="https://www.techmeme.com/261211/p35#a261211p35" target="_blank" rel="noopener noreferrer">The New York Times via Techmeme</a><a href="https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/" target="_blank" rel="noopener noreferrer">Route Fifty</a><a href="https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states" target="_blank" rel="noopener noreferrer">GovTech</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      Sources: Techmeme Ride Home · The Verge · AWS News Blog · Ars Technica · TechCrunch · Techmeme · Hacker News<br />
+      Generated automatically by the tech-brief pipeline &middot; 2026-12-12T06:04:31.571Z
+    </footer>
+  </div>
+</body>
+</html>

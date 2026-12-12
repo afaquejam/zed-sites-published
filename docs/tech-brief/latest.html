@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Tech News — 2026-12-05</title>
+<title>Tech News — 2026-12-12</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&display=swap" rel="stylesheet" />
@@ -294,44 +294,46 @@
   <div class="app-bar">
     <div class="app-bar-inner">
       <p class="eyebrow">Weekly Tech Brief</p>
-      <h1>Tech News: <span class="date">Nov 28 – Dec 4, 2026</span></h1>
+      <h1>Tech News: <span class="date">Dec 5 – 11, 2026</span></h1>
       <nav class="topic-nav" aria-label="Topics">
         <a class="topic-chip" style="--topic: var(--topic-ai)" href="#ai">AI</a>
         <a class="topic-chip" style="--topic: var(--topic-consumer)" href="#consumer">Consumer Tech</a>
         <a class="topic-chip" style="--topic: var(--topic-business)" href="#business">Business &amp; Policy</a>
         <a class="topic-chip" style="--topic: var(--topic-swe)" href="#swe">Software Engineering</a>
         <a class="topic-chip" style="--topic: var(--topic-cloud)" href="#cloud">Cloud &amp; Infrastructure</a>
+        <a class="topic-chip" style="--topic: var(--topic-other)" href="#other">Other</a>
       </nav>
     </div>
   </div>
 
   <div class="wrap">
     <nav class="chip-nav" aria-label="Recent weeks">
-      <span class="chip active" aria-current="page"><span class="dow">Week of</span><span class="dom">Nov 28–Dec 4</span></span>
+      <span class="chip active" aria-current="page"><span class="dow">Week of</span><span class="dom">Dec 5–11</span></span>
+      <a class="chip" href="tech-brief-2026-12-05.html"><span class="dow">Week of</span><span class="dom">Nov 28–Dec 4</span></a>
     </nav>
 
-    <div class="thread"><span class="ct-label">This week's thread</span><span>AI codebreaking went from rumor to policy this week: labs found encryption flaws, the NSA demanded a fast post-quantum switch and developers started swapping keys, while Nvidia&#39;s China testimony unraveled.</span></div>
+    <div class="thread"><span class="ct-label">This week's thread</span><span>This was the week AI&#39;s power started meeting hard limits: Anthropic barred Claude from encryption-breaking work, Microsoft asked Congress for power to halt model releases, and AI-driven attacks knocked state unemployment systems offline.</span></div>
 
     <section class="topic" id="ai" style="--topic: var(--topic-ai)">
       <h2>AI <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">AI labs&#39; unreleased models find encryption flaws, and the NSA asks them to pause</p>
-          <div class="detail"><strong>Anthropic</strong> published proofs of two weaknesses in lattice-based post-quantum schemes that unreleased Claude models helped find, and said none is an imminent threat. The FT reports that a separate AI finding affects <strong>algorithms in use today</strong>. The NSA asked <strong>OpenAI</strong> and <strong>Anthropic</strong> to pause their cryptography research.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>If AI can find holes in math cryptographers trusted for decades, replacing encryption becomes urgent work instead of a slow, decade-long project.</span></div>
-          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39" target="_blank" rel="noopener noreferrer">Financial Times</a><a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html" target="_blank" rel="noopener noreferrer">The New York Times</a></div>
+          <p class="headline">OpenAI releases GPT-6.3 Astra, which natively understands video and audio</p>
+          <div class="detail">OpenAI&#39;s new flagship, <strong>GPT-6.3 Astra</strong>, takes in <strong>audio and video</strong> directly and adds a <strong>persistent Codex mode</strong> that can work for more than 24 hours. OpenAI rates it at the <strong>Critical</strong> threshold for cybersecurity capabilities. It beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A model that its own maker rates critical for cyber risk is rolling out widely just as Washington debates tighter control of frontier labs.</span></div>
+          <div class="sources"><a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI</a><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">The Verge</a></div>
         </li>
         <li>
-          <p class="headline">Anthropic adds a 14-day pause before new models help build their successors</p>
-          <div class="detail"><strong>Anthropic</strong> will wait <strong>14 days</strong> after training each frontier model before using it for research on future models. It says this is a limit on recursive self-improvement. It also pushed pretraining of its next model to <strong>January</strong>. In a new essay, <strong>Dario Amodei</strong> asked Congress to require a longer wait of 60 to 90 days.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>It is the first time a top lab has slowed its own development loop on purpose, and it gives lawmakers a working template to copy or argue over.</span></div>
-          <div class="sources"><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei</a><a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/" target="_blank" rel="noopener noreferrer">Reuters</a><a href="https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors" target="_blank" rel="noopener noreferrer">CoinTelegraph</a></div>
+          <p class="headline">Anthropic bans using Claude to develop ways to break widely used encryption</p>
+          <div class="detail">Since <strong>December 8</strong>, Anthropic&#39;s usage policy has barred using Claude to develop new attacks on widely used cryptography or to solve the math behind it. The ban covers every user, including members of its <strong>Cyber Verification Program</strong>. The NYT reports that Anthropic found an elliptic-curve weakness in <strong>October</strong>, and OpenAI largely replicated it in November.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI labs are now closing off whole research areas themselves, while cryptographers warn that defenders could be shut out too.</span></div>
+          <div class="sources"><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener noreferrer">Claude changelog</a><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ" target="_blank" rel="noopener noreferrer">The New York Times</a></div>
         </li>
         <li>
-          <p class="headline">Alibaba releases Qwen4-35B-A3B, the first open-weight model in its Qwen4 family</p>
-          <div class="detail"><strong>Alibaba</strong> released <strong>Qwen4-35B-A3B</strong> under the Apache-2.0 license. It is a mixture-of-experts model with about 3B active parameters that takes text, images and video, with a <strong>1M-token</strong> context window. Artificial Analysis ranked it first among open models of its size. It drew <strong>1,032 points</strong> on Hacker News.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>A small, capable model that is free to use and runs on modest hardware puts strong AI within reach of anyone who wants to run it locally.</span></div>
-          <div class="sources"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Hugging Face</a><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/" target="_blank" rel="noopener noreferrer">TechNode</a><a href="https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350" target="_blank" rel="noopener noreferrer">Let&#39;s Data Science</a></div>
+          <p class="headline">AI models settle a run of long-open math problems and find a dwarf planet</p>
+          <div class="detail">Nature reports OpenAI showed that a <strong>four-dimensional sphere</strong> can exist in infinitely many distinct forms, settling a decades-old question. One analysis counts <strong>32 of the 100</strong> most-studied open math problems solved since May, typically for about <strong>$100</strong> of compute. A PhD student also used Claude to find a new dwarf planet candidate.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI is moving from helping with research to producing results, which changes how science gets done and who gets credit.</span></div>
+          <div class="sources"><a href="https://www.nature.com/articles/d41586-026-03994-0" target="_blank" rel="noopener noreferrer">Nature</a><a href="https://defensesindepth.bio/quantifying-the-mathocalypse/" target="_blank" rel="noopener noreferrer">Defenses in Depth</a><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener noreferrer">Anthropic</a></div>
         </li>
       </ul>
     </section>
@@ -340,22 +342,22 @@
       <h2>Consumer Tech <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">DoorDash says hackers using AI tools stole customer data</p>
-          <div class="detail"><strong>DoorDash</strong> disclosed that attackers used AI tools in a <strong>November</strong> breach. They took customers&#39; names, email addresses, phone numbers and delivery addresses, and passwords and payment cards were not affected. The company did not say how many people were hit and warned customers to watch for phishing.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>It&#39;s one of the first big consumer breaches openly blamed on AI-assisted hacking, a sign that attacks are getting cheaper and faster.</span></div>
-          <div class="sources"><a href="https://cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429" target="_blank" rel="noopener noreferrer">Cybersecurity Dive</a><a href="https://therecord.media/doordash-data-breach-used-ai-tools" target="_blank" rel="noopener noreferrer">The Record</a></div>
+          <p class="headline">Samsung and Google&#39;s first Android XR glasses go on sale</p>
+          <div class="detail">Samsung&#39;s first <strong>Android XR</strong> glasses, built with Google, went on sale on <strong>December 10</strong> in the US and South Korea. They have no display and rely on audio. Warby Parker frames start at <strong>$395</strong>, Gentle Monster frames run up to $489, and the glasses also work with recent iPhones.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Google finally has a smart-glasses rival to Ray-Ban Meta on store shelves, and it costs less.</span></div>
+          <div class="sources"><a href="https://www.androidcentral.com/wearables/google-and-samsungs-smart-glasses-are-here-and-theyre-cheaper-than-metas" target="_blank" rel="noopener noreferrer">Android Central</a><a href="https://androidauthority.com/samsung-android-xr-smart-glass-pre-order-3734248" target="_blank" rel="noopener noreferrer">Android Authority</a></div>
         </li>
         <li>
-          <p class="headline">US bank application forms sent hashed Social Security numbers to Reddit and X</p>
-          <div class="detail">Researchers at <strong>Melurna</strong> found that account forms at <strong>eight</strong> US banks and credit unions sent hashed personal data, including SSNs, to Reddit or X ad pixels before applicants clicked submit. TechCrunch confirmed it at <strong>CIT Bank</strong>, and Northwest Bank paused the campaign.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Hashing doesn&#39;t hide a number this predictable, so ad trackers on financial sites can leak the most sensitive ID Americans have.</span></div>
-          <div class="sources"><a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/" target="_blank" rel="noopener noreferrer">Melurna</a><a href="https://malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x" target="_blank" rel="noopener noreferrer">Malwarebytes</a><a href="https://www.techrepublic.com/article/news-bank-application-forms-hashed-ssns-reddit-x/" target="_blank" rel="noopener noreferrer">TechRepublic</a></div>
+          <p class="headline">Rocket Money pays $27.5M to settle FTC claims it made canceling hard</p>
+          <div class="detail"><strong>Rocket Money</strong>, an app that promises to help people cancel unwanted subscriptions, will pay <strong>$27.5 million</strong> to settle FTC claims. The FTC said users had to get through as many as <strong>15 screens</strong> to cancel Rocket Money&#39;s own subscription.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>The FTC is still going after hard-to-cancel subscriptions, even from apps that sell themselves as the fix.</span></div>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
         </li>
         <li>
-          <p class="headline">Spotify Wrapped 2026 adds Audio Twins, a listening Time Machine and artist cards</p>
-          <div class="detail"><strong>Spotify</strong> released <strong>Wrapped 2026</strong> on December 2. <strong>Audio Twin</strong> matches you with an anonymous listener somewhere else in the world who has similar taste. <strong>Time Machine</strong> shows how your listening has changed since you joined. Artists and creators also get their own versions.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Wrapped is Spotify&#39;s biggest yearly marketing moment, and adding social features shows streaming apps want to be about connecting with people, not just playing music.</span></div>
-          <div class="sources"><a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes" target="_blank" rel="noopener noreferrer">Engadget</a><a href="https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-features-explained" target="_blank" rel="noopener noreferrer">Tom&#39;s Guide</a></div>
+          <p class="headline">myQ backs down after claiming irrevocable rights to customers&#39; camera footage</p>
+          <div class="detail">Smart garage and camera brand <strong>myQ</strong> told customers that from <strong>January 6</strong>, using its devices would mean granting it <strong>irrevocable</strong> rights to their footage. After a backlash, the company revised the terms.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A terms-of-service update can quietly claim what your home cameras record, and public pushback is often the only check.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/" target="_blank" rel="noopener noreferrer">Ars Technica</a></div>
         </li>
       </ul>
     </section>
@@ -364,22 +366,22 @@
       <h2>Business &amp; Policy <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">Jensen Huang admits some Nvidia chips reached China, and his top lawyer contradicts him</p>
-          <div class="detail">Under oath before House committees, <strong>Jensen Huang</strong> conceded that some Nvidia AI chips were diverted to China, reversing years of denials. A day later, general counsel <strong>Tim Teter</strong> gave testimony that lawmakers said contradicted Huang&#39;s account, and Teter raised concerns about Huang returning as CEO. A tense Senate hearing followed.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Nvidia now faces a leadership crisis and possibly tighter export rules while it is the company the AI buildout depends on most.</span></div>
-          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html" target="_blank" rel="noopener noreferrer">CNBC</a><a href="https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031" target="_blank" rel="noopener noreferrer">Politico</a></div>
+          <p class="headline">Tesla and SpaceX call off merger talks over valuation</p>
+          <div class="detail">Tesla ended merger talks with <strong>SpaceX</strong> on <strong>December 7</strong> after special committees at both companies couldn&#39;t agree on terms, including valuation, for a combination worth about <strong>$3.5 trillion</strong>. Tesla shares fell more than <strong>9%</strong>. The companies still plan to build their joint Terafab chip plant in Texas.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Musk&#39;s empire stays split, so Tesla shareholders won&#39;t get a stake in SpaceX&#39;s rockets, satellites and AI data centers.</span></div>
+          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.gpb.org/news/2026/12/07/tesla-and-spacex-call-off-merger-at-least-for-now" target="_blank" rel="noopener noreferrer">GPB</a></div>
         </li>
         <li>
-          <p class="headline">OpenAI struggles to close a smaller funding round as revenue growth stalls</p>
-          <div class="detail"><strong>OpenAI</strong> extended its deadline for investors after struggling to close a <strong>$20 billion</strong> round at a <strong>$1.25 trillion</strong> valuation, already cut from a $30 billion target. The WSJ reports it ended November at about <strong>$50 billion</strong> in annualized revenue. That is flat over two months and 20% below its own forecast.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Investors are pushing back on the biggest AI company&#39;s price, and that could make money harder to raise across the whole AI market.</span></div>
-          <div class="sources"><a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26" target="_blank" rel="noopener noreferrer">Financial Times</a><a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a><a href="https://futurism.com/artificial-intelligence/openai-financial-trouble" target="_blank" rel="noopener noreferrer">Futurism</a></div>
+          <p class="headline">Microsoft asks Congress for power to halt dangerous AI model releases</p>
+          <div class="detail">Microsoft president <strong>Brad Smith</strong> urged Congress to pass AI safety laws in the first half of <strong>2027</strong>. His asks include government power to halt or delay frontier model releases, mandatory testing, know-your-customer rules and limits on unchecked self-improvement. He warned that AI is &quot;slipping beyond our control.&quot;</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>When a top AI investor asks for a federal brake on releases, binding US rules look much more likely than voluntary pledges.</span></div>
+          <div class="sources"><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener noreferrer">Microsoft</a><a href="https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith" target="_blank" rel="noopener noreferrer">The Guardian</a><a href="https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases" target="_blank" rel="noopener noreferrer">GeekWire</a></div>
         </li>
         <li>
-          <p class="headline">NSA urges an immediate move to post-quantum encryption, backed by eight tech giants</p>
-          <div class="detail">The <strong>NSA</strong>, CISA and the National Cyber Director&#39;s office told organizations to speed up their move to post-quantum cryptography. They cited unnamed discoveries by AI labs alongside quantum risk. <strong>Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare</strong> and <strong>Oracle</strong> jointly backed adopting NIST&#39;s standards faster.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>A US government deadline backed by the biggest platforms turns post-quantum migration into required work for banks, agencies and their vendors.</span></div>
-          <div class="sources"><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Anthropic</a><a href="https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a><a href="https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html" target="_blank" rel="noopener noreferrer">CSO Online</a></div>
+          <p class="headline">Washington weighs &quot;soft nationalization&quot; of AI, starting with security clearances</p>
+          <div class="detail">Axios reports that US officials and AI labs are discussing <strong>soft nationalization</strong>, such as classifying frontier research. According to Reuters, the <strong>NSA</strong> is weighing security clearances for AI cryptography researchers and an early look at their findings. Many top researchers, including foreign citizens, could struggle to get cleared.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Government control of frontier research would change who can work at AI labs and what they&#39;re allowed to publish.</span></div>
+          <div class="sources"><a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance" target="_blank" rel="noopener noreferrer">Axios</a><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener noreferrer">Reuters</a><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
         </li>
       </ul>
     </section>
@@ -388,53 +390,59 @@
       <h2>Software Engineering <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">Amazon releases Ergo, an open-weight model built for coding agents</p>
-          <div class="detail">AWS released <strong>Amazon Ergo</strong> on Bedrock and Hugging Face under a free open-weight license. It is a <strong>1.1-trillion-parameter</strong> mixture-of-experts model built for agentic coding. Amazon says it leads US open models on seven coding benchmarks, though it trails China&#39;s Kimi K3.1 Pro on DeepSWE.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Amazon&#39;s entry gives developers a strong US-made open coding model, which matters as some tools drop Chinese open-weight models.</span></div>
-          <div class="sources"><a href="https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks" target="_blank" rel="noopener noreferrer">ITPro</a><a href="https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system" target="_blank" rel="noopener noreferrer">GeekWire</a><a href="https://www.nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775" target="_blank" rel="noopener noreferrer">The Next Platform</a></div>
+          <p class="headline">Open-weight models now handle about 80% of tokens on OpenRouter</p>
+          <div class="detail">The WSJ reports that on model marketplace <strong>OpenRouter</strong>, open-weight models went from about 20% of token usage in early 2025 to about <strong>80%</strong> by November 2026. Closed models still take most of the spending, but their share fell from about 90% to <strong>70%</strong>.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Developers are moving everyday workloads to cheap open models, many of them Chinese, which squeezes what OpenAI and Anthropic can charge.</span></div>
+          <div class="sources"><a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a></div>
         </li>
         <li>
-          <p class="headline">AWS Greenlight uses math to block AI agents from breaking business rules</p>
-          <div class="detail">AWS released <strong>Greenlight</strong> in preview. It is an automated reasoning service that turns business rules into formal logic and checks each <strong>AI agent</strong> action against them, blocking any that break a rule. It came alongside new Bedrock tools for routing and managing agents.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Provable limits on what agents can do address a big reason companies hesitate to let AI act on real systems and money.</span></div>
-          <div class="sources"><a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/" target="_blank" rel="noopener noreferrer">AWS News Blog</a><a href="https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem" target="_blank" rel="noopener noreferrer">Fast Company</a></div>
+          <p class="headline">Microsoft patches 1,300 flaws as attackers mass-exploit a critical Windows bug</p>
+          <div class="detail">Microsoft&#39;s December Patch Tuesday fixed more than <strong>1,300</strong> vulnerabilities, including actively exploited flaws in <strong>Azure API Management</strong> and Exchange Server. Separately, Ars Technica reports that <strong>dozens</strong> of attacker groups are exploiting a critical Windows vulnerability to break into organizations&#39; cloud infrastructure and steal credentials.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Teams that delay patching are now competing against many attackers working at once, often with AI help.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a href="https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/" target="_blank" rel="noopener noreferrer">CrowdStrike</a></div>
         </li>
         <li>
-          <p class="headline">Developers start replacing elliptic-curve keys as Tailscale ships post-quantum key exchange</p>
-          <div class="detail">After the NSA advisory, guides to finding and upgrading <strong>P-256</strong>, Ed25519 and Curve25519 SSH and PGP keys reached the top of Hacker News. A thread asking whether AI rediscovered a known attack drew <strong>1,006 points</strong>. <strong>Tailscale v1.106</strong> added post-quantum key exchange.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Swapping keys and protocols across servers, CI systems and VPNs is slow work, and engineering teams now have pressure to start it.</span></div>
-          <div class="sources"><a href="https://tailscale.com/blog/pqc-key-exchange" target="_blank" rel="noopener noreferrer">Tailscale</a><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys" target="_blank" rel="noopener noreferrer">Seth Larson</a><a href="https://news.ycombinator.com/item?id=50762585" target="_blank" rel="noopener noreferrer">Hacker News</a></div>
+          <p class="headline">Discord starts replacing its Electron app with a new Rust client</p>
+          <div class="detail">Discord began an early-access rollout of <strong>Phoenix</strong>, a rebuilt app written in <strong>Rust</strong>, to Nitro subscribers. The desktop client drops Electron and the bundled Chromium it requires, and promises faster startup and lower memory use. An early Windows build used about <strong>290MB</strong> of RAM.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>When one of the best-known Electron apps leaves it, other teams are likely to look harder at lighter native frameworks.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a href="https://macrumors.com/2026/12/10/discord-rebuilt-app" target="_blank" rel="noopener noreferrer">MacRumors</a></div>
         </li>
       </ul>
     </section>
 
     <section class="topic" id="cloud" style="--topic: var(--topic-cloud)">
-      <h2>Cloud &amp; Infrastructure <span class="count">3 stories</span></h2>
+      <h2>Cloud &amp; Infrastructure <span class="count">2 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">AWS re:Invent brings a faster Trainium chip, data tools for agents and AI office apps</p>
-          <div class="detail">At <strong>re:Invent</strong>, AWS showed the <strong>Trainium3SR</strong> system for faster inference and new database and analytics features that let AI agents query business data cheaply. It also announced AI-native docs, spreadsheets and slides in <strong>AWS Quick</strong>, going into preview in December and January.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>AWS is betting its cloud growth on agent workloads and is now taking on Microsoft 365 and Google Workspace directly.</span></div>
-          <div class="sources"><a href="https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/" target="_blank" rel="noopener noreferrer">AWS News Blog</a><a href="https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/" target="_blank" rel="noopener noreferrer">GeekWire</a><a href="https://aa.com.tr/en/americas/amazon-unveils-open-weight-ergo-ai-model-faster-inference-chip/4144559" target="_blank" rel="noopener noreferrer">Anadolu Agency</a></div>
+          <p class="headline">EU names AWS and Azure its first cloud gatekeepers under the DMA</p>
+          <div class="detail">On <strong>December 8</strong>, the European Commission designated <strong>AWS</strong> and <strong>Microsoft Azure</strong> as gatekeepers under the <strong>Digital Markets Act</strong>, even though neither meets the law&#39;s usual size thresholds. They have until <strong>June 2027</strong> to comply with rules on data access and portability. Amazon says it will challenge the decision.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Europe&#39;s toughest tech law now covers cloud infrastructure, which could make it easier for EU businesses to switch providers.</span></div>
+          <div class="sources"><a href="https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2704_en.pdf" target="_blank" rel="noopener noreferrer">European Commission</a><a href="https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma" target="_blank" rel="noopener noreferrer">The Next Web</a><a href="https://www.itpro.com/it-infrastructure/cloud-services/aws-and-microsoft-ordered-to-bring-cloud-services-in-line-with-dma" target="_blank" rel="noopener noreferrer">ITPro</a></div>
         </li>
         <li>
-          <p class="headline">Nvidia unveils Kyber Galaxy, a Rubin AI system built for orbit with SpaceX</p>
-          <div class="detail"><strong>Nvidia</strong> unveiled <strong>Kyber Galaxy</strong>, a radiation-hardened version of its Vera Rubin rack that fits <strong>72 Rubin GPUs</strong> in a third of the size. It uses deployable radiators for cooling. It&#39;s designed for SpaceX&#39;s planned AI satellites, which are set to start launching in <strong>2027</strong>.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>It&#39;s the first serious hardware for orbital data centers, a bet that power and cooling limits on Earth will push AI compute into space.</span></div>
-          <div class="sources"><a href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html" target="_blank" rel="noopener noreferrer">CNBC</a><a href="https://siliconangle.com/2026/12/01/nvidia-introduces-kyber-galaxy-computing-system-for-ai-satellites/" target="_blank" rel="noopener noreferrer">SiliconANGLE</a><a href="https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/" target="_blank" rel="noopener noreferrer">Via Satellite</a></div>
+          <p class="headline">Google Cloud rolls out Gemini agent and &quot;minis&quot; AI coworkers to Workspace</p>
+          <div class="detail">Google began a global rollout of its <strong>Gemini agent</strong> across Workspace on <strong>December 9</strong>. It works across Google apps and connected services like Slack. Teams can build <strong>minis</strong>, specialized agents that get their own accounts. Admins can switch to Claude models, and OpenAI&#39;s are due next week.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Google is turning Workspace into an agent platform that runs several companies&#39; models, competing directly with Microsoft Copilot for office work.</span></div>
+          <div class="sources"><a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener noreferrer">Google Workspace Blog</a><a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" target="_blank" rel="noopener noreferrer">The Verge</a><a href="https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic" target="_blank" rel="noopener noreferrer">Axios</a></div>
         </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="other" style="--topic: var(--topic-other)">
+      <h2>Other <span class="count">1 story</span></h2>
+      <ul class="items">
         <li>
-          <p class="headline">Amazon books 120 more Blue Origin launches for its next-generation Leo satellites</p>
-          <div class="detail"><strong>Amazon</strong> ordered <strong>120</strong> additional New Glenn launches to put more than <strong>5,000</strong> second-generation and direct-to-device Leo satellites in orbit starting in 2029. The deal includes a dedicated launch pad at Cape Canaveral. New Glenn is currently grounded after a pad explosion in May.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>It&#39;s one of the largest launch orders ever and shows Amazon is committed to competing with Starlink, even though the rocket it depends on is still unproven.</span></div>
-          <div class="sources"><a href="https://aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal" target="_blank" rel="noopener noreferrer">About Amazon</a><a href="https://www.geekwire.com/2026/amazon-leo-signs-120-launch-deal-with-blue-origin-to-deploy-thousands-of-its-next-gen-satellites/" target="_blank" rel="noopener noreferrer">GeekWire</a><a href="https://www.satellitetoday.com/launch/2026/12/03/amazon-doubles-down-on-blue-origin-with-120-launch-order/" target="_blank" rel="noopener noreferrer">Via Satellite</a></div>
+          <p class="headline">AI-driven cyberattacks knock unemployment systems offline in at least 17 states</p>
+          <div class="detail">AI-driven cyberattacks hit unemployment benefit systems in at least <strong>17 states</strong> over six days. At least <strong>seven</strong> states took their portals offline. Maryland declared a state of emergency over what Governor Wes Moore called a &quot;coordinated, AI driven&quot; attack, and federal officials have opened a criminal investigation.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI-assisted attackers can now take down public services people rely on for income, not just private companies.</span></div>
+          <div class="sources"><a href="https://www.techmeme.com/261211/p35#a261211p35" target="_blank" rel="noopener noreferrer">The New York Times via Techmeme</a><a href="https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/" target="_blank" rel="noopener noreferrer">Route Fifty</a><a href="https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states" target="_blank" rel="noopener noreferrer">GovTech</a></div>
         </li>
       </ul>
     </section>
 
     <footer>
       Sources: Techmeme Ride Home · The Verge · AWS News Blog · Ars Technica · TechCrunch · Techmeme · Hacker News<br />
-      Generated automatically by the tech-brief pipeline &middot; 2026-12-09T08:21:52.395Z
+      Generated automatically by the tech-brief pipeline &middot; 2026-12-12T06:04:31.571Z
     </footer>
   </div>
 </body>
