@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T09:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "🏦",
+          "detail": "The **S&P 500** fell **3.16%** on the week to 7,066.17, and the Nasdaq lost 2.48%, its second straight losing week.",
+          "why": "The Fed raised rates a quarter point Wednesday to 4.00–4.25% and signaled two more hikes in 2027.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "All three major indexes dropped about **3%** on Thursday, led by tech and AI cloud names.",
+          "why": "Nscale paused a West Virginia data center over funding problems, raising doubts about how the AI build-out gets financed.",
+          "sourceName": "TipRanks",
+          "sourceUrl": "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
+        },
+        {
+          "emoji": "🛢️",
+          "detail": "Chips staged a Friday rebound, with the semiconductor index up **4.24%**, while energy stocks slid as oil fell more than 5%.",
+          "why": "Easing Middle East tensions and fears of a global slowdown pushed oil down, while beaten-up chip stocks drew bargain hunters.",
+          "sourceName": "MLQ.ai",
+          "sourceUrl": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "The iShares Core MSCI EM ETF fell **2.72%** on the week to $70.04, roughly in line with the S&P 500 and hit by Thursday's selloff.",
+          "why": "The Fed hike and the AI funding scare hit Asian tech heavyweights, which dominate the EM index.",
+          "sourceName": "Longbridge",
+          "sourceUrl": "https://longbridge.com/en/news/308540550"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Sensex** rose **0.96%** to 84,605, India's second straight weekly gain despite the global selloff.",
+          "why": "Falling crude helps India as a big oil importer, and about ₹18,000 crore of domestic fund buying offset the Fed's hawkish signal.",
+          "sourceName": "HDFC Sky",
+          "sourceUrl": "https://hdfcsky.com/news/sensex-gains-808-points-to-84605-as-5percent-crude-crash-and-rs18000-crore-dii-buying-offset-feds-hawkish-2027-rate-signal"
+        },
+        {
+          "emoji": "📉",
+          "detail": "The US **Russell 2000** did worst of the major gauges, falling **4.6%** on the week to 2,646.16.",
+          "why": "Small firms rely more on borrowing, so a rate hike with more to come hurts them most.",
+          "sourceName": "Ad-hoc-news",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-3-prozent-lower-at-2-646-16-as-oil-eases/70666726"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** bounced early in the week toward $48,600, then slid about 8% after the Fed hike to around **$46,700** by Friday.",
+          "why": "Higher rates hurt riskier assets, and fear in the market sat near its extreme as ETF selling continued.",
+          "sourceName": "CoinStats",
+          "sourceUrl": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+        },
+        {
+          "emoji": "⏳",
+          "detail": "**Ether** recovered from a $1,330 low but stalled at $1,516 and ended the week near **$1,450**.",
+          "why": "About 1.5 million ETH lined up to leave staking, a supply overhang that capped any rally.",
+          "sourceName": "FX Leaders",
+          "sourceUrl": "https://www.fxleaders.com/news/2026/12/07/ethereum-price-rejected-at-1516-as-staking-exit-queue-nears-1mn-eth/"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** was turned back at $61.96 early in the week and slipped below **$60**, trading near $57 late in the week.",
+          "why": "Spot SOL ETFs returned to outflows, including Tuesday's biggest daily exit since November 10.",
+          "sourceName": "FXStreet",
+          "sourceUrl": "https://www.fxstreet.com/cryptocurrencies/news/solana-price-forecast-sol-struggles-as-etf-outflows-return-202612090605"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "Spot **gold** was on track for a weekly loss of about **1.7%**, recovering to roughly $3,728 Friday after dipping to $3,641.",
+          "why": "The Fed's hike and its signal of more to come lifted the dollar, making non-yielding gold less attractive.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "The Fed's December hike and its signal of two more raised borrowing costs just as an AI data-center funding scare hit, pulling down stocks, small caps, crypto and gold together while cheaper oil spared India."
+}
