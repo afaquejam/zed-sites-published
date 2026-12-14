@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "**Tuesday's November PPI** is expected to fall 0.2%, then **Wednesday's retail sales** are seen flat, with the S&P 500 starting the week at 7,066.",
+          "why": "Soft prints could cool the roughly 77% betting odds of a January hike. Hot ones would make that hike look certain.",
+          "sourceName": "Unusual Whales",
+          "sourceUrl": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "**Oracle** reports Monday after the close and **Micron** on Thursday after the close. These are the week's big tests of AI cloud and memory-chip demand for the Nasdaq.",
+          "why": "After last week's data-center funding scare, upbeat AI spending guidance could extend Friday's chip rebound. Cuts would deepen the selloff.",
+          "sourceName": "Stocktitan",
+          "sourceUrl": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026"
+        },
+        {
+          "emoji": "🗓️",
+          "detail": "**Friday's triple witching**, the year's last big options and futures expiry, lands with the S&P 500 about 10% below its October record.",
+          "why": "Large expiring positions after a sharp drop can swing prices hard in either direction late in the week.",
+          "sourceName": "TheStreet Pro",
+          "sourceUrl": "https://pro.thestreet.com/market-commentary/the-week-ahead-can-micron-oracle-ppi-and-triple-witching-unlock-seasonality"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "**China's November activity data** comes out Tuesday, and the **Bank of Japan** decides Friday, where a hike to **1.5%** is widely expected.",
+          "why": "Weak Chinese data or a firmer dollar would keep pressure on Asian stocks, which dominate the EM index.",
+          "sourceName": "Newsquawk",
+          "sourceUrl": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "**India's November CPI** comes out Monday at 4 p.m. IST, with economists expecting **6.3%**. That is up from 6.09% and above the RBI's 6% upper limit.",
+          "why": "A hotter print raises the odds of more RBI hikes. Cheaper crude is the offsetting support for the Sensex.",
+          "sourceName": "Business Today",
+          "sourceUrl": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
+        },
+        {
+          "emoji": "📊",
+          "detail": "The US **Russell 2000** starts at **2,646** with a freshly reshuffled lineup after its reconstitution took effect last Thursday. Tuesday's PPI is its first test.",
+          "why": "Small firms borrow heavily, so they react most to January hike odds, and the new index lineup may move sharply.",
+          "sourceName": "Vistamark",
+          "sourceUrl": "https://vistamark.com/insights/markets-at-a-glance/"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** starts near **$46,700**, and **Tuesday's PPI** and **Wednesday's retail sales** are the main scheduled tests after spot ETFs turned to December outflows.",
+          "why": "Cooler data could ease hike fears and slow ETF selling. Hot data would add pressure on riskier assets.",
+          "sourceName": "crypto.news",
+          "sourceUrl": "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/"
+        },
+        {
+          "emoji": "⏳",
+          "detail": "**Ether** sits near **$1,470** with about **1.5 million ETH** waiting to leave staking. That is a 27-day queue, partly because MetaMask closes its staking service in January.",
+          "why": "Steady unstaking frees supply that holders could sell, which may cap rallies all week.",
+          "sourceName": "Bitcoin.com News",
+          "sourceUrl": "https://news.bitcoin.com/featured/ethereums-2-2b-staking-exodus-leaves-validators-waiting-27-days/"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** starts near **$58**, below the $60 level analysts want reclaimed, as spot SOL ETFs keep losing money.",
+          "why": "Analysts see a break below $52 support possibly opening a slide toward $45, especially if US data revives hike fears.",
+          "sourceName": "Blockchain.News",
+          "sourceUrl": "https://blockchain.news/news/20261213-price-prediction-price-sol-58-action-stays-pinned-below-resistance"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "Spot **gold** starts near **$3,726**, and **Tuesday's US PPI** is the main catalyst, with the dollar holding above 105 after the Fed's hike.",
+          "why": "Softer inflation would weaken the dollar and help gold. A hot print strengthens the case for more Fed hikes.",
+          "sourceName": "FXEmpire",
+          "sourceUrl": "https://fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-hike-bets-weigh-ahead-of-us-ppi-1651963"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "US inflation and spending data, then expected ECB, BoE and BoJ hikes on Thursday and Friday, will show whether global rate hikes keep lifting the dollar and borrowing costs, which hit stocks, crypto and gold last week."
+}
