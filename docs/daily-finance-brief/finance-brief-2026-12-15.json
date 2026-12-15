@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T09:30:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The **S&P 500** fell 1.15% to 6,984.58 on Monday and the Nasdaq lost 1.18% to 23,308.75. Both had been up nearly 1% in the morning.",
+          "why": "Doubts about how AI data centers will be paid for, along with rate worries, hit chipmakers, the biggest tech stocks and banks.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "**Oracle** beat forecasts with $22.1 billion in quarterly revenue, but it said its contracted backlog shrank.",
+          "why": "New US limits on remote access to advanced AI chips cut into its booked orders, which revived fears about AI demand.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-chipmakers-slide-033148654.html"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "November **producer prices** come out Tuesday, and markets already see a strong chance of another Fed hike in January.",
+          "why": "A hot reading would add to the case for more hikes, which is already weighing on stocks.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/15/gold-price-today-federal-reserve-metals.html"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🔻",
+          "detail": "Korea's **Kospi** fell about 4% below 5,000 on Tuesday and Taiwan dropped about 2% to a three-week low, undoing last week's chip rebound.",
+          "why": "Oracle's results did not ease worries about AI returns, so investors sold SK Hynix, Samsung and other chipmakers.",
+          "sourceName": "investingLive",
+          "sourceUrl": "https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/"
+        },
+        {
+          "emoji": "🤝",
+          "detail": "The **Sensex** slipped about 0.4% to 84,272 early Tuesday, even though India and the US had just signed a trade agreement.",
+          "why": "Selling on Wall Street and in Asia outweighed the trade deal, and rising crude oil is fueling inflation worries.",
+          "sourceName": "HDFC SKY",
+          "sourceUrl": "https://hdfcsky.com/news/bse-nse-sensex-december-15-2026-open-report-sensex-nifty-slip-in-early-trade-as-weak-global-cues-offset-india-us-trade-deal"
+        },
+        {
+          "emoji": "🐢",
+          "detail": "The US **Russell 2000** fell 1% to 2,620.58 on Monday. That erased its post-Fed rebound and put it about 4% below last Wednesday's close.",
+          "why": "More expected rate hikes hurt small companies most, because they rely more on borrowed money.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** fell about 4% to near $45,000, giving back the post-Fed rally that took it to about $50,000.",
+          "why": "US spot bitcoin ETFs lost $289 million on Monday as AI worries spread from tech stocks to crypto.",
+          "sourceName": "EconoTimes",
+          "sourceUrl": "https://econotimes.com/U-S-Spot-Bitcoin-and-Ether-ETFs-Post-Combined-335-5-Million-Outflow-1786630"
+        },
+        {
+          "emoji": "🔷",
+          "detail": "**Ether** dropped about 6% to around $1,370, losing its breakout above $1,500.",
+          "why": "Ether funds lost money for an 11th straight week, and they shed another $46.5 million on Monday.",
+          "sourceName": "KuCoin",
+          "sourceUrl": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** fell about 4% to around $55, back below the level where its post-Fed bounce began.",
+          "why": "Fear swept the crypto market and a stronger dollar on rate-hike bets hit riskier coins.",
+          "sourceName": "FXStreet",
+          "sourceUrl": "https://fxstreet.com/cryptocurrencies/news/top-altcoins-price-forecast-ripple-cardano-and-solana-remain-weak-with-downside-bias-202612150446"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** fell nearly 2% on Monday to a low of $3,653.89, then steadied near $3,672 early Tuesday ahead of US producer price data.",
+          "why": "Higher oil prices raised inflation fears and bets on more Fed hikes, which makes gold, which pays no interest, less attractive.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/15/gold-price-today-federal-reserve-metals.html"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Oracle's shrinking backlog renewed doubts about AI returns, and oil-driven inflation fears raised the odds of a January Fed hike. Together they pushed chip stocks, small caps, crypto and gold lower."
+}

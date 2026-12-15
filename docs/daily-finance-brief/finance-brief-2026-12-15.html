@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Finance News — 2026-12-15</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&display=swap" rel="stylesheet" />
+<style>
+  /* ---------- Material Design 3 — dark by default, light on OS preference ---------- */
+  :root {
+    --md-sys-color-surface: #0e1116;
+    --md-sys-color-surface-container-low: #161b22;
+    --md-sys-color-surface-container: #1b212b;
+    --md-sys-color-surface-container-high: #252d3a;
+    --md-sys-color-surface-container-highest: #303a49;
+    --md-sys-color-on-surface: #e3e8ef;
+    --md-sys-color-on-surface-variant: #c0c8d4;
+    --md-sys-color-outline: #8b94a3;
+    --md-sys-color-outline-variant: #3a4250;
+    --md-sys-color-primary: #5b9bff;
+    --md-sys-color-on-primary: #002d6e;
+    --md-sys-color-primary-container: #0a4bb0;
+    --md-sys-color-on-primary-container: #d8e6ff;
+    --md-sys-color-secondary-container: #243352;
+    --md-sys-color-on-secondary-container: #d8e6ff;
+    --finance-gain: #57d98a;
+    --finance-loss: #ff8a9b;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --md-sys-color-surface: #fbfcff;
+      --md-sys-color-surface-container-low: #f1f4fb;
+      --md-sys-color-surface-container: #e9eef8;
+      --md-sys-color-surface-container-high: #e3e9f4;
+      --md-sys-color-surface-container-highest: #dde4f1;
+      --md-sys-color-on-surface: #191c22;
+      --md-sys-color-on-surface-variant: #414855;
+      --md-sys-color-outline: #717988;
+      --md-sys-color-outline-variant: #c1c8d6;
+      --md-sys-color-primary: #0b57d0;
+      --md-sys-color-on-primary: #ffffff;
+      --md-sys-color-primary-container: #d8e6ff;
+      --md-sys-color-on-primary-container: #001a41;
+      --md-sys-color-secondary-container: #dce6ff;
+      --md-sys-color-on-secondary-container: #101d34;
+      --finance-gain: #0f7a3d;
+      --finance-loss: #c4183c;
+      color-scheme: light;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: "Roboto Flex", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-optical-sizing: auto;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 840px; margin: 0 auto; padding: 0 16px 56px; }
+
+  /* ---------- Top app bar ---------- */
+  .app-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--md-sys-color-surface);
+    padding: 28px 0 12px;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+  .app-bar-inner { max-width: 840px; margin: 0 auto; padding: 0 16px; }
+  .eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--md-sys-color-primary);
+    margin: 0 0 4px;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0;
+    color: var(--md-sys-color-on-surface);
+  }
+  h1 .date { color: var(--md-sys-color-primary); }
+  /* ---------- Day nav (the only nav: 7 rolling days, MD3 chips) ----------
+     One chip per published date. Tue–Fri are dailies; the Saturday chip is that
+     week's wrap and the Monday chip the week-ahead outlook, both flagged by a
+     third `.kind` line. `align-items: stretch` (the flex default) keeps the
+     two- and three-line chips the same height. */
+  nav.chip-nav {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 16px 0 4px;
+    margin: 0 0 8px;
+    scrollbar-width: none;
+  }
+  nav.chip-nav::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 64px;
+    padding: 8px 14px;
+    border-radius: 16px;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    background: transparent;
+    color: var(--md-sys-color-on-surface-variant);
+    text-decoration: none;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .chip:hover { background: var(--md-sys-color-surface-container-high); }
+  .chip .dow { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+  .chip .dom { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+  .chip .kind {
+    margin-top: 2px;
+    font-size: 0.625rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--md-sys-color-primary);
+  }
+  .chip.active {
+    background: var(--md-sys-color-primary-container);
+    border-color: transparent;
+    color: var(--md-sys-color-on-primary-container);
+    pointer-events: none;
+  }
+  .chip.active .kind { color: inherit; opacity: 0.75; }
+
+  /* ---------- Section cards ---------- */
+  section.brief-section {
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: 24px;
+    padding: 20px 24px 8px;
+    margin-bottom: 16px;
+  }
+  section.brief-section h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.375rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    margin: 0 0 4px;
+    color: var(--md-sys-color-on-surface);
+  }
+  section.brief-section h2::before {
+    content: "";
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--md-sys-color-primary);
+  }
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  ul.items li {
+    padding: 16px 0;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+  }
+  ul.items li:first-child { border-top: none; }
+  .detail {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface);
+    line-height: 1.45;
+    font-variant-numeric: tabular-nums;
+  }
+  .detail .emoji {
+    display: inline-block;
+    margin-right: 8px;
+    font-size: 1.15em;
+    line-height: 1;
+    /* keep multicolor emoji from being tinted and align nicely */
+    font-variant-numeric: normal;
+  }
+  .detail strong, .cross-cutting strong {
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+  }
+  .why {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: var(--md-sys-color-surface-container-high);
+    font-size: 0.875rem;
+    color: var(--md-sys-color-on-surface-variant);
+    font-variant-numeric: tabular-nums;
+  }
+  .why-label {
+    flex: 0 0 auto;
+    color: var(--md-sys-color-primary);
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding-top: 2px;
+  }
+  .source { margin-top: 8px; font-size: 0.75rem; }
+  .source a {
+    color: var(--md-sys-color-primary);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .source a:hover { text-decoration: underline; }
+
+  /* ---------- Cross-cutting insight banner ---------- */
+  .cross-cutting {
+    display: flex;
+    gap: 12px;
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-radius: 20px;
+    padding: 18px 20px;
+    margin-top: 24px;
+    font-size: 0.9375rem;
+  }
+  .cross-cutting .ct-label {
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding-top: 2px;
+  }
+  footer {
+    margin-top: 32px;
+    color: var(--md-sys-color-outline);
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  /* ---------- Mobile ---------- */
+  @media (max-width: 600px) {
+    .app-bar { padding-top: 20px; }
+    .wrap { padding: 0 14px 40px; }
+    .app-bar-inner { padding: 0 14px; }
+    section.brief-section { padding: 16px 16px 4px; border-radius: 20px; }
+    section.brief-section h2 { font-size: 1.25rem; }
+    .cross-cutting { flex-direction: column; gap: 6px; }
+  }
+</style>
+</head>
+<body>
+  <div class="app-bar">
+    <div class="app-bar-inner">
+      <p class="eyebrow">Daily Market Brief</p>
+      <h1>Finance News: <span class="date">December 15, 2026</span></h1>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <nav class="chip-nav day-nav" aria-label="Recent briefs">
+      <span class="chip active" aria-current="page"><span class="dow">Tue</span><span class="dom">Dec 15</span></span>
+      <a class="chip" href="finance-brief-outlook-2026-12-14.html"><span class="dow">Mon</span><span class="dom">Dec 14</span><span class="kind">Week ahead</span></a>
+      <a class="chip" href="finance-brief-weekly-2026-12-12.html"><span class="dow">Sat</span><span class="dom">Dec 12</span><span class="kind">Wrap</span></a>
+      <a class="chip" href="finance-brief-2026-12-10.html"><span class="dow">Thu</span><span class="dom">Dec 10</span></a>
+      <a class="chip" href="finance-brief-2026-12-09.html"><span class="dow">Wed</span><span class="dom">Dec 9</span></a>
+      <a class="chip" href="finance-brief-2026-12-08.html"><span class="dow">Tue</span><span class="dom">Dec 8</span></a>
+      <a class="chip" href="finance-brief-weekly-2026-12-05.html"><span class="dow">Sat</span><span class="dom">Dec 5</span><span class="kind">Wrap</span></a>
+    </nav>
+
+    <section class="brief-section" id="usa">
+    <h2>USA</h2>
+    <ul class="items">
+      <li>
+    <div class="detail"><span class="emoji">📉</span>The <strong>S&amp;P 500</strong> fell 1.15% to 6,984.58 on Monday and the Nasdaq lost 1.18% to 23,308.75. Both had been up nearly 1% in the morning.</div>
+    <div class="why"><span class="why-label">Why</span> Doubts about how AI data centers will be paid for, along with rate worries, hit chipmakers, the biggest tech stocks and banks.</div>
+    <div class="source"><a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html" target="_blank" rel="noopener noreferrer">Yahoo Finance</a></div>
+  </li>
+<li>
+    <div class="detail"><span class="emoji">🤖</span><strong>Oracle</strong> beat forecasts with $22.1 billion in quarterly revenue, but it said its contracted backlog shrank.</div>
+    <div class="why"><span class="why-label">Why</span> New US limits on remote access to advanced AI chips cut into its booked orders, which revived fears about AI demand.</div>
+    <div class="source"><a href="https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-chipmakers-slide-033148654.html" target="_blank" rel="noopener noreferrer">Yahoo Finance</a></div>
+  </li>
+<li>
+    <div class="detail"><span class="emoji">🏦</span>November <strong>producer prices</strong> come out Tuesday, and markets already see a strong chance of another Fed hike in January.</div>
+    <div class="why"><span class="why-label">Why</span> A hot reading would add to the case for more hikes, which is already weighing on stocks.</div>
+    <div class="source"><a href="https://www.cnbc.com/2026/12/15/gold-price-today-federal-reserve-metals.html" target="_blank" rel="noopener noreferrer">CNBC</a></div>
+  </li>
+    </ul>
+  </section>
+<section class="brief-section" id="emsmallcaps">
+    <h2>Emerging Markets and Small Caps</h2>
+    <ul class="items">
+      <li>
+    <div class="detail"><span class="emoji">🔻</span>Korea&#39;s <strong>Kospi</strong> fell about 4% below 5,000 on Tuesday and Taiwan dropped about 2% to a three-week low, undoing last week&#39;s chip rebound.</div>
+    <div class="why"><span class="why-label">Why</span> Oracle&#39;s results did not ease worries about AI returns, so investors sold SK Hynix, Samsung and other chipmakers.</div>
+    <div class="source"><a href="https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/" target="_blank" rel="noopener noreferrer">investingLive</a></div>
+  </li>
+<li>
+    <div class="detail"><span class="emoji">🤝</span>The <strong>Sensex</strong> slipped about 0.4% to 84,272 early Tuesday, even though India and the US had just signed a trade agreement.</div>
+    <div class="why"><span class="why-label">Why</span> Selling on Wall Street and in Asia outweighed the trade deal, and rising crude oil is fueling inflation worries.</div>
+    <div class="source"><a href="https://hdfcsky.com/news/bse-nse-sensex-december-15-2026-open-report-sensex-nifty-slip-in-early-trade-as-weak-global-cues-offset-india-us-trade-deal" target="_blank" rel="noopener noreferrer">HDFC SKY</a></div>
+  </li>
+<li>
+    <div class="detail"><span class="emoji">🐢</span>The US <strong>Russell 2000</strong> fell 1% to 2,620.58 on Monday. That erased its post-Fed rebound and put it about 4% below last Wednesday&#39;s close.</div>
+    <div class="why"><span class="why-label">Why</span> More expected rate hikes hurt small companies most, because they rely more on borrowed money.</div>
+    <div class="source"><a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html" target="_blank" rel="noopener noreferrer">Yahoo Finance</a></div>
+  </li>
+    </ul>
+  </section>
+<section class="brief-section" id="crypto">
+    <h2>Crypto</h2>
+    <ul class="items">
+      <li>
+    <div class="detail"><span class="emoji">₿</span><strong>Bitcoin</strong> fell about 4% to near $45,000, giving back the post-Fed rally that took it to about $50,000.</div>
+    <div class="why"><span class="why-label">Why</span> US spot bitcoin ETFs lost $289 million on Monday as AI worries spread from tech stocks to crypto.</div>
+    <div class="source"><a href="https://econotimes.com/U-S-Spot-Bitcoin-and-Ether-ETFs-Post-Combined-335-5-Million-Outflow-1786630" target="_blank" rel="noopener noreferrer">EconoTimes</a></div>
+  </li>
+<li>
+    <div class="detail"><span class="emoji">🔷</span><strong>Ether</strong> dropped about 6% to around $1,370, losing its breakout above $1,500.</div>
+    <div class="why"><span class="why-label">Why</span> Ether funds lost money for an 11th straight week, and they shed another $46.5 million on Monday.</div>
+    <div class="source"><a href="https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026" target="_blank" rel="noopener noreferrer">KuCoin</a></div>
+  </li>
+<li>
+    <div class="detail"><span class="emoji">☀️</span><strong>Solana</strong> fell about 4% to around $55, back below the level where its post-Fed bounce began.</div>
+    <div class="why"><span class="why-label">Why</span> Fear swept the crypto market and a stronger dollar on rate-hike bets hit riskier coins.</div>
+    <div class="source"><a href="https://fxstreet.com/cryptocurrencies/news/top-altcoins-price-forecast-ripple-cardano-and-solana-remain-weak-with-downside-bias-202612150446" target="_blank" rel="noopener noreferrer">FXStreet</a></div>
+  </li>
+    </ul>
+  </section>
+<section class="brief-section" id="commodities">
+    <h2>Commodities</h2>
+    <ul class="items">
+      <li>
+    <div class="detail"><span class="emoji">🥇</span><strong>Gold</strong> fell nearly 2% on Monday to a low of $3,653.89, then steadied near $3,672 early Tuesday ahead of US producer price data.</div>
+    <div class="why"><span class="why-label">Why</span> Higher oil prices raised inflation fears and bets on more Fed hikes, which makes gold, which pays no interest, less attractive.</div>
+    <div class="source"><a href="https://www.cnbc.com/2026/12/15/gold-price-today-federal-reserve-metals.html" target="_blank" rel="noopener noreferrer">CNBC</a></div>
+  </li>
+    </ul>
+  </section>
+
+    <div class="cross-cutting"><span class="ct-label">Common thread</span><span>Oracle&#39;s shrinking backlog renewed doubts about AI returns, and oil-driven inflation fears raised the odds of a January Fed hike. Together they pushed chip stocks, small caps, crypto and gold lower.</span></div>
+
+    <footer>Generated automatically by the finance-brief pipeline &middot; 2026-12-15T09:30:00Z</footer>
+  </div>
+</body>
+</html>
