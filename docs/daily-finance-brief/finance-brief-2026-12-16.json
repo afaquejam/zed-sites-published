@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The **S&P 500** fell 1.30% to 6,893.46 on Tuesday and the Nasdaq lost 0.87% to 23,106.43, a second straight losing day.",
+          "why": "Core producer prices rose 0.4% in November, twice the forecast, which raised bets on another Fed hike.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "**Oracle** jumped about **9.9%**, the best stock in the S&P 500, but beaten-down tech names did not join the rally.",
+          "why": "Oracle unveiled $42 billion in new cloud contracts with Google and Meta, which eased fears about its shrinking backlog.",
+          "sourceName": "Seeking Alpha",
+          "sourceUrl": "https://seekingalpha.com/news/4682665-wall-street-is-mixed-after-hotter-than-expected-core-ppi-oracles-earnings-led-gains?feed_item_type=news"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "Traders now put an **82%** chance on a Fed rate hike in January, and New York Fed President Williams said underlying inflation has not improved.",
+          "why": "The hot core reading and services costs suggest inflation is stuck, so markets expect more tightening.",
+          "sourceName": "Business Recorder",
+          "sourceUrl": "https://www.brecorder.com/news/40453872/gold-slips-on-fed-rate-hike-bets"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Taiwan's TAIEX fell about **3%** early Wednesday and Korea's Kospi dropped about 1.9%, extending the chip selloff into a second day.",
+          "why": "Wall Street's inflation-driven drop and bets on more Fed hikes hit Asian chipmakers already shaken by AI worries.",
+          "sourceName": "Kotak Neo",
+          "sourceUrl": "https://www.kotakneo.com/news/global-markets/asian-stock-market-today-taiwan-shares-fall-3-percent-nikkei-and-kospi-slide-on-us-rate-hike-fears/"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Sensex** opened 0.45% lower at **84,083** on Wednesday after closing Tuesday down 0.17%, with IT stocks leading losses.",
+          "why": "Weak global markets and two-year-high retail inflation outweighed the India-US trade deal, whose final tariff details are still pending.",
+          "sourceName": "Trade Brains",
+          "sourceUrl": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
+        },
+        {
+          "emoji": "🔻",
+          "detail": "The US **Russell 2000** fell **1.34%** to 2,585.55 on Tuesday, its second straight drop, and is down 2.3% for the week so far.",
+          "why": "Hot inflation data lifted rate-hike bets, which hurt small companies most because they depend more on borrowed money.",
+          "sourceName": "Ad-hoc News",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-1-34-prozent-lower-as-ai-fears-hit-small-caps/70676069"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** fell below $45,000 to around **$44,100**, and about $650 million of leveraged bets were forced to close.",
+          "why": "Hot inflation data and a stronger dollar raised hike bets, and spot ETFs saw a third straight day of outflows.",
+          "sourceName": "MLQ.ai",
+          "sourceUrl": "https://mlq.ai/news/bitcoin-falls-below-45000-as-the-dollar-climbs-and-etf-outflows-extend/"
+        },
+        {
+          "emoji": "🔷",
+          "detail": "**Ether** slid about 7.7% to around **$1,369**, falling below $1,400 and to its lowest level since the Fed hike.",
+          "why": "Ether funds lost money for an 11th straight week, and liquidations of leveraged bets made the drop worse.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/ethereum-crash-ethereum-price-below-1400-fed-rate-fears/"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** slipped to about **$54.89**, more than 55% below its October high, though it fell less than most major coins.",
+          "why": "The Fed hike and a firm dollar weighed on risky coins, though oversold readings hint at a possible bounce.",
+          "sourceName": "CoinCentral",
+          "sourceUrl": "https://coincentral.com/solana-sol-price-drops-into-oversold-zone-as-fed-hike-meets-post-quantum-progress/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** fell 0.6% to **$3,682.05** an ounce early Wednesday, giving up Tuesday's small rebound.",
+          "why": "Bets on a January Fed hike and a dollar near a 21-month high make gold, which pays no interest, less attractive.",
+          "sourceName": "Business Recorder",
+          "sourceUrl": "https://www.brecorder.com/news/40453872/gold-slips-on-fed-rate-hike-bets"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Hotter-than-expected core producer prices pushed January Fed hike odds to about 82%, and the stronger dollar and higher rates are pulling down stocks, Asian chipmakers, small caps, crypto and gold together."
+}
