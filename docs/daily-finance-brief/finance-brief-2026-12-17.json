@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:30:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📈",
+          "detail": "The **S&P 500** jumped 1.17% to 6,974.08 on Wednesday and the Nasdaq rose 1.48% to 23,448.50, ending a two-day slide.",
+          "why": "China said Trump told Xi the US is willing to export more chips to China, lifting chipmakers.",
+          "sourceName": "CEO Economy",
+          "sourceUrl": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "**AMD** soared 9.3% and the Philadelphia chip index surged about 6%, while Micron rose on an $8.5 billion deal to make US memory for Apple.",
+          "why": "Hopes for looser US chip export curbs to China revived buying in the beaten-down AI chip trade.",
+          "sourceName": "Latin Times",
+          "sourceUrl": "https://www.latintimes.com/amd-chip-stocks-rally-beijing-trump-china-exports-602917"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "Traders still price roughly an **80%** chance of a January Fed hike, keeping the dollar near a 21-month high despite the rally.",
+          "why": "The hot core producer prices and hawkish Williams remarks still dominate the rate outlook, capping enthusiasm for tech.",
+          "sourceName": "FinScans",
+          "sourceUrl": "https://finscans.com/news/2026/12/17/usdchf-holds-near-08720-as-markets-price-804-chance-of"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🚀",
+          "detail": "Taiwan's Taiex surged **3.8%** on Thursday and Korea's Kospi added 1.4% to 5,109.56, reversing this week's chip selloff.",
+          "why": "Asian chipmakers like TSMC and SK Hynix followed Wall Street's rally on hopes of more US chip sales to China.",
+          "sourceName": "AP via News4JAX",
+          "sourceUrl": "https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Sensex** sank 1.09% to 83,537.32 on Wednesday and slipped another 0.2% to about 83,370 Thursday morning, missing Asia's rebound.",
+          "why": "IT and state bank stocks were sold on US rate-hike worries, a firm dollar and bad-loan fears in rural lending.",
+          "sourceName": "Business Standard",
+          "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+        },
+        {
+          "emoji": "🐢",
+          "detail": "The US **iShares Russell 2000 ETF** rose 0.82% on Wednesday, snapping a two-day drop but trailing the Nasdaq's 1.48% gain.",
+          "why": "The rally was led by big chipmakers, while January hike bets still weigh on debt-heavy small companies.",
+          "sourceName": "iShares",
+          "sourceUrl": "https://www.ishares.com/us/products/239710/ishares-russell-2000-etf"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** briefly dipped below $43,000 before rebounding toward **$45,000**, missing out on the stock market's rally.",
+          "why": "US spot bitcoin ETFs lost nearly $778 million over four straight sessions as hike bets kept buyers away.",
+          "sourceName": "CNBC TV18 via TradingView",
+          "sourceUrl": "https://www.tradingview.com/news/cnbctv:be5641997094b:0/"
+        },
+        {
+          "emoji": "🔷",
+          "detail": "**Ether** steadied around **$1,392**, roughly flat on the day after its slide below $1,400 earlier this week.",
+          "why": "Spot ether ETFs saw another $12 million of outflows Tuesday, keeping any rebound shallow.",
+          "sourceName": "CoinGabbar",
+          "sourceUrl": "https://www.coingabbar.com/en/crypto-news-dec-17-market-twist-wallet-moves-and-key-rulings"
+        },
+        {
+          "emoji": "🔻",
+          "detail": "**Solana** fell 4.45% to about **$53.07**, breaking below Tuesday's close of $54.89, which was its lowest in 249 days.",
+          "why": "A firm dollar and Fed hike bets keep draining money from riskier coins despite oversold readings.",
+          "sourceName": "CoinGlass",
+          "sourceUrl": "https://www.coinglass.com/currencies/SOL"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** edged up 0.1% to $3,660.02 an ounce early Thursday after a 1.2% drop on Wednesday left it near two-week lows.",
+          "why": "A dollar near a 21-month high and bets on a January Fed hike make gold, which pays no interest, less attractive.",
+          "sourceName": "Goodreturns",
+          "sourceUrl": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Hopes for US chip sales to China sparked a chip rally from New York to Taipei, but roughly 80% odds of a January Fed hike and a strong dollar still weigh on crypto, gold, small caps and India."
+}
