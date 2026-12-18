@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T07:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "🚀",
+          "detail": "The **S&P 500** soared 3.19% to 7,196.60 on Thursday, its second-best day of the year, while the Nasdaq jumped 4.14% as Nvidia surged nearly 12%.",
+          "why": "Reports that Anthropic seeks about $17 billion in debt to buy Nvidia chips revived buying in beaten-down AI stocks.",
+          "sourceName": "The Motley Fool",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+        },
+        {
+          "emoji": "📊",
+          "detail": "**Micron** fell about 6% after hours despite a record quarter and strong guidance, which could cool the chip rally on Friday.",
+          "why": "Investors had bid the stock up into results and took profits, with some disappointment over the buyback increase.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "Odds of a January Fed hike edged up to about **84%** even as stocks rallied, keeping the dollar near a 21-month high.",
+          "why": "The Fed already raised rates on December 9 and signaled more tightening, so the rally hasn't changed the rate outlook.",
+          "sourceName": "Finimize",
+          "sourceUrl": "https://finimize.com/content/gold-slips-for-a-second-week-as-rate-hike-bets-build"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Taiwan's **Taiex** added about 1.6% on Friday, a second straight day of gains, while Korea's Kospi barely moved, up 0.2%.",
+          "why": "Wall Street's AI chip surge lifted Asia, but Micron's after-hours slide cooled enthusiasm for memory chipmakers.",
+          "sourceName": "MLQ.ai",
+          "sourceUrl": "https://mlq.ai/news/taiex-gains-16-and-nikkei-12-as-microns-slide-cools-asias-chip-rally/"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Sensex** inched up just 0.06% to 83,586.55 on Thursday and dipped about 0.2% early Friday, again missing the global tech rally.",
+          "why": "High US bond yields and a strong dollar keep foreign investors cautious, while IT shares lagged.",
+          "sourceName": "Business Today",
+          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+        },
+        {
+          "emoji": "📈",
+          "detail": "The US **Russell 2000** jumped **2.42%** on Thursday, a much bigger gain than Wednesday's but still well behind the tech-heavy Nasdaq.",
+          "why": "AI chip buying drove the rally, while January hike bets keep capping debt-reliant small companies.",
+          "sourceName": "Investing.com",
+          "sourceUrl": "https://www.investing.com/indices/smallcap-2000-historical-data"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** climbed about 3.6% to roughly **$45,600** on Thursday, then eased back to around $44,500 early Friday.",
+          "why": "The tech rally lifted risk appetite, but a fifth straight day of spot ETF outflows capped the gains.",
+          "sourceName": "Invezz",
+          "sourceUrl": "https://invezz.com/en-ae/news/2026/12/17/bitcoin-price-today-rebounds-to-highest-since-tuesday-despite-etf-outflows/"
+        },
+        {
+          "emoji": "⚖️",
+          "detail": "**Ether** jumped nearly 10% to about **$1,489** on Thursday, leading crypto's rebound, before giving back some gains on Friday.",
+          "why": "An SEC staff statement said some DeFi lending isn't securities activity, which helps Ethereum's lending apps.",
+          "sourceName": "The Motley Fool",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/"
+        },
+        {
+          "emoji": "🔄",
+          "detail": "**Solana** rebounded to around **$57**, about 8% above Wednesday's low near $53, breaking a 15-day downtrend.",
+          "why": "Bargain hunting and plans for quantum-proof upgrades helped, though Solana ETFs are still seeing outflows.",
+          "sourceName": "CoinCentral",
+          "sourceUrl": "https://coincentral.com/solana-sol-price-climbs-14-off-52-low-as-quantum-upgrade-plans-move-forward/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** slipped about 0.4% to near **$3,680** an ounce on Friday after Thursday's rebound from two-week lows stalled at $3,720.",
+          "why": "Rising odds of a January Fed hike and a firm dollar make gold, which pays no interest, less attractive.",
+          "sourceName": "FX Leaders",
+          "sourceUrl": "https://www.fxleaders.com/news/2026/12/18/gold-price-forecast-xau-usd-stuck-below-3720-as-boj-hike-puts-ueda-in-focus/"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Anthropic's reported $17 billion Nvidia chip financing set off an AI rally that lifted stocks and crypto worldwide, but roughly 84% odds of a January Fed hike keep the dollar strong, holding back gold and India."
+}
