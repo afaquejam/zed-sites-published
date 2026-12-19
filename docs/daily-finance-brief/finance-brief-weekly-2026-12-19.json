@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T09:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📈",
+          "detail": "The **S&P 500 rose 3.3%** to 7,301.33 and the **Nasdaq jumped 5.5%** to 24,888, recovering from a Tuesday low to snap a losing streak.",
+          "why": "AI and chip stocks bounced back from their sell-off over fears that high interest rates would slow data-center building.",
+          "sourceName": "The Company Chronicle",
+          "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "Thursday did most of the work: the S&P 500 soared **3.2%**, its second-best day of the year, as Nvidia jumped nearly 12%.",
+          "why": "Trump said he would welcome US sales of less advanced AI chips to China, reviving bets on chipmakers.",
+          "sourceName": "Toledo Blade (AP)",
+          "sourceUrl": "https://www.toledoblade.com/business/stock-market/2026/12/17/s-p-500-soars-dow-jumps/stories/20261217095"
+        },
+        {
+          "emoji": "📊",
+          "detail": "Micron fell **6.2%** Friday after its outlook, a reminder the chip rebound is fragile, even as indexes rose into a record options expiry.",
+          "why": "Investors read Micron's guidance as weaker than hoped, cooling the memory-chip part of the AI trade.",
+          "sourceName": "The Company Chronicle",
+          "sourceUrl": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Emerging-market stocks finished the week modestly higher, led by Taiwan's chipmakers, while EM currencies kept losing ground.",
+          "why": "The AI chip bounce lifted Asian tech, but a dollar near its strongest since April 2025 pressured currencies.",
+          "sourceName": "Briefs.co",
+          "sourceUrl": "https://www.briefs.co/news/emerging-markets-stocks-get-a-lift-from-ai-bounce-but-losing/"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "The **Nifty 50 fell about 0.8%** on the week to 25,728.55, ending a seven-week winning run, though foreign investors stayed net buyers.",
+          "why": "Rising crude oil prices hurt sentiment, and investors took profits after the long rally.",
+          "sourceName": "NewsDrum",
+          "sourceUrl": "https://www.newsdrum.in/business/sensex-nifty-stock-market-closing-december-18-2026-12921959"
+        },
+        {
+          "emoji": "🏃",
+          "detail": "The US **Russell 2000** closed Friday at **2,687.17** after jumping 2.3% Thursday, keeping pace with the large-cap rebound.",
+          "why": "Small caps rode the broad risk-on rally while Treasury yields held steady.",
+          "sourceName": "Ad Hoc News",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-72-prozent-higher-at-2-687-17-on-friday/70687670"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "Bitcoin slid **more than 6%** on the week to about **$44,500**, ignoring the stock rally and sitting near its yearly low.",
+          "why": "US spot bitcoin ETFs lost about $915 million through Thursday, while a strong dollar curbed appetite for risk.",
+          "sourceName": "TokenPost",
+          "sourceUrl": "https://www.tokenpost.com/news/investing/78161"
+        },
+        {
+          "emoji": "💎",
+          "detail": "Ether bounced **14%** from a Wednesday low near $1,303 to about **$1,488** Thursday, outpacing bitcoin and reclaiming crypto's No. 2 spot.",
+          "why": "Ether's bounce relied on far less borrowed money than bitcoin's, so short sellers were caught out.",
+          "sourceName": "CoinMarketCap Academy",
+          "sourceUrl": "https://coinmarketcap.com/academy/article/ethereum-price-jumps-retakes-no-2-from-usdt"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "Solana dropped **8.5%** over seven days to about **$57**, after touching a weekly low of $52.97, though it broke a 15-day downtrend.",
+          "why": "Spot Solana ETFs kept seeing outflows and the broader crypto sell-off weighed on altcoins.",
+          "sourceName": "crypto.news",
+          "sourceUrl": "https://crypto.news/solana-price-weekly-decline-breakout-december-17/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "Spot gold fell **1.4%** on the week to about **$3,678**, its second straight weekly loss, after sliding from Monday's high.",
+          "why": "The Fed signalled more hikes in 2027 and the dollar rose for an eighth straight week.",
+          "sourceName": "HDFC Sky",
+          "sourceUrl": "https://hdfcsky.com/news/gold-prices-fall-1-4percent-to-3678-as-hawkish-fed-and-dollar-weigh-on-mcx"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "After its December hike, the Fed signalled more to come, and the dollar rose for an eighth week. That pulled gold, bitcoin and EM currencies down, while an AI chip rebound alone lifted US stocks."
+}
