@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Tech News — 2026-12-12</title>
+<title>Tech News — 2026-12-19</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&display=swap" rel="stylesheet" />
@@ -294,7 +294,7 @@
   <div class="app-bar">
     <div class="app-bar-inner">
       <p class="eyebrow">Weekly Tech Brief</p>
-      <h1>Tech News: <span class="date">Dec 5 – 11, 2026</span></h1>
+      <h1>Tech News: <span class="date">Dec 12 – 18, 2026</span></h1>
       <nav class="topic-nav" aria-label="Topics">
         <a class="topic-chip" style="--topic: var(--topic-ai)" href="#ai">AI</a>
         <a class="topic-chip" style="--topic: var(--topic-consumer)" href="#consumer">Consumer Tech</a>
@@ -308,32 +308,33 @@
 
   <div class="wrap">
     <nav class="chip-nav" aria-label="Recent weeks">
-      <span class="chip active" aria-current="page"><span class="dow">Latest</span><span class="dom">Dec 12</span></span>
+      <span class="chip active" aria-current="page"><span class="dow">Latest</span><span class="dom">Dec 19</span></span>
+      <a class="chip" href="tech-brief-2026-12-12.html"><span class="dow">Sat</span><span class="dom">Dec 12</span></a>
       <a class="chip" href="tech-brief-2026-12-05.html"><span class="dow">Sat</span><span class="dom">Dec 5</span></a>
     </nav>
 
-    <div class="thread"><span class="ct-label">This week's thread</span><span>This was the week AI&#39;s power started meeting hard limits: Anthropic barred Claude from encryption-breaking work, Microsoft asked Congress for power to halt model releases, and AI-driven attacks knocked state unemployment systems offline.</span></div>
+    <div class="thread"><span class="ct-label">This week's thread</span><span>AI moved from answering to acting this week: OpenAI&#39;s Skydive, live-video ChatGPT and Google&#39;s Gemini agent now watch, talk and act for users, while Washington argued over how billions in Nvidia chips reached China.</span></div>
 
     <section class="topic" id="ai" style="--topic: var(--topic-ai)">
       <h2>AI <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">OpenAI releases GPT-6.3 Astra, which natively understands video and audio</p>
-          <div class="detail">OpenAI&#39;s new flagship, <strong>GPT-6.3 Astra</strong>, takes in <strong>audio and video</strong> directly and adds a <strong>persistent Codex mode</strong> that can work for more than 24 hours. OpenAI rates it at the <strong>Critical</strong> threshold for cybersecurity capabilities. It beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>A model that its own maker rates critical for cyber risk is rolling out widely just as Washington debates tighter control of frontier labs.</span></div>
-          <div class="sources"><a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI</a><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">The Verge</a></div>
+          <p class="headline">Google launches Gemini Helium and drops version numbers from its model names</p>
+          <div class="detail"><strong>Gemini Helium</strong> replaces the month-old Gemini 4 Hydrogen as the Gemini app&#39;s default. It scores <strong>55</strong> on the Artificial Analysis Intelligence Index, against Hydrogen&#39;s 50, while using over 40% fewer output tokens. In the API it costs <strong>$1.50/$7.50</strong> per million input/output tokens.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A cheaper model that matches the top tier pushes rivals on price and makes high-volume AI work more affordable.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a href="https://9to5google.com/2026/12/18/gemini-helium/" target="_blank" rel="noopener noreferrer">9to5Google</a><a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" target="_blank" rel="noopener noreferrer">CNBC</a></div>
         </li>
         <li>
-          <p class="headline">Anthropic bans using Claude to develop ways to break widely used encryption</p>
-          <div class="detail">Since <strong>December 8</strong>, Anthropic&#39;s usage policy has barred using Claude to develop new attacks on widely used cryptography or to solve the math behind it. The ban covers every user, including members of its <strong>Cyber Verification Program</strong>. The NYT reports that Anthropic found an elliptic-curve weakness in <strong>October</strong>, and OpenAI largely replicated it in November.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>AI labs are now closing off whole research areas themselves, while cryptographers warn that defenders could be shut out too.</span></div>
-          <div class="sources"><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener noreferrer">Claude changelog</a><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ" target="_blank" rel="noopener noreferrer">The New York Times</a></div>
+          <p class="headline">OpenAI&#39;s Skydive lets ChatGPT run your computer by voice, now on Mac and Windows</p>
+          <div class="detail"><strong>Skydive</strong> is ChatGPT&#39;s new computer-use tool. You talk or type, and it clicks, types and moves between apps by watching a live video feed of the screen, at up to <strong>300 clicks a minute</strong>. It launched on macOS for Pro and Business Premium users and came to <strong>Windows</strong> on Friday.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>In one hands-on test, a few hours of work used 75% of a weekly allowance, so cost may now hold back agents more than capability does.</span></div>
+          <div class="sources"><a href="https://www.axios.com/2026/12/14/openai-skydive-speech-computing" target="_blank" rel="noopener noreferrer">Axios</a><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" target="_blank" rel="noopener noreferrer">The Verge</a></div>
         </li>
         <li>
-          <p class="headline">AI models settle a run of long-open math problems and find a dwarf planet</p>
-          <div class="detail">Nature reports OpenAI showed that a <strong>four-dimensional sphere</strong> can exist in infinitely many distinct forms, settling a decades-old question. One analysis counts <strong>32 of the 100</strong> most-studied open math problems solved since May, typically for about <strong>$100</strong> of compute. A PhD student also used Claude to find a new dwarf planet candidate.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>AI is moving from helping with research to producing results, which changes how science gets done and who gets credit.</span></div>
-          <div class="sources"><a href="https://www.nature.com/articles/d41586-026-03994-0" target="_blank" rel="noopener noreferrer">Nature</a><a href="https://defensesindepth.bio/quantifying-the-mathocalypse/" target="_blank" rel="noopener noreferrer">Defenses in Depth</a><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener noreferrer">Anthropic</a></div>
+          <p class="headline">Meta&#39;s Muse Video 2 tops AI video leaderboards with 30-second clips</p>
+          <div class="detail"><strong>Muse Video 2</strong> makes clips of up to <strong>30 seconds</strong> with matching audio. It knocked Google&#39;s Gemini Omni 1.2 Flash off the top of two Arena leaderboards. Developers pay about <strong>$2.40</strong> for a 30-second clip through the Meta Model API, and Muse Image 2 launched alongside it.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Longer, cheaper clips with sound make AI video practical for ads and social posts, and put Meta ahead in AI-generated media.</span></div>
+          <div class="sources"><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" target="_blank" rel="noopener noreferrer">Meta</a><a href="https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40" target="_blank" rel="noopener noreferrer">VentureBeat</a></div>
         </li>
       </ul>
     </section>
@@ -342,22 +343,22 @@
       <h2>Consumer Tech <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">Samsung and Google&#39;s first Android XR glasses go on sale</p>
-          <div class="detail">Samsung&#39;s first <strong>Android XR</strong> glasses, built with Google, went on sale on <strong>December 10</strong> in the US and South Korea. They have no display and rely on audio. Warby Parker frames start at <strong>$395</strong>, Gentle Monster frames run up to $489, and the glasses also work with recent iPhones.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Google finally has a smart-glasses rival to Ray-Ban Meta on store shelves, and it costs less.</span></div>
-          <div class="sources"><a href="https://www.androidcentral.com/wearables/google-and-samsungs-smart-glasses-are-here-and-theyre-cheaper-than-metas" target="_blank" rel="noopener noreferrer">Android Central</a><a href="https://androidauthority.com/samsung-android-xr-smart-glass-pre-order-3734248" target="_blank" rel="noopener noreferrer">Android Authority</a></div>
+          <p class="headline">ChatGPT voice can now see through your camera and shared screen in real time</p>
+          <div class="detail">OpenAI&#39;s <strong>GPT-Live-1.2</strong> can listen, speak and watch at the same time, so users can point their phone at something or share their screen during a voice chat. It is now the default voice model on paid plans. Free and Go users get a lighter <strong>Quip</strong> version, and there are now <strong>41</strong> voices.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Live video turns the chatbot into a helper that watches as you fix things, study or shop, and that raises new privacy questions.</span></div>
+          <div class="sources"><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener noreferrer">OpenAI</a><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/" target="_blank" rel="noopener noreferrer">9to5Mac</a></div>
         </li>
         <li>
-          <p class="headline">Rocket Money pays $27.5M to settle FTC claims it made canceling hard</p>
-          <div class="detail"><strong>Rocket Money</strong>, an app that promises to help people cancel unwanted subscriptions, will pay <strong>$27.5 million</strong> to settle FTC claims. The FTC said users had to get through as many as <strong>15 screens</strong> to cancel Rocket Money&#39;s own subscription.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>The FTC is still going after hard-to-cancel subscriptions, even from apps that sell themselves as the fix.</span></div>
-          <div class="sources"><a href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+          <p class="headline">Google Search now requires signing in to see results past page three</p>
+          <div class="detail">On desktop, people who aren&#39;t signed in now see only the first <strong>three pages</strong> of Google results, roughly the <strong>top 30</strong>. That includes incognito and guest mode. Google appears to be going after scrapers, but SEO tools that track rankings further down are already affected.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>It pushes more searches into signed-in, tracked accounts and makes Google&#39;s results harder for rival AI companies and tools to collect.</span></div>
+          <div class="sources"><a href="https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in" target="_blank" rel="noopener noreferrer">The Verge</a><a href="https://www.seroundtable.com/google-search-login-30-results-42783.html" target="_blank" rel="noopener noreferrer">Search Engine Roundtable</a></div>
         </li>
         <li>
-          <p class="headline">myQ backs down after claiming irrevocable rights to customers&#39; camera footage</p>
-          <div class="detail">Smart garage and camera brand <strong>myQ</strong> told customers that from <strong>January 6</strong>, using its devices would mean granting it <strong>irrevocable</strong> rights to their footage. After a backlash, the company revised the terms.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>A terms-of-service update can quietly claim what your home cameras record, and public pushback is often the only check.</span></div>
-          <div class="sources"><a href="https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/" target="_blank" rel="noopener noreferrer">Ars Technica</a></div>
+          <p class="headline">Google&#39;s free Gemini agent sends you briefings and can make calls and purchases</p>
+          <div class="detail">The <strong>Gemini agent</strong> is an assistant that reaches out on its own, all in one ongoing chat thread you can use from the Gemini app, <strong>RCS, iMessage</strong> or email. It sends morning briefings and urgent nudges. In the US it can also make calls and pay with <strong>Google Pay</strong>. It is free in four countries.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>It&#39;s free and works in the apps people already text in, which is Google&#39;s bid to make an assistant that acts for you the default before Meta and OpenAI do.</span></div>
+          <div class="sources"><a href="https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/" target="_blank" rel="noopener noreferrer">Wired</a><a href="https://9to5google.com/2026/12/14/gemini-app-agent/" target="_blank" rel="noopener noreferrer">9to5Google</a></div>
         </li>
       </ul>
     </section>
@@ -366,64 +367,64 @@
       <h2>Business &amp; Policy <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">Tesla and SpaceX call off merger talks over valuation</p>
-          <div class="detail">Tesla ended merger talks with <strong>SpaceX</strong> on <strong>December 7</strong> after special committees at both companies couldn&#39;t agree on terms, including valuation, for a combination worth about <strong>$3.5 trillion</strong>. Tesla shares fell more than <strong>9%</strong>. The companies still plan to build their joint Terafab chip plant in Texas.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Musk&#39;s empire stays split, so Tesla shareholders won&#39;t get a stake in SpaceX&#39;s rockets, satellites and AI data centers.</span></div>
-          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.gpb.org/news/2026/12/07/tesla-and-spacex-call-off-merger-at-least-for-now" target="_blank" rel="noopener noreferrer">GPB</a></div>
+          <p class="headline">Senators grill Lutnick over billions of dollars in Nvidia chips smuggled to China</p>
+          <div class="detail">Reports say the Commerce Department was warned about <strong>billions of dollars</strong> of Nvidia chips being diverted to China, yet went more than a year without adding companies to its entity list. At a Senate hearing, <strong>Howard Lutnick</strong> blamed other officials and promised chips that <strong>&#39;brick&#39;</strong> themselves in banned countries. Separately, New York&#39;s attorney general is investigating Nvidia&#39;s board.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Chips with a kill switch and stricter checks would change how Nvidia and cloud providers sell AI hardware around the world.</span></div>
+          <div class="sources"><a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html" target="_blank" rel="noopener noreferrer">CNBC</a><a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a></div>
         </li>
         <li>
-          <p class="headline">Microsoft asks Congress for power to halt dangerous AI model releases</p>
-          <div class="detail">Microsoft president <strong>Brad Smith</strong> urged Congress to pass AI safety laws in the first half of <strong>2027</strong>. His asks include government power to halt or delay frontier model releases, mandatory testing, know-your-customer rules and limits on unchecked self-improvement. He warned that AI is &quot;slipping beyond our control.&quot;</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>When a top AI investor asks for a federal brake on releases, binding US rules look much more likely than voluntary pledges.</span></div>
-          <div class="sources"><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener noreferrer">Microsoft</a><a href="https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith" target="_blank" rel="noopener noreferrer">The Guardian</a><a href="https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases" target="_blank" rel="noopener noreferrer">GeekWire</a></div>
+          <p class="headline">EU fines TikTok $2 billion over its addictive design</p>
+          <div class="detail">The European Commission ordered TikTok to pay <strong>$2 billion</strong> for failing to assess the harm caused by design features such as infinite scroll and autoplay. It is the largest fine yet under the <strong>Digital Services Act</strong>, the EU&#39;s strict law for online platforms.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>It shows the EU will put a real price on designs built to keep people scrolling, which every social app operating in Europe now has to consider.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/" target="_blank" rel="noopener noreferrer">Ars Technica</a></div>
         </li>
         <li>
-          <p class="headline">Washington weighs &quot;soft nationalization&quot; of AI, starting with security clearances</p>
-          <div class="detail">Axios reports that US officials and AI labs are discussing <strong>soft nationalization</strong>, such as classifying frontier research. According to Reuters, the <strong>NSA</strong> is weighing security clearances for AI cryptography researchers and an early look at their findings. Many top researchers, including foreign citizens, could struggle to get cleared.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Government control of frontier research would change who can work at AI labs and what they&#39;re allowed to publish.</span></div>
-          <div class="sources"><a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance" target="_blank" rel="noopener noreferrer">Axios</a><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener noreferrer">Reuters</a><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+          <p class="headline">Google pays $1 billion and lets schools turn off AI Mode in Search</p>
+          <div class="detail">In the largest children&#39;s privacy settlement yet, Google agreed with the <strong>FTC</strong> to pay <strong>$1 billion</strong> and let parents and K-12 schools worldwide use Search without <strong>AI Mode</strong>. Separately, the EFF urged Google to offer everyone that option and released a browser extension that removes AI summaries.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Now that Google offers an AI-free Search for children, pressure will grow to offer the same option to every user.</span></div>
+          <div class="sources"><a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/" target="_blank" rel="noopener noreferrer">Reuters</a><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
         </li>
       </ul>
     </section>
 
     <section class="topic" id="swe" style="--topic: var(--topic-swe)">
-      <h2>Software Engineering <span class="count">3 stories</span></h2>
+      <h2>Software Engineering <span class="count">2 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">Open-weight models now handle about 80% of tokens on OpenRouter</p>
-          <div class="detail">The WSJ reports that on model marketplace <strong>OpenRouter</strong>, open-weight models went from about 20% of token usage in early 2025 to about <strong>80%</strong> by November 2026. Closed models still take most of the spending, but their share fell from about 90% to <strong>70%</strong>.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Developers are moving everyday workloads to cheap open models, many of them Chinese, which squeezes what OpenAI and Anthropic can charge.</span></div>
-          <div class="sources"><a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a></div>
+          <p class="headline">Mistral releases two open-weight models to challenge China&#39;s lead</p>
+          <div class="detail"><strong>Mistral 5 Nano</strong> and <strong>Flash</strong> were built with Nvidia and can be downloaded from Hugging Face. Nano runs on a single H100 GPU. Flash scores <strong>40.4</strong> on the Artificial Analysis index, close to DeepSeek&#39;s comparable model at 40.6, while being smaller and cheaper to run.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Western companies get an open model nearly as good as the Chinese ones that they can run on their own servers.</span></div>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia" target="_blank" rel="noopener noreferrer">The Next Web</a></div>
         </li>
         <li>
-          <p class="headline">Microsoft patches 1,300 flaws as attackers mass-exploit a critical Windows bug</p>
-          <div class="detail">Microsoft&#39;s December Patch Tuesday fixed more than <strong>1,300</strong> vulnerabilities, including actively exploited flaws in <strong>Azure API Management</strong> and Exchange Server. Separately, Ars Technica reports that <strong>dozens</strong> of attacker groups are exploiting a critical Windows vulnerability to break into organizations&#39; cloud infrastructure and steal credentials.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Teams that delay patching are now competing against many attackers working at once, often with AI help.</span></div>
-          <div class="sources"><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a href="https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/" target="_blank" rel="noopener noreferrer">CrowdStrike</a></div>
-        </li>
-        <li>
-          <p class="headline">Discord starts replacing its Electron app with a new Rust client</p>
-          <div class="detail">Discord began an early-access rollout of <strong>Phoenix</strong>, a rebuilt app written in <strong>Rust</strong>, to Nitro subscribers. The desktop client drops Electron and the bundled Chromium it requires, and promises faster startup and lower memory use. An early Windows build used about <strong>290MB</strong> of RAM.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>When one of the best-known Electron apps leaves it, other teams are likely to look harder at lighter native frameworks.</span></div>
-          <div class="sources"><a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a href="https://macrumors.com/2026/12/10/discord-rebuilt-app" target="_blank" rel="noopener noreferrer">MacRumors</a></div>
+          <p class="headline">Stealthier card-skimming attacks hit more than 100 popular online stores</p>
+          <div class="detail">Researchers have found card-stealing code on more than <strong>100 popular e-commerce sites</strong> since September. This new wave plants malicious JavaScript on checkout pages and is harder to spot than earlier skimming campaigns.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Any store that loads outside scripts at checkout is exposed, so checking those scripts and locking down what they can do is now essential.</span></div>
+          <div class="sources"><a href="https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/" target="_blank" rel="noopener noreferrer">Ars Technica</a></div>
         </li>
       </ul>
     </section>
 
     <section class="topic" id="cloud" style="--topic: var(--topic-cloud)">
-      <h2>Cloud &amp; Infrastructure <span class="count">2 stories</span></h2>
+      <h2>Cloud &amp; Infrastructure <span class="count">3 stories</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">EU names AWS and Azure its first cloud gatekeepers under the DMA</p>
-          <div class="detail">On <strong>December 8</strong>, the European Commission designated <strong>AWS</strong> and <strong>Microsoft Azure</strong> as gatekeepers under the <strong>Digital Markets Act</strong>, even though neither meets the law&#39;s usual size thresholds. They have until <strong>June 2027</strong> to comply with rules on data access and portability. Amazon says it will challenge the decision.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Europe&#39;s toughest tech law now covers cloud infrastructure, which could make it easier for EU businesses to switch providers.</span></div>
-          <div class="sources"><a href="https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2704_en.pdf" target="_blank" rel="noopener noreferrer">European Commission</a><a href="https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma" target="_blank" rel="noopener noreferrer">The Next Web</a><a href="https://www.itpro.com/it-infrastructure/cloud-services/aws-and-microsoft-ordered-to-bring-cloud-services-in-line-with-dma" target="_blank" rel="noopener noreferrer">ITPro</a></div>
+          <p class="headline">Anthropic seeks about $17 billion in debt to buy Nvidia chips</p>
+          <div class="detail"><strong>Goldman Sachs</strong> and <strong>Apollo</strong> are weighing a loan of roughly <strong>$17 billion</strong> that Anthropic would use to buy Nvidia chips. It would be the first deal under a chip partnership Nvidia announced this year. On Friday, Anthropic&#39;s market value closed above <strong>$2 trillion</strong> for the first time.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI data center buildouts now rely on borrowed money as well as investors, which raises the risk if demand slows.</span></div>
+          <div class="sources"><a href="https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic" target="_blank" rel="noopener noreferrer">Bloomberg</a><a href="https://www.techmeme.com/261218/p37#a261218p37" target="_blank" rel="noopener noreferrer">CNBC via Techmeme</a></div>
         </li>
         <li>
-          <p class="headline">Google Cloud rolls out Gemini agent and &quot;minis&quot; AI coworkers to Workspace</p>
-          <div class="detail">Google began a global rollout of its <strong>Gemini agent</strong> across Workspace on <strong>December 9</strong>. It works across Google apps and connected services like Slack. Teams can build <strong>minis</strong>, specialized agents that get their own accounts. Admins can switch to Claude models, and OpenAI&#39;s are due next week.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>Google is turning Workspace into an agent platform that runs several companies&#39; models, competing directly with Microsoft Copilot for office work.</span></div>
-          <div class="sources"><a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener noreferrer">Google Workspace Blog</a><a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" target="_blank" rel="noopener noreferrer">The Verge</a><a href="https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic" target="_blank" rel="noopener noreferrer">Axios</a></div>
+          <p class="headline">Oracle resells Microsoft&#39;s abandoned GPU cluster within hours as debt worries grow</p>
+          <div class="detail">Oracle confirmed that Microsoft ended a large cloud contract early, and said it resold the GPU cluster within hours for <strong>12% more</strong> than Microsoft was paying. Even so, Oracle&#39;s credit-default swaps imply a <strong>29%</strong> risk of default, and its 20-year bonds yield about <strong>9.5%</strong>.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Demand for GPUs still looks strong, but investors doubt the borrowing behind AI data centers, and Oracle is where that doubt shows most.</span></div>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a href="https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc" target="_blank" rel="noopener noreferrer">The Wall Street Journal</a></div>
+        </li>
+        <li>
+          <p class="headline">AWS previews an AI agent that answers questions about cloud costs</p>
+          <div class="detail"><strong>AWS Ops Agent for FinOps</strong>, now in preview, looks into unusual spending, answers cost questions and suggests savings across every account in an <strong>AWS Organization</strong>. It is the newest member of the AWS Ops Agent family.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Explaining cloud bills takes a lot of engineers&#39; time, and an agent that works across all accounts could make cost reviews routine.</span></div>
+          <div class="sources"><a href="https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/" target="_blank" rel="noopener noreferrer">AWS News Blog</a></div>
         </li>
       </ul>
     </section>
@@ -432,17 +433,17 @@
       <h2>Other <span class="count">1 story</span></h2>
       <ul class="items">
         <li>
-          <p class="headline">AI-driven cyberattacks knock unemployment systems offline in at least 17 states</p>
-          <div class="detail">AI-driven cyberattacks hit unemployment benefit systems in at least <strong>17 states</strong> over six days. At least <strong>seven</strong> states took their portals offline. Maryland declared a state of emergency over what Governor Wes Moore called a &quot;coordinated, AI driven&quot; attack, and federal officials have opened a criminal investigation.</div>
-          <div class="why"><span class="why-label">Why it matters</span><span>AI-assisted attackers can now take down public services people rely on for income, not just private companies.</span></div>
-          <div class="sources"><a href="https://www.techmeme.com/261211/p35#a261211p35" target="_blank" rel="noopener noreferrer">The New York Times via Techmeme</a><a href="https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/" target="_blank" rel="noopener noreferrer">Route Fifty</a><a href="https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states" target="_blank" rel="noopener noreferrer">GovTech</a></div>
+          <p class="headline">Healthcare software used by 65,000 providers goes offline over a security concern</p>
+          <div class="detail"><strong>AdvancedMD</strong> took its platform offline over a &#39;security concern&#39;. That cut off access to patient records, electronic prescribing, telehealth, scheduling and billing for about <strong>65,000 providers</strong>, and the outage ran into a second day.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Small practices that run everything through one cloud vendor have no backup, so a single outage can stop prescriptions and patient care.</span></div>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
         </li>
       </ul>
     </section>
 
     <footer>
       Sources: Techmeme Ride Home · The Verge · AWS News Blog · Ars Technica · TechCrunch · Techmeme · Hacker News<br />
-      Generated automatically by the tech-brief pipeline &middot; 2026-12-12T06:04:31.571Z
+      Generated automatically by the tech-brief pipeline &middot; 2026-12-19T06:03:42.184Z
     </footer>
   </div>
 </body>
