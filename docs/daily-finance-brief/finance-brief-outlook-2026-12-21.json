@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T08:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "🗓️",
+          "detail": "**Wednesday's November PCE inflation report** is the week's main event, with economists expecting core prices up **3.3%** from a year earlier, the same as October.",
+          "why": "A hotter number would strengthen the case for another Fed hike and threaten the rate-sensitive AI stocks behind last week's rebound.",
+          "sourceName": "FXEmpire",
+          "sourceUrl": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770"
+        },
+        {
+          "emoji": "🛍️",
+          "detail": "**Tuesday's consumer confidence** reading is expected to slip to **101.9** from 103.3 in November.",
+          "why": "A sharp drop would raise growth worries, while a strong reading would give the Fed more room to keep hiking.",
+          "sourceName": "Longbridge",
+          "sourceUrl": "https://longbridge.com/en/news/309305620"
+        },
+        {
+          "emoji": "🎄",
+          "detail": "The **S&P 500** starts at **7,301.33** with a short week ahead: US markets close early Thursday and stay shut Friday for Christmas.",
+          "why": "Fewer traders are around in holiday weeks, so any surprise on Wednesday could move prices more than usual.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Emerging markets face **Wednesday's US inflation data** with strong chip demand behind them: Korea said Monday that exports rose **83.5%** in December's first 20 days.",
+          "why": "Chip demand supports Asian stocks, but a hot US number could lift the dollar and hurt emerging-market currencies again.",
+          "sourceName": "Korea JoongAng Daily",
+          "sourceUrl": "https://www.koreajoongangdaily.com/business/chip-boom-drives-record-december-exports/13032805"
+        },
+        {
+          "emoji": "🛢️",
+          "detail": "The **Nifty 50** starts at **25,728.55**, with Brent crude near **$90** the main thing to watch before Indian markets close Friday for Christmas.",
+          "why": "India imports most of its oil, so dearer crude feeds inflation and could outweigh steady buying by foreign investors.",
+          "sourceName": "Upstox",
+          "sourceUrl": "https://upstox.com/news/market-news/trading/week-ahead-us-inflation-crude-oil-prices-nifty-50-weekly-expiry-and-fi-is-activity-among-key-market-triggers-to-watch/article-205320/"
+        },
+        {
+          "emoji": "🎅",
+          "detail": "The US **Russell 2000** starts at **2,687.17**, with Wednesday's inflation report landing a day before the traditional Santa Claus rally window opens Thursday.",
+          "why": "Many smaller firms have floating-rate debt, so a hot number would raise expected borrowing costs and could spoil the seasonal lift.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/article/the-small-cap-santa-claus-rally-is-on--but-a-december-fed-rate-hike-has-spoiled-it-before-chart-of-the-day-110000833.html"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Friday's bitcoin options expiry**, worth roughly **$9.9 billion**, lands on Christmas Day, after spot ETFs lost about **$902 million** last week.",
+          "why": "Traders closing or moving big positions in a thin holiday market could cause sharp swings in either direction.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/crypto-events-this-week-christmas-bitcoin-options-expiry/"
+        },
+        {
+          "emoji": "💧",
+          "detail": "**Ether** needs its ETF buyers to return this week, after about **$48 million** of inflows ended a record **11-week** run of withdrawals.",
+          "why": "A second week of inflows would suggest real demand behind the bounce; renewed selling would make it look short-lived.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/crypto/articles/wall-street-buys-ethereum-etfs-032431712.html"
+        },
+        {
+          "emoji": "🌊",
+          "detail": "**Solana** has no major confirmed event of its own this week, and its spot ETFs drew only about **$460,000** last week.",
+          "why": "With so little fund buying, Solana will probably follow bitcoin and the market's reaction to Wednesday's US inflation data.",
+          "sourceName": "TokenPost",
+          "sourceUrl": "https://www.tokenpost.com/news/investing/79328"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** starts near **$3,678** after two weekly losses, and **Wednesday's US PCE inflation report** is its biggest scheduled test.",
+          "why": "Gold pays no interest, so a hot number that lifts rates and the dollar would hurt; a soft one would help.",
+          "sourceName": "NordFX",
+          "sourceUrl": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-21-25-2026"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Wednesday's US inflation report sets the tone everywhere: a hot number would raise the odds of more Fed hikes and lift the dollar, squeezing stocks, emerging markets, crypto and gold in thin holiday trading."
+}
