@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T08:00:00+02:00",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The Nasdaq fell **1.08%** on Tuesday while the S&P 500 slipped to 7,318.07, ending a four-day winning streak even though most sectors rose.",
+          "why": "Chip stocks sank after Congress passed tighter export rules and Nvidia's credit rating was cut.",
+          "sourceName": "JournalArta",
+          "sourceUrl": "https://journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "Nvidia shares dropped about **4.6%** on Tuesday after S&P cut the chipmaker's credit rating one notch to AA-, with a negative outlook.",
+          "why": "S&P cited weak management oversight as Nvidia faces investigations, adding to worries about the export bill awaiting Trump's decision.",
+          "sourceName": "MarketScreener",
+          "sourceUrl": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"
+        },
+        {
+          "emoji": "🛒",
+          "detail": "US consumer confidence fell 10.2 points to **92.2** in December, far below forecasts, just before today's PCE inflation report.",
+          "why": "Households are worried about stock losses, stubborn inflation, slower hiring and the Fed's signal of higher rates.",
+          "sourceName": "GazeWire",
+          "sourceUrl": "https://gazewire.com/economy/us-futures-slip-as-chip-export-rules-hit-tech-stocks"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Emerging Asia split on Wednesday: Hong Kong's Hang Seng jumped about **2%**, while Taiwan's Taiex fell about 3%.",
+          "why": "Investors bet US chip curbs will speed China's push for homegrown chips, while the same curbs hurt Taiwan's TSMC.",
+          "sourceName": "Investing.com",
+          "sourceUrl": "https://investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "India's **Sensex** slipped about 106 points to 82,725.98 in early Wednesday trade, heading for a third straight loss.",
+          "why": "Costly oil and caution before US inflation data are keeping buyers away, and foreign investors sold again on Tuesday.",
+          "sourceName": "HDFC Sky",
+          "sourceUrl": "https://hdfcsky.com/news/bse-nse-sensex-december-23-2026-open-report-sensex-nifty-open-lower-as-oil-us-inflation-test-keep-investors-cautious"
+        },
+        {
+          "emoji": "🏭",
+          "detail": "The US **Russell 2000** small-cap index fell **0.70%** to 2,676.87 on Tuesday, its first loss in five sessions.",
+          "why": "The chip selloff hurt the wider market, while 10-year yields near 5% keep borrowing costly for smaller companies.",
+          "sourceName": "TradeAlmanac",
+          "sourceUrl": "https://tradealmanac.com/en/markets/us/indices/rut/history?range=ytd&step=1d&chart=candles&ind=none"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** rebounded about 4% to near **$47,160** on Wednesday, after briefly spiking above $49,000.",
+          "why": "Anthropic research on ways to protect cryptocurrencies from quantum attacks eased a fear that had driven recent selling.",
+          "sourceName": "crypto.news",
+          "sourceUrl": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+        },
+        {
+          "emoji": "🔷",
+          "detail": "**Ether** climbed about 2% to retake **$1,500**, trading near $1,519 on Wednesday but lagging bitcoin's bounce.",
+          "why": "The same quantum-security relief lifted ether, reversing part of the drop that followed last week's NSA warning.",
+          "sourceName": "KuCoin",
+          "sourceUrl": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** recovered about 1.8% to around **$58.58** on Wednesday, after dipping below $57 on Tuesday.",
+          "why": "It rose with the wider crypto rebound as quantum-security fears eased, though investors remain extremely cautious.",
+          "sourceName": "OKX",
+          "sourceUrl": "https://www.okx.com/en-us/price/solana-sol"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** steadied near **$3,603** an ounce early Wednesday, after touching its lowest level since November 27 on Tuesday.",
+          "why": "Expectations of more Fed rate hikes pushed it down, and traders are now waiting for today's US inflation data.",
+          "sourceName": "Business Recorder (Reuters)",
+          "sourceUrl": "https://www.brecorder.com/news/40454926/gold-holds-ground-as-markets-await-us-inflation-data"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "US chip curbs are pulling money out of Nvidia and Taiwan and into Chinese tech, while today's PCE report will shape rate-hike bets that are weighing on gold, small caps and India."
+}
