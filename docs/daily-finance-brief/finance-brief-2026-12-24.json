@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T06:15:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📈",
+          "detail": "The **Nasdaq** rebounded **1.14%** on Wednesday, erasing Tuesday's loss, while the S&P 500 rose to 7,378.44.",
+          "why": "Nvidia jumped more than 4% after Trump questioned the chip export bill, and falling oil prices also helped.",
+          "sourceName": "HDFC Sky",
+          "sourceUrl": "https://hdfcsky.com/news/nasdaq-jumps-1-14percent-as-nvidia-rebounds-4-28percent-and-us-china-trade-truce-extension-lifts-closing-us-markets-dec-24-2026"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "The Fed's preferred core inflation gauge rose to **3.4%** in November, its highest since 2023, lifting the odds of a January rate hike to about 85%.",
+          "why": "Prices excluding food and energy rose faster than economists expected, even as cheaper gasoline cooled the headline rate.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/markets-shake-off-higher-expected-210317418.html"
+        },
+        {
+          "emoji": "🤝",
+          "detail": "The US and China extended their trade truce by **six months** to July 10, while Trump has yet to decide on the chip export bill.",
+          "why": "The deal keeps higher US tariffs frozen and China's rare-earth export curbs on hold.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Taiwan's **Taiex** rebounded about **1.9%** on Thursday after Wednesday's 3% slide, while South Korea's Kospi gained about 0.6%.",
+          "why": "The US-China truce extension and Wall Street's tech rally lifted chipmakers, including Taiwan's TSMC.",
+          "sourceName": "AP via WTOP",
+          "sourceUrl": "https://wtop.com/world/2026/12/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "India's **Sensex** slipped about 195 points to **82,770.21** in early Thursday trade, after a Wednesday rebound ended its two-day losing streak.",
+          "why": "Hot US inflation raised rate-hike fears, and investors were cautious before the Christmas break.",
+          "sourceName": "HDFC Sky",
+          "sourceUrl": "https://hdfcsky.com/news/bse-nse-sensex-december-24-2026-open-report-sensex-nifty-decline-in-early-trade-as-hot-us-inflation-lifts-rate-hike-bets"
+        },
+        {
+          "emoji": "🏭",
+          "detail": "The US **Russell 2000** small-cap index rose **0.44%** to 2,688.78 on Wednesday, lagging the Nasdaq and recovering only part of Tuesday's loss.",
+          "why": "Chip stocks steadied and cheaper oil helped airline shares.",
+          "sourceName": "Ad-hoc-news",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-44-prozent-higher-as-chip-stocks-rebound/70698268"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** held near **$47,188** on Thursday, little changed after Wednesday's rebound, with a large options expiry due on Christmas Day.",
+          "why": "Higher odds of a January Fed hike after the inflation report are limiting further gains.",
+          "sourceName": "Bitcoin World",
+          "sourceUrl": "https://bitcoinworld.co.in/bitcoin-holds-near-47k-as-us-pce-inflation-lifts-hike-odds/"
+        },
+        {
+          "emoji": "💠",
+          "detail": "**Ether** was steady around **$1,516** in the latest available pricing, after its US funds drew $118.9 million over three days.",
+          "why": "Fund buying has offered support while bitcoin funds have been losing money.",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows"
+        },
+        {
+          "emoji": "🪙",
+          "detail": "**Solana** edged up to around **$59**, but its US funds had attracted new money on only one of eight trading days since December 11.",
+          "why": "It has held on to the wider crypto rebound, but weak fund demand offers little extra support.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/solana-price-59-dollars-solana-etf-drought/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** was little changed near **$3,622** an ounce early Thursday and remains on track for its biggest annual drop since 2013.",
+          "why": "Sticky US inflation strengthened bets on a January rate hike, which hurts gold because it pays no interest.",
+          "sourceName": "MarketScreener",
+          "sourceUrl": "https://www.marketscreener.com/news/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets-ce7959dad08ff324"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Easing US-China tension is lifting chip stocks from Wall Street to Taiwan, but hot US inflation is raising the odds of a January rate hike, holding back gold, bitcoin and Indian shares."
+}
