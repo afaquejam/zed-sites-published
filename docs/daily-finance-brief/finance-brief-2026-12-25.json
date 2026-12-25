@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T08:00:00+02:00",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "🎅",
+          "detail": "The **S&P 500** rose **0.71%** to 7,430.93 in Thursday's shortened session, sealing a second straight weekly gain; US markets are closed today and reopen Monday.",
+          "why": "The US-China truce extension and gains in the biggest companies lifted shares in light holiday trading.",
+          "sourceName": "The Spokesman-Review",
+          "sourceUrl": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "The **Nasdaq** added **0.63%** to 25,187.15 on Thursday, lagging the Dow and S&P 500 as chipmakers were mixed.",
+          "why": "Nvidia edged higher but Marvell fell, as new limits on AI chip sales to China moved closer.",
+          "sourceName": "The Spokesman-Review",
+          "sourceUrl": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+        },
+        {
+          "emoji": "✍️",
+          "detail": "Trump said he **will sign** the AI chip export bill, ending days of doubt; it would block sales of advanced chips such as Nvidia's Blackwell to Chinese companies.",
+          "why": "Congress passed it unanimously, though Trump warned it could cause problems and Beijing is weighing retaliation.",
+          "sourceName": "AsiaOne",
+          "sourceUrl": "https://www.asiaone.com/world/trump-sign-bill-restricting-china-access-ai-chips"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🇨🇳",
+          "detail": "China's **Shanghai Composite** slipped about **0.4%** to 3,568.51 on Friday, while most other Asian markets were shut for Christmas.",
+          "why": "Trump's pledge to sign the chip bill raised fears of Chinese retaliation, offsetting relief over the trade truce.",
+          "sourceName": "Houston Chronicle",
+          "sourceUrl": "https://www.houstonchronicle.com/news/world/article/shares-fall-in-japan-and-china-after-us-stocks-22597214.php"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "India's **Sensex** deepened its early loss to close down **0.95%** at 82,179.20 on Thursday, with IT and consumer goods shares among the biggest drags.",
+          "why": "Worries about a US rate hike and high bond yields weighed as foreign investors wound down for the holidays.",
+          "sourceName": "Kotak Neo",
+          "sourceUrl": "https://www.kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory/"
+        },
+        {
+          "emoji": "🐢",
+          "detail": "The US **Russell 2000** small-cap index rose **0.47%** to 2,701.40 on Thursday, but trailed the S&P 500 for an eighth straight session.",
+          "why": "Small caps joined a broad holiday rally, but gains in the biggest companies pushed the S&P 500 further ahead.",
+          "sourceName": "Kalkine",
+          "sourceUrl": "https://kalkine.com/news/general-news/how-broad-was-thursdays-rally-as-438-sp-500-stocks-rose-and-60-fell"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** jumped about 5% to around **$49,300** on Christmas Day, after briefly touching $50,000 on Thursday.",
+          "why": "Traders betting on lower prices were forced to buy back, though big investors are still pulling money out.",
+          "sourceName": "Seoul Economic Daily",
+          "sourceUrl": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
+        },
+        {
+          "emoji": "🚀",
+          "detail": "**Ether** climbed to around **$1,560** on Friday, after nearing $1,600 during Thursday's rally.",
+          "why": "It rose with bitcoin as roughly $100 million of bets against crypto were wiped out within an hour.",
+          "sourceName": "Blockonomi",
+          "sourceUrl": "https://blockonomi.com/bitcoin-rises-above-49k-as-eth-nears-1600-shorts-lose-100m/"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** broke back above $60 and traded near **$61** on Friday, though the recovery has come on thin trading.",
+          "why": "Traders betting against it were forced to buy back as the wider crypto market rebounded.",
+          "sourceName": "CoinStats",
+          "sourceUrl": "https://coinstats.app/ai/a/latest-news-for-solana"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** rose as much as 1% on Thursday before easing to about **$3,636** an ounce, with US futures trading shut until Sunday evening.",
+          "why": "A pause in the dollar's rally made gold cheaper for overseas buyers, but rate-hike bets limited the rebound.",
+          "sourceName": "Business Day",
+          "sourceUrl": "https://www.businessday.co.za/markets/2026-12-24-gold-drifts-higher-as-dollar-rally-pauses/"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "The US-China truce lifted Wall Street into Christmas, but Trump's pledge to sign the chip bill is reviving fears of Chinese retaliation, leaving chipmakers mixed and pulling Shanghai lower."
+}
