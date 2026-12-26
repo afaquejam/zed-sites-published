@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T08:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📈",
+          "detail": "The S&P 500 gained **1.8%** in the four-day holiday week, its second straight weekly rise, while the Nasdaq added **1.2%**.",
+          "why": "The US and China extended their trade truce by six months, and big tech shares rebounded.",
+          "sourceName": "Reuters via The Spokesman-Review",
+          "sourceUrl": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "Chip stocks missed the rally, with the Philadelphia Semiconductor Index down **4.4%** on the week despite a midweek bounce led by Nvidia.",
+          "why": "A new US bill restricting chip exports to China raised fears of lost sales and retaliation from Beijing.",
+          "sourceName": "Stock Talk",
+          "sourceUrl": "https://philippinelli.substack.com/p/weekly-market-brief-christmas-edition"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "Core PCE inflation rose to **3.4%** in November, a three-year high, leaving traders seeing roughly an **85%** chance of a January Fed hike.",
+          "why": "Prices are still rising too fast for the Fed, though stocks climbed anyway as chips rebounded and oil fell.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/economy/policy/articles/pce-inflation-comes-hotter-expected-143330501.html"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Emerging markets ended almost where they started, with the iShares MSCI EM fund (EEM) up just **0.1%** on the week.",
+          "why": "Tuesday's slide in Korean and Taiwanese chip stocks largely cancelled out the late lift from the US-China truce.",
+          "sourceName": "Morningstar",
+          "sourceUrl": "https://www.morningstar.com/etfs/arcx/eem/performance"
+        },
+        {
+          "emoji": "📉",
+          "detail": "India's Nifty 50 fell **1.7%** to 25,280.40, a second straight weekly loss, and the Sensex dropped by a similar amount.",
+          "why": "Foreign investors sold about ₹13,805 crore of shares as US yields topped 5% and the rupee weakened.",
+          "sourceName": "HDFC Sky",
+          "sourceUrl": "https://hdfcsky.com/news/sensex-falls-1475-points-to-82179-as-fiis-sell-rs13805-crore-in-christmas-week"
+        },
+        {
+          "emoji": "🐢",
+          "detail": "US small caps trailed the big names, with the Russell 2000 up only **0.5%** on the week to close at **2,701.40**.",
+          "why": "High yields and January rate-hike bets hurt smaller companies more because many carry floating-rate debt.",
+          "sourceName": "Kalkine",
+          "sourceUrl": "https://kalkine.com/news/general-news/are-small-caps-beating-the-sp-500-for-2026-as-the-russell-2000-closes-at-270140"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "🚀",
+          "detail": "Bitcoin dipped below $45,000 on Monday, then climbed back above **$50,000** on Christmas Day, a two-week high.",
+          "why": "Oil fell and tech shares rebounded after President Trump played down new attacks on Iran, making investors less cautious.",
+          "sourceName": "CoinDesk",
+          "sourceUrl": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+        },
+        {
+          "emoji": "💠",
+          "detail": "Ether traded near **$1,608** on Friday, up about **13%** over seven days, after repeatedly stalling just below $1,600.",
+          "why": "It rose with bitcoin as Wall Street's holiday optimism and cheaper oil revived appetite for riskier assets.",
+          "sourceName": "The Desk",
+          "sourceUrl": "https://thedeskpicks.substack.com/p/crypto-chatter-friday-december-25"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "Solana reached about **$62** on Friday, up roughly **13%** over seven days, but that is the level that capped it earlier in the week.",
+          "why": "The wider crypto rebound lifted it, while money leaving US Solana funds on Monday showed demand is still weak.",
+          "sourceName": "crypto.news",
+          "sourceUrl": "https://crypto.news/solana-price-weekly-rebound-december-24-2026/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "Spot gold was heading for a third straight weekly loss on Thursday, down about **0.5%** at around **$3,641** an ounce.",
+          "why": "Stubborn US inflation has traders expecting more Fed hikes, which makes gold less attractive because it pays no interest.",
+          "sourceName": "Reuters via Kitco",
+          "sourceUrl": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "A US-China truce and cheaper oil lifted large US stocks and crypto, but 5% Treasury yields and expected Fed hikes held back small caps, India and gold."
+}
