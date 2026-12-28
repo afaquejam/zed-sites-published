@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T06:30:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "🏦",
+          "detail": "**Wednesday's Fed minutes** are the week's main event, showing how strongly officials backed more hikes after December's rise to **4.00%–4.25%**.",
+          "why": "A January hike is largely expected, so any hint of a pause would help stocks more than tough talk hurts.",
+          "sourceName": "Premarket Daily",
+          "sourceUrl": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "The **AI chip export bill** is set to become law around New Year's Day, after President Trump said he would neither sign nor veto it.",
+          "why": "Beijing has threatened to retaliate, which could hurt Nvidia and other chip stocks that carry heavy weight in the Nasdaq.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "emoji": "📉",
+          "detail": "**Thursday's jobless claims** are forecast at about **185,000**, up from 181,000, in the last major US data before markets close Friday for New Year's Day.",
+          "why": "A low number would strengthen the case for a January hike, while a jump could ease yields and lift stocks.",
+          "sourceName": "Antigua News",
+          "sourceUrl": "https://antigua.news/2026/12/26/us-jobless-claims-fed-minutes-treasury-auctions-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🏭",
+          "detail": "**China's official factory survey** lands Thursday, with forecasts near **49.3**, which would mean a third straight month below the 50 line that separates growth from contraction.",
+          "why": "A reading above 50 would support emerging markets, while a weaker one would dull the boost from the trade truce.",
+          "sourceName": "Finance Calendar",
+          "sourceUrl": "https://www.financecalendar.com/event/china-official-pmi-december-2026/"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "**India's November industrial output** is due Monday after October's **13.2%** jump, with the Nifty starting the week at **25,280** after two weekly losses.",
+          "why": "Strong output would show the economy is holding up, but foreign selling may continue while US yields stay near 5%.",
+          "sourceName": "DD News",
+          "sourceUrl": "https://ddnews.gov.in/en/indias-industrial-production-growth-surges-to-13-2-in-october-2026-manufacturing-expands-14-3/"
+        },
+        {
+          "emoji": "🏢",
+          "detail": "The US **Russell 2000** starts the week at **2,701.40**, and Wednesday's Fed minutes are its biggest test with 10-year yields at **5.04%**.",
+          "why": "Many smaller companies have floating-rate loans, so signs of more hikes would raise their interest bills quickly.",
+          "sourceName": "Investomine",
+          "sourceUrl": "https://investomine.substack.com/p/weekly-market-report25-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** starts the week near **$49,300**, just under $50,000, with options traders leaning towards protection against a fall into Friday's January 1 expiry.",
+          "why": "Hawkish Fed minutes on Wednesday could knock it back in thin trading, while a softer tone could help it reclaim $50,000.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300"
+        },
+        {
+          "emoji": "💠",
+          "detail": "**Ether** enters the week just below **$1,600**, and the question is whether US funds keep attracting money after ending an **11-week** run of withdrawals.",
+          "why": "Steady inflows would give the rebound real support, but hawkish Fed minutes could send cautious buyers away again.",
+          "sourceName": "TechBullion",
+          "sourceUrl": "https://techbullion.com/crypto-markets-today-ether-etf-inflows-aave-20-december-2026/"
+        },
+        {
+          "emoji": "⚡",
+          "detail": "**Solana** starts near **$60**, below last week's $62 ceiling, and Wednesday's Fed minutes are the main scheduled test of demand.",
+          "why": "US Solana funds have seen few inflows since mid-December, leaving the price exposed if investors turn cautious.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/solana-price-59-dollars-solana-etf-drought/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** enters the week near **$3,636** an ounce after three straight weekly losses, with Wednesday's Fed minutes the likeliest event to move it.",
+          "why": "Gold pays no interest, so signs of more 2027 hikes would hurt it, while a softer tone could extend its bounce.",
+          "sourceName": "Kitco",
+          "sourceUrl": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Wednesday's Fed minutes set the tone everywhere: signs of more hikes would keep Treasury yields near 5%, pressuring stocks, small caps, emerging markets, crypto and gold, with thin holiday trading likely to exaggerate any move."
+}
