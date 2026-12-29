@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:30:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The **S&P 500** slipped **0.2%** to 7,418.97 on Monday, recovering most of a deeper early loss.",
+          "why": "US airstrikes on Cuba and new chip export curbs on China unsettled investors, but the economic damage looked limited.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+        },
+        {
+          "emoji": "💻",
+          "detail": "The **Nasdaq** fell **0.4%** to 25,090.63 on Monday, a bigger drop than the S&P 500's.",
+          "why": "Big technology stocks weighed most as tighter limits on AI chip sales to China moved closer.",
+          "sourceName": "The Motley Fool",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "Trump reversed course and **won't sign** the AI chip export bill, but he will let it become law anyway, reportedly on January 1.",
+          "why": "He called the bill misguided but chose not to block it; Beijing condemned it and is reportedly weighing rare-earth limits.",
+          "sourceName": "Quartz",
+          "sourceUrl": "https://qz.com/stocks-slip-trump-china-chip-curbs-cuba-strike-122826"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "South Korea's **Kospi** rebounded about **1.2%** to around 5,200 on Tuesday, winning back part of Monday's 2% slide.",
+          "why": "Fears of a wider Cuba conflict eased, and chipmaker SK Hynix recovered after Monday's selloff over US export curbs.",
+          "sourceName": "KIRO 7",
+          "sourceUrl": "https://www.kiro7.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "India's **Sensex** rose **0.41%** to 82,519.08 on Monday after an early loss, then opened nearly flat on Tuesday.",
+          "why": "Bargain hunters bought banks and property shares after the early dip, outweighing worries about US-China tech tensions.",
+          "sourceName": "Greater Kashmir",
+          "sourceUrl": "https://www.greaterkashmir.com/business/stock-markets-rebound-on-value-buying-sensex-climbs-340-points-12958657"
+        },
+        {
+          "emoji": "🏭",
+          "detail": "The US **Russell 2000** small-cap index fell **0.3%** to 2,692.19 on Monday, trailing the S&P 500 yet again.",
+          "why": "Small caps joined the wider retreat, with high bond yields and rate-hike worries still hanging over smaller companies.",
+          "sourceName": "Houston Chronicle",
+          "sourceUrl": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** dropped back to around **$48,200** on Monday, after briefly topping $50,000 again on Sunday.",
+          "why": "The US strikes on Cuba pushed investors out of riskier assets and into the dollar.",
+          "sourceName": "CoinDesk",
+          "sourceUrl": "https://coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
+        },
+        {
+          "emoji": "💎",
+          "detail": "**Ether** slipped to around **$1,535** on Monday morning, giving up its Christmas Day gains.",
+          "why": "It fell alongside bitcoin as the Cuba strikes made investors more cautious.",
+          "sourceName": "Fortune",
+          "sourceUrl": "https://fortune.com/article/price-of-ethereum-12-28-2026"
+        },
+        {
+          "emoji": "🪙",
+          "detail": "**Solana** fell back below $60, trading near **$59** on Monday after reaching $61.34 on Sunday.",
+          "why": "Sellers outnumbered buyers on Binance as the wider crypto market weakened; no Solana-specific trigger was reported.",
+          "sourceName": "TokenPost",
+          "sourceUrl": "https://www.tokenpost.com/news/investing/82851"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** edged up 0.3% to **$3,602.22** an ounce early Tuesday, after losing more than 1% on Monday.",
+          "why": "The dollar's rally paused before Wednesday's Fed minutes, though expectations of a January rate hike still weigh on gold.",
+          "sourceName": "Business Recorder",
+          "sourceUrl": "https://www.brecorder.com/news/40455784/gold-ticks-up-as-dollar-rally-pauses"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "US strikes on Cuba sent investors into the dollar on Monday, hurting stocks, crypto and gold together, while China chip curbs added pressure on technology shares; Tuesday's rebound in Asia suggests the Cuba shock is fading."
+}
