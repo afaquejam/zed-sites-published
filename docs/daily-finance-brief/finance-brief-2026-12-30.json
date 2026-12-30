@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T08:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The **S&P 500** fell another **0.3%** to 7,393.40 on Tuesday, with more than half of its stocks ending lower.",
+          "why": "Big technology shares pulled back again and Treasury yields rose, making expensive stocks harder to justify.",
+          "sourceName": "Pittsburgh Post-Gazette",
+          "sourceUrl": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+        },
+        {
+          "emoji": "💻",
+          "detail": "The **Nasdaq** lost **0.6%** to 24,936.33 on Tuesday, again falling further than the S&P 500.",
+          "why": "Investors sold chipmakers, led by Micron, while higher Treasury yields added pressure on technology shares.",
+          "sourceName": "The Motley Fool",
+          "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+        },
+        {
+          "emoji": "💾",
+          "detail": "Memory-chip maker **Micron** dropped about **4.5%** on Tuesday, its seventh straight daily loss despite recently reporting record results.",
+          "why": "Research firm TrendForce expects memory-chip price rises to slow sharply next quarter, and Chinese competition is growing.",
+          "sourceName": "Trend and Ticker",
+          "sourceUrl": "https://trendandticker.com/news/markets/semiconductors/2026-12-29/micron-mu-falls-trendforce-dram-price-forecast-slows"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🇰🇷",
+          "detail": "South Korea's **Kospi** was down about **1.4%** near 5,165 during Wednesday's session, its last of 2026, giving back most of Tuesday's rebound.",
+          "why": "Samsung and SK Hynix led the drop on high US yields, AI spending doubts and US chip curbs.",
+          "sourceName": "Business Recorder",
+          "sourceUrl": "https://www.brecorder.com/news/40455994/south-korea-shares-down-on-last-trading-day-of-year"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "India's **Sensex** was up about **0.4%** at 82,535 late Wednesday morning, recovering Tuesday's loss of a similar size but trading below its early high.",
+          "why": "Oil prices eased, foreign investors kept buying, and hopes grew for a US-Iran diplomatic breakthrough.",
+          "sourceName": "HDFC Sky",
+          "sourceUrl": "https://hdfcsky.com/news/market-open-report-today-sensex-nifty-surge-after-positive-start-as-asia-oil-lift-sentiment"
+        },
+        {
+          "emoji": "🏭",
+          "detail": "The US **Russell 2000** small-cap index slipped **0.2%** to 2,686.33 on Tuesday, a smaller fall than the S&P 500's.",
+          "why": "Rising Treasury yields weighed on the market, though the heaviest selling was in large chip stocks.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/quote/%5ERUT/history/"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** briefly dipped below $48,000 early Wednesday before recovering to around **$48,600**, still down about 1% over 24 hours.",
+          "why": "Rising Treasury yields reduced appetite for risk, and US bitcoin funds saw withdrawals after three days of inflows.",
+          "sourceName": "Economies.com",
+          "sourceUrl": "https://www.economies.com/crypto/news/bitcoin-falls-below-48-000-amid-rising-treasury-yields-and-declining-risk-appetite-51405"
+        },
+        {
+          "emoji": "💠",
+          "detail": "**Ether** held up slightly better than bitcoin, trading near **$1,570** early Wednesday, down 0.65% over 24 hours after dipping to about $1,542.",
+          "why": "It fell with the wider crypto market as yields rose, after US ether funds saw withdrawals on Monday.",
+          "sourceName": "TokenPost",
+          "sourceUrl": "https://www.tokenpost.com/news/investing/83889"
+        },
+        {
+          "emoji": "🟣",
+          "detail": "**Solana** climbed back to about **$60** early Wednesday after dipping to $59.11 overnight, but remained lower over 24 hours.",
+          "why": "It moved with bitcoin and the wider crypto market; no Solana-specific trigger was reported.",
+          "sourceName": "EconoTimes",
+          "sourceUrl": "https://econotimes.com/Solana-Trades-at-60-08-as-Its-24-Hour-Decline-Narrows-1790662"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** reversed Tuesday's early gain to fall **1.2%** to $3,549.95 an ounce, and was little changed early Wednesday ahead of the Fed minutes.",
+          "why": "The dollar neared a two-week high and Treasury yields rose, making gold, which pays no interest, less attractive.",
+          "sourceName": "ChainCatcher",
+          "sourceUrl": "https://www.chaincatcher.com/en/article/2316181"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Rising US Treasury yields are now the shared pressure, making expensive technology shares, crypto and gold less appealing at once; Wednesday's Fed minutes could shift expectations of a January rate hike."
+}
