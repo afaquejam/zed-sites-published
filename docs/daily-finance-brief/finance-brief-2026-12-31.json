@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T08:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The **S&P 500** fell **0.8%** to 7,331.44 on Wednesday, its third straight loss, leaving it on course for a fourth losing month in a row.",
+          "why": "Minutes from the Fed's December meeting pointed to more interest rate hikes in 2027.",
+          "sourceName": "ABC News / AP",
+          "sourceUrl": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "The **Nasdaq** dropped **0.8%** to 24,729.82 on Wednesday, this time falling in line with the S&P 500 as selling spread well beyond technology.",
+          "why": "The Fed minutes raised the prospect of higher borrowing costs, and about 86% of S&P 500 stocks fell.",
+          "sourceName": "Yahoo Finance / AP",
+          "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+        },
+        {
+          "emoji": "🔐",
+          "detail": "Cybersecurity shares bucked Wednesday's selloff, with the sector fund **CIBR** closing up about **3%** as CrowdStrike, Zscaler and Okta all gained.",
+          "why": "News that an intruder copied Google's Gemini AI code raised expectations of higher security spending.",
+          "sourceName": "Yahoo Finance",
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/gemini-code-theft-triggers-cybersecurity-232250783.html"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🇨🇳",
+          "detail": "Hong Kong's **Hang Seng** edged up 0.2% in Thursday's final session but ended 2026 down about **11%**, trailing most major markets.",
+          "why": "The AI rally faded in the second half, while China's sluggish economy and geopolitical worries kept buyers away.",
+          "sourceName": "Business Recorder",
+          "sourceUrl": "https://www.brecorder.com/news/40456146/china-hong-kong-stocks-log-losses-for-2026-becoming-global-outliers"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "India's **Sensex** rose about 0.4% to near **81,844** early Thursday, recovering only part of Wednesday's late slide, which had wiped out strong early gains.",
+          "why": "Banks led after India's central bank called the financial system resilient, but a weaker rupee and US rate worries limited gains.",
+          "sourceName": "The Week",
+          "sourceUrl": "https://www.theweek.in/news/biz-tech/2026/12/31/indian-shares-edge-higher-final-day-2026-stocks.html"
+        },
+        {
+          "emoji": "🏭",
+          "detail": "The US **Russell 2000** small-cap index fell about **1.5%** to around 2,645 on Wednesday, nearly double the S&P 500's loss.",
+          "why": "High Treasury yields and the prospect of more Fed hikes hurt smaller companies, which are more sensitive to borrowing costs.",
+          "sourceName": "ABC News / AP",
+          "sourceUrl": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "🚀",
+          "detail": "**Bitcoin** broke away from falling stocks, jumping as high as **$51,691** early Thursday, its highest in nearly four weeks, before easing to about $50,900.",
+          "why": "Progress on protecting bitcoin from quantum computers lifted sentiment, forcing traders betting on a fall to buy back.",
+          "sourceName": "crypto.news",
+          "sourceUrl": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations"
+        },
+        {
+          "emoji": "💎",
+          "detail": "**Ether** climbed to about **$1,644** early Thursday, up 6.8% over 24 hours at its strongest, roughly matching bitcoin's rebound.",
+          "why": "Bitcoin's surge spread, forcing the closure of about $164 million in bets against ether.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"
+        },
+        {
+          "emoji": "☀️",
+          "detail": "**Solana** rose **3.9%** to about $61.70 early Thursday, a smaller gain than bitcoin or ether managed.",
+          "why": "It followed bitcoin's rally; no Solana-specific trigger was reported.",
+          "sourceName": "CryptoTicker",
+          "sourceUrl": "https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** sank to a five-week low of **$3,513.48** an ounce around the Fed minutes and is heading for its worst year since 2013.",
+          "why": "The minutes signalled more rate hikes, while a strong dollar and high yields made gold, which pays no interest, less attractive.",
+          "sourceName": "Mitrade",
+          "sourceUrl": "https://www.mitrade.com/insights/commodity-analysis/gold/hawkish-fomc-minutes-press-gold-lows"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Fed minutes pointing to more rate hikes in 2027 kept borrowing-cost fears high, hitting US shares, small companies and gold together, while bitcoin broke away on its own news and forced buying."
+}
