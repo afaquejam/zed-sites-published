@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T06:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The **S&P 500** fell **0.9%** to 7,265.61 on Thursday, a fourth straight loss that sealed a fourth losing month and its weakest year since 2022.",
+          "why": "Reports that Trump is weighing new strikes on Iran sent oil and Treasury yields higher, reviving inflation and rate-hike fears.",
+          "sourceName": "Market Close (ndaq.com)",
+          "sourceUrl": "https://ndaq.com/market-close-thursday-december-31-2026/"
+        },
+        {
+          "emoji": "💻",
+          "detail": "The **Nasdaq** slid **0.96%** to 24,493.17 on Thursday, with technology among the weakest groups; US markets are closed today for New Year's Day.",
+          "why": "The jump in oil pushed Treasury yields up, and higher borrowing costs weighed on technology shares.",
+          "sourceName": "WTOP",
+          "sourceUrl": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"
+        },
+        {
+          "emoji": "⛏️",
+          "detail": "Copper miners defied Thursday's selloff, with **Freeport-McMoRan** jumping nearly **13%** during the day.",
+          "why": "Trump set a 15% tariff on refined copper imports from today, which favours US producers and doubles in 2028.",
+          "sourceName": "Reuters via Investing.com",
+          "sourceUrl": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🎢",
+          "detail": "South Korea's **Kospi** ended 2026 up **22.9%** at 5,177.80, despite a steep second-half slide from June's record high.",
+          "why": "An AI chip boom led by Samsung and SK Hynix powered the first half, then chip shares tumbled.",
+          "sourceName": "Korea JoongAng Daily",
+          "sourceUrl": "https://www.koreajoongangdaily.com/business/a-roller-coaster-year-for-the-kospi-record-highs-historic-plunges-and-still-a-2287-percent-gain/13048167"
+        },
+        {
+          "emoji": "🛢️",
+          "detail": "India's **Sensex** opened 2027 about **0.4%** lower near 81,900, giving back part of Thursday's rally.",
+          "why": "Brent crude above $90 revived worries about inflation and the rupee, hitting oil marketing companies and banks.",
+          "sourceName": "PSU Watch",
+          "sourceUrl": "https://psuwatch.com/newsupdates/market-updates/sensex-nifty-open-2027-lower-as-crude-oil-surges-above-90-oil-marketing-banking-stocks-decline"
+        },
+        {
+          "emoji": "🏭",
+          "detail": "The US **Russell 2000** small-cap index fell **0.9%** to 2,621.44 on Thursday, this time matching the S&P 500 rather than doing worse.",
+          "why": "Higher oil prices and rising Treasury yields weighed on smaller companies, just as they did on large ones.",
+          "sourceName": "ad-hoc-news.de",
+          "sourceUrl": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-90-prozent-lower-amid-oil-and-rate-pressure/70715229"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "**Bitcoin** slipped back below $50,000 to about **$49,200** late Thursday, wiping out the rally that had carried it above $51,000.",
+          "why": "Reports of possible US military action against Iran and renewed rate-hike worries pushed investors out of riskier assets.",
+          "sourceName": "Nasdaq",
+          "sourceUrl": "https://www.nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto"
+        },
+        {
+          "emoji": "💧",
+          "detail": "**Ether** dropped **2.9%** in the last six hours of 2026 to about $1,587, undoing much of its rebound.",
+          "why": "It fell in step with bitcoin as Iran tensions and rate-hike fears hit riskier assets.",
+          "sourceName": "E8 Markets",
+          "sourceUrl": "https://blog.e8markets.com/article/bitcoin-slides-as-iran-tensions-and-rate-hike-fears-hit-risk-assets"
+        },
+        {
+          "emoji": "🔻",
+          "detail": "**Solana** fell about 2% to roughly **$59.80**, closing out a year with a record ten losing months.",
+          "why": "It slid with the wider crypto market, while Solana ETFs were heading for their first quarterly outflow.",
+          "sourceName": "Coinbase",
+          "sourceUrl": "https://www.coinbase.com/price/solana"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "**Gold** bounced about 1.6% to **$3,577** an ounce on Thursday, but still finished 2026 with its biggest annual loss since 2013.",
+          "why": "Bargain hunters and traders closing bets on further falls appear to have stepped in after Wednesday's five-week low.",
+          "sourceName": "The Rio Times",
+          "sourceUrl": "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Reports of possible new US strikes on Iran drove Brent crude up about 7% to above $90, reviving inflation and rate-hike fears that hit US shares, Indian stocks and crypto together."
+}
