@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T12:00:00Z",
+  "sections": [
+    {
+      "key": "usa",
+      "label": "USA",
+      "items": [
+        {
+          "emoji": "📉",
+          "detail": "The S&P 500 fell **2.2%** from 7,430.93 to 7,265.61 and the Nasdaq lost **2.8%** to 24,493.17, in a holiday week that ended Thursday.",
+          "why": "Fed minutes pointed to more rate hikes, then talk of new Iran strikes sent oil and bond yields higher.",
+          "sourceName": "CNBC",
+          "sourceUrl": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "emoji": "🏦",
+          "detail": "The 10-year Treasury yield ended the week near **5.21%**, its first year-end finish above 5% since 2001.",
+          "why": "Nearly all Fed officials expect more hikes in 2027, and Thursday's oil jump added to inflation worries.",
+          "sourceName": "BNN Bloomberg",
+          "sourceUrl": "https://bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026"
+        },
+        {
+          "emoji": "🤖",
+          "detail": "Chipmakers led the late-week selling, with Nvidia down **2.46%** on Wednesday and another 1.33% on Thursday.",
+          "why": "Investors worried that higher interest rates will make the AI data-centre boom more expensive to finance.",
+          "sourceName": "Invezz",
+          "sourceUrl": "https://invezz.com/news/2026/12/31/nvidia-stock-faces-an-uncomfortable-reality-buried-in-the-fed-minutes/"
+        }
+      ]
+    },
+    {
+      "key": "emsmallcaps",
+      "label": "Emerging Markets and Small Caps",
+      "items": [
+        {
+          "emoji": "🌏",
+          "detail": "Emerging markets slipped, with the iShares MSCI Emerging Markets ETF down about **1.2%** on the week to $56.42.",
+          "why": "Costly oil has fuelled inflation and pushed central banks to raise rates, leaving Asian stocks weak into year-end.",
+          "sourceName": "The Star",
+          "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/asian-stocks-bid-weak-adieu-to-2026-capping-poorest-year-of-gains-in-a-decade"
+        },
+        {
+          "emoji": "🇮🇳",
+          "detail": "India's Nifty 50 ended the week flat at **25,275.50**, even as foreign investors bought a net ₹6,469 crore of shares.",
+          "why": "Foreign buying was offset by Brent crude's jump above $90 and the Fed's signal of more rate hikes.",
+          "sourceName": "Marketcalls",
+          "sourceUrl": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-2-january-2027.html"
+        },
+        {
+          "emoji": "🔻",
+          "detail": "US small caps fell harder than large ones, with the Russell 2000 down **2.96%** on the week to 2,621.44.",
+          "why": "Rising oil prices and Treasury yields, driven by Iran tensions, weighed on the index into Thursday's close.",
+          "sourceName": "Portfolio Terminal",
+          "sourceUrl": "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto",
+      "items": [
+        {
+          "emoji": "₿",
+          "detail": "Bitcoin climbed to $51,692 on New Year's Eve, then sank to about $46,984 by Saturday, leaving it down **4.6%** on the week.",
+          "why": "US and Israeli strikes on Iran hit while stock markets were closed, so traders sold crypto first.",
+          "sourceName": "Coinpedia",
+          "sourceUrl": "https://coinpedia.org/crypto-live-news/why-are-bitcoin-ethereum-and-xrp-prices-crashing-today-5"
+        },
+        {
+          "emoji": "💧",
+          "detail": "Ether gave up its year-end bounce, sliding from about $1,638 on Thursday to roughly **$1,549** on Saturday.",
+          "why": "The Iran strikes set off a broad crypto selloff, after US ether funds had already ended 2026 with outflows.",
+          "sourceName": "GNcrypto",
+          "sourceUrl": "https://www.gncrypto.news/news/bitcoin-slides-46500-us-israeli-strikes-iran/"
+        },
+        {
+          "emoji": "⚡",
+          "detail": "Solana hovered around $60 for most of the week, then slipped below **$59** on Saturday.",
+          "why": "It fell with the wider crypto market as traders cut risk after the strikes on Iran.",
+          "sourceName": "GNcrypto",
+          "sourceUrl": "https://www.gncrypto.news/news/bitcoin-slides-46500-us-israeli-strikes-iran/"
+        }
+      ]
+    },
+    {
+      "key": "commodities",
+      "label": "Commodities",
+      "items": [
+        {
+          "emoji": "🥇",
+          "detail": "Spot gold fell about **1.7%** on the week to $3,577.63 by Thursday's close, despite a 1.45% rebound that day.",
+          "why": "Expectations of more Fed rate hikes and a strong dollar hurt gold, which pays no interest.",
+          "sourceName": "Deccan Herald",
+          "sourceUrl": "https://www.deccanherald.com/business/gold-silver-start-2027-on-firm-note-amid-renewed-buying-4274590"
+        }
+      ]
+    }
+  ],
+  "crossCuttingTheme": "Fear of more Fed rate hikes met an Iran-driven oil spike: dearer crude fed inflation worries and lifted bond yields, which pulled down stocks and crypto while gold offered little shelter."
+}
