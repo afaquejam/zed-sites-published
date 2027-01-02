@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tech News — 2027-01-02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..700&display=swap" rel="stylesheet" />
+<style>
+  /* ---------- Material Design 3 — dark by default, light on OS preference ----------
+     Same system as the finance brief; violet primary so the two sites read as
+     siblings but are never confused. Each topic has its own accent (--topic). */
+  :root {
+    --md-sys-color-surface: #0f0f15;
+    --md-sys-color-surface-container-low: #17171f;
+    --md-sys-color-surface-container: #1d1d27;
+    --md-sys-color-surface-container-high: #272733;
+    --md-sys-color-surface-container-highest: #323240;
+    --md-sys-color-on-surface: #e6e4ee;
+    --md-sys-color-on-surface-variant: #c6c3d3;
+    --md-sys-color-outline: #918ea0;
+    --md-sys-color-outline-variant: #3d3b4b;
+    --md-sys-color-primary: #b39dff;
+    --md-sys-color-primary-container: #4b2fa8;
+    --md-sys-color-on-primary-container: #ebe3ff;
+    --md-sys-color-secondary-container: #2c2645;
+    --md-sys-color-on-secondary-container: #e6defc;
+    --topic-ai: #b39dff;
+    --topic-swe: #57d9a3;
+    --topic-cloud: #5bb4ff;
+    --topic-consumer: #ffb35c;
+    --topic-business: #e3c35a;
+    --topic-other: #918ea0;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --md-sys-color-surface: #fcfbff;
+      --md-sys-color-surface-container-low: #f3f1fa;
+      --md-sys-color-surface-container: #ebe8f5;
+      --md-sys-color-surface-container-high: #e5e2f0;
+      --md-sys-color-surface-container-highest: #dfdbec;
+      --md-sys-color-on-surface: #1b1a22;
+      --md-sys-color-on-surface-variant: #46444f;
+      --md-sys-color-outline: #77748a;
+      --md-sys-color-outline-variant: #c8c4d6;
+      --md-sys-color-primary: #6a3fd6;
+      --md-sys-color-primary-container: #e8deff;
+      --md-sys-color-on-primary-container: #22005d;
+      --md-sys-color-secondary-container: #e6defc;
+      --md-sys-color-on-secondary-container: #1e1636;
+      --topic-ai: #6a3fd6;
+      --topic-swe: #0f7a52;
+      --topic-cloud: #0b5fb0;
+    --topic-consumer: #b35a00;
+      --topic-business: #876600;
+      --topic-other: #77748a;
+      color-scheme: light;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: "Roboto Flex", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-optical-sizing: auto;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 840px; margin: 0 auto; padding: 0 16px 56px; }
+
+  /* ---------- Top app bar ---------- */
+  .app-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--md-sys-color-surface);
+    padding: 28px 0 0;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+  .app-bar-inner { max-width: 840px; margin: 0 auto; padding: 0 16px; }
+  .eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--md-sys-color-primary);
+    margin: 0 0 4px;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  h1 .date { color: var(--md-sys-color-primary); }
+
+  /* ---------- Topic jump nav (inside the app bar) ----------
+     Chips wrap onto a second row instead of scrolling sideways, so every topic
+     stays visible and clickable at any width. */
+  nav.topic-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 12px 0;
+  }
+  .topic-chip {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .topic-chip::before {
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--topic);
+  }
+  .topic-chip:hover { background: var(--md-sys-color-surface-container-high); }
+
+  /* ---------- Week nav (the last 8 weekly briefs, MD3 chips like the finance brief) ---------- */
+  nav.chip-nav {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 16px 0 4px;
+    margin: 0 0 8px;
+    scrollbar-width: none;
+  }
+  nav.chip-nav::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 64px;
+    padding: 8px 14px;
+    border-radius: 16px;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    text-decoration: none;
+  }
+  .chip:hover { background: var(--md-sys-color-surface-container-high); }
+  .chip .dow { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+  .chip .dom { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+  .chip .dow { white-space: nowrap; }
+  .chip.active {
+    background: var(--md-sys-color-primary-container);
+    border-color: transparent;
+    color: var(--md-sys-color-on-primary-container);
+    pointer-events: none;
+  }
+
+  /* ---------- The day's thread (lead banner) ---------- */
+  .thread {
+    display: flex;
+    gap: 12px;
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-radius: 20px;
+    padding: 18px 20px;
+    margin: 8px 0 20px;
+    font-size: 0.9375rem;
+  }
+  .thread .ct-label {
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding-top: 3px;
+  }
+  .thread strong { font-weight: 700; }
+
+  /* ---------- Topic sections ---------- */
+  section.topic {
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: 24px;
+    padding: 20px 24px 8px;
+    margin-bottom: 16px;
+    /* Clear the sticky app bar when jumped to from a topic chip. */
+    scroll-margin-top: 168px;
+  }
+  section.topic h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.375rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  section.topic h2::before {
+    content: "";
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--topic);
+  }
+  section.topic h2 .count {
+    margin-left: auto;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--md-sys-color-outline);
+  }
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  ul.items li {
+    padding: 16px 0;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+  }
+  ul.items li:first-child { border-top: none; }
+  .headline {
+    font-size: 1.0625rem;
+    font-weight: 650;
+    line-height: 1.35;
+    margin: 0 0 6px;
+  }
+  .detail {
+    font-size: 0.9375rem;
+    color: var(--md-sys-color-on-surface-variant);
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+  .detail strong { font-weight: 650; color: var(--md-sys-color-on-surface); }
+  .why {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: var(--md-sys-color-surface-container-high);
+    font-size: 0.875rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+  .why-label {
+    flex: 0 0 auto;
+    color: var(--topic);
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding-top: 2px;
+  }
+  .sources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 8px;
+    font-size: 0.75rem;
+  }
+  .sources a {
+    color: var(--md-sys-color-primary);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .sources a::after { content: " ↗"; opacity: 0.6; }
+  .sources a:hover { text-decoration: underline; }
+
+  footer {
+    margin-top: 32px;
+    color: var(--md-sys-color-outline);
+    font-size: 0.75rem;
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  /* ---------- Mobile ---------- */
+  @media (max-width: 600px) {
+    /* On phones the chips wrap to 2–3 rows; a sticky bar that tall would eat
+       the screen, so it scrolls away and sections need no offset. */
+    .app-bar { padding-top: 20px; position: static; }
+    section.topic { scroll-margin-top: 12px; }
+    .wrap { padding: 0 14px 40px; }
+    .app-bar-inner { padding: 0 14px; }
+    section.topic { padding: 16px 16px 4px; border-radius: 20px; }
+    section.topic h2 { font-size: 1.25rem; }
+    .thread { flex-direction: column; gap: 6px; }
+    .why { flex-direction: column; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+  <div class="app-bar">
+    <div class="app-bar-inner">
+      <p class="eyebrow">Weekly Tech Brief</p>
+      <h1>Tech News: <span class="date">Dec 26 – Jan 1, 2027</span></h1>
+      <nav class="topic-nav" aria-label="Topics">
+        <a class="topic-chip" style="--topic: var(--topic-ai)" href="#ai">AI</a>
+        <a class="topic-chip" style="--topic: var(--topic-consumer)" href="#consumer">Consumer Tech</a>
+        <a class="topic-chip" style="--topic: var(--topic-business)" href="#business">Business &amp; Policy</a>
+        <a class="topic-chip" style="--topic: var(--topic-swe)" href="#swe">Software Engineering</a>
+        <a class="topic-chip" style="--topic: var(--topic-cloud)" href="#cloud">Cloud &amp; Infrastructure</a>
+        <a class="topic-chip" style="--topic: var(--topic-other)" href="#other">Other</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <nav class="chip-nav" aria-label="Recent weeks">
+      <span class="chip active" aria-current="page"><span class="dow">Latest</span><span class="dom">Jan 2</span></span>
+      <a class="chip" href="tech-brief-2026-12-26.html"><span class="dow">Sat</span><span class="dom">Dec 26</span></a>
+      <a class="chip" href="tech-brief-2026-12-19.html"><span class="dow">Sat</span><span class="dom">Dec 19</span></a>
+    </nav>
+
+    <div class="thread"><span class="ct-label">This week's thread</span><span>AI companies had trouble keeping data where it belonged: a hacker took Gemini 4 code from Google, Anthropic admitted sending chat titles to an outside vendor, and OpenAI&#39;s Mac app uploaded developers&#39; code with privacy settings off.</span></div>
+
+    <section class="topic" id="ai" style="--topic: var(--topic-ai)">
+      <h2>AI <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Hacker steals code for two Gemini 4 models from Google over Christmas</p>
+          <div class="detail">Google says an attacker exploited an employee&#39;s credentials on <strong>December 24 and 25</strong> and copied code for <strong>Gemini 4 Hydrogen and Carbon</strong> from a cloud testing environment. It found no sign that customer data or unreleased models were accessed, but has not said whether model weights were taken.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>If a company with Google&#39;s security budget can lose AI model code, every lab&#39;s claims about guarding its most powerful systems face harder questions.</span></div>
+          <div class="sources"><a href="https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker" target="_blank" rel="noopener noreferrer">NPR</a><a href="https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion" target="_blank" rel="noopener noreferrer">PBS News</a><a href="https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach" target="_blank" rel="noopener noreferrer">The Next Web</a></div>
+        </li>
+        <li>
+          <p class="headline">Anthropic removes hidden Claude device scanner, then admits sharing chat titles with vendor</p>
+          <div class="detail">Anthropic pulled <strong>Umber Finch</strong>, an undisclosed Claude Desktop module that profiled devices on <strong>under 10%</strong> of personal accounts to catch fraud. Days later it said it had mistakenly sent chat titles, and some mobile location data, to fraud-prevention firm <strong>Sift</strong> between June 2024 and December 2026.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>People tell chatbots private things, and both problems came without clear notice to users, which weakens trust in AI apps installed on personal computers.</span></div>
+          <div class="sources"><a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener noreferrer">Claude Support</a><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener noreferrer">The Verge</a><a href="https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool" target="_blank" rel="noopener noreferrer">Axios</a></div>
+        </li>
+        <li>
+          <p class="headline">Anthropic reportedly cut off SpaceX and Tesla over using Claude to train Grok</p>
+          <div class="detail"><strong>Anthropic</strong> blocked Claude access at <strong>SpaceX and Tesla</strong> in November after detecting suspected use of its models to train Grok, according to a New York Times report. Most access reportedly returned within days, but staff training Grok stayed barred. Elon Musk says he cut off access himself over &quot;tainted data.&quot;</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>AI labs increasingly buy from and sell to direct rivals, so access to a key tool can vanish when one suspects the other of copying.</span></div>
+          <div class="sources"><a href="https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report" target="_blank" rel="noopener noreferrer">Seeking Alpha</a><a href="https://www.digitaltrends.com/computing/spacex-used-anthropics-claude-to-train-elon-musks-grok-report-says/" target="_blank" rel="noopener noreferrer">Digital Trends</a><a href="https://finance.yahoo.com/technology/ai/articles/elon-musk-clarifies-cut-off-203857388.html" target="_blank" rel="noopener noreferrer">Yahoo Finance</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="consumer" style="--topic: var(--topic-consumer)">
+      <h2>Consumer Tech <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">California now requires operating systems to ask users&#39; ages at setup</p>
+          <div class="detail">California&#39;s <strong>Digital Age Assurance Act</strong> took effect on <strong>January 1</strong>. Operating systems must ask for a user&#39;s age during setup and pass apps an age bracket, not an exact age. Devices set up earlier have until <strong>July 1, 2027</strong> to get a way to add it.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Apple, Google and Microsoft are all affected, so one state&#39;s law could change how phones and computers are set up well beyond California.</span></div>
+          <div class="sources"><a href="https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1043" target="_blank" rel="noopener noreferrer">CalMatters Digital Democracy</a><a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" target="_blank" rel="noopener noreferrer">The Verge</a></div>
+        </li>
+        <li>
+          <p class="headline">Google raises prices on most Pixel 11 phones by up to $350</p>
+          <div class="detail">Google raised US prices on most <strong>Pixel 11</strong> versions by <strong>$80 to $350</strong>, with the Pro models hit hardest. The cheapest base model stays at <strong>$899</strong>. Google blames &quot;supply realities,&quot; after warning in July that rising memory costs would push phone prices up.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Phones usually get cheaper after launch, so a mid-cycle increase shows the memory shortage is now reaching shoppers directly.</span></div>
+          <div class="sources"><a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike" target="_blank" rel="noopener noreferrer">The Verge</a><a href="https://tech.yahoo.com/phones/articles/most-pixel-11-models-seeing-143000379.html" target="_blank" rel="noopener noreferrer">Yahoo Tech</a></div>
+        </li>
+        <li>
+          <p class="headline">Plaud says an intruder accessed customers&#39; private recordings and AI summaries</p>
+          <div class="detail">AI voice recorder maker <strong>Plaud</strong> says someone accessed recordings, transcripts and AI summaries belonging to some customers. It discovered the breach on <strong>December 15</strong> and disclosed it about two weeks later. Plaud has not said how many people are affected, and says it has no evidence of misuse.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>These gadgets record everyone in the room, so the breach may expose people who never bought one or agreed to its terms.</span></div>
+          <div class="sources"><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener noreferrer">The Verge</a><a href="https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/" target="_blank" rel="noopener noreferrer">9to5Mac</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="business" style="--topic: var(--topic-business)">
+      <h2>Business &amp; Policy <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Trump refuses to sign chip export curbs but lets them become law</p>
+          <div class="detail"><strong>President Trump</strong> reversed his pledge to sign the <strong>Export Controls Modernization Act</strong>, saying he would let it become law without his signature. It was due to take effect on <strong>January 1</strong>. The act bars licenses for advanced AI chip sales to China and other countries of concern.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>The limits now rest on a law rather than White House policy, making them much harder to trade away in talks with Beijing.</span></div>
+          <div class="sources"><a href="https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507" target="_blank" rel="noopener noreferrer">ABC News</a><a href="https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/" target="_blank" rel="noopener noreferrer">CBS News</a><a href="https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill" target="_blank" rel="noopener noreferrer">CNN</a></div>
+        </li>
+        <li>
+          <p class="headline">China&#39;s draft AI law would put &quot;critical AI&quot; under central government control</p>
+          <div class="detail"><strong>China</strong> published a draft AI law that puts systems with a foundational role across industries under central government control. It says AI must stay <strong>under human control at all times</strong> and lets authorities order shutdowns in extreme cases. Foreign companies serving China are covered too. The draft is open for public comment.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>A national AI law from one of the two leading AI powers could shape global rules, and would bind foreign companies operating there.</span></div>
+          <div class="sources"><a href="https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law" target="_blank" rel="noopener noreferrer">PBS News</a><a href="https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers" target="_blank" rel="noopener noreferrer">Tom&#39;s Hardware</a><a href="https://www.techmeme.com/270101/p15#a270101p15" target="_blank" rel="noopener noreferrer">The Guardian via Techmeme</a></div>
+        </li>
+        <li>
+          <p class="headline">Incoming House Speaker Jeffries calls for a pause on advanced AI development</p>
+          <div class="detail"><strong>Hakeem Jeffries</strong>, the incoming speaker of the US House, called for a pause on developing advanced AI models &quot;until we can center the safety of the American people and humanity,&quot; the <strong>Financial Times</strong> reported. It is a call for action, not a bill.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>The speaker largely decides what the House votes on, so an idea once limited to activists now has a powerful backer in Congress.</span></div>
+          <div class="sources"><a href="https://www.techmeme.com/270101/p9#a270101p9" target="_blank" rel="noopener noreferrer">Financial Times via Techmeme</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="swe" style="--topic: var(--topic-swe)">
+      <h2>Software Engineering <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">ChatGPT&#39;s Mac app uploaded developers&#39; code even with privacy settings off</p>
+          <div class="detail">Security firm <strong>Mooth</strong> found that the ChatGPT Mac app sent uncommitted Git changes to <strong>OpenAI</strong> even with training and analytics turned off. Typing &quot;hi&quot; was enough to trigger it. OpenAI blamed a bug introduced in <strong>June</strong>, and says it disabled the feature and never trained on the code.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Unfinished code can contain passwords and trade secrets, so companies may need to check what AI coding tools send rather than trust the settings.</span></div>
+          <div class="sources"><a href="https://www.notebookcheck.net/ChatGPT-Desktop-sent-plaintext-Git-code-to-OpenAI-even-with-training-and-analytics-off.1493159.0.html" target="_blank" rel="noopener noreferrer">Notebookcheck</a><a href="https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/" target="_blank" rel="noopener noreferrer">Digital Trends</a></div>
+        </li>
+        <li>
+          <p class="headline">ConfusedTCP flaw lets remote attackers corrupt memory on default Linux systems</p>
+          <div class="detail"><strong>ConfusedTCP</strong> (CVE-2026-157840) lets an attacker corrupt Linux kernel memory over the network without logging in, on machines running both IPv4 and IPv6. Affected kernels go back to <strong>version 3.6</strong>. Fixes are in Linux <strong>7.4</strong> and newer stable releases, though some distributions were still preparing patches.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Linux runs most servers, and a flaw reachable without a password in default settings puts patching at the top of the January to-do list.</span></div>
+          <div class="sources"><a href="https://www.uptycs.com/resources/threat-bulletins/20261230/cve-2026-157840-confusedtcp-linux-kernel-remote-memory-corruption-via-icmp-error-handling" target="_blank" rel="noopener noreferrer">Uptycs</a><a href="https://nsfocusglobal.com/linux-kernel-tcp-ip-remote-memory-corruption-vulnerability-cve-2026-157840" target="_blank" rel="noopener noreferrer">NSFOCUS</a><a href="https://phoenix.security/confusedtcp-linux-kernel-cve-2026-157840/" target="_blank" rel="noopener noreferrer">Phoenix Security</a></div>
+        </li>
+        <li>
+          <p class="headline">Researchers show how a 26-year-old glibc bug gives local users root on Linux</p>
+          <div class="detail">Security firm <strong>Wakefield</strong> detailed a flaw in <strong>glibc</strong>, the core library used by most Linux distributions, that lets someone with an ordinary account take full control. It demonstrated the attack on <strong>Debian 12</strong>. The fix was published on <strong>December 8</strong> and ships in glibc 2.45, with Debian and Ubuntu updates reported.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>With the method now public, any shared Linux machine that skipped December&#39;s updates is an easier target for attackers who already have a foothold.</span></div>
+          <div class="sources"><a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener noreferrer">Wakefield</a><a href="https://forethreat.com/news/glibc-cve-2026-136270-output-charset-local-root-dec-2026/" target="_blank" rel="noopener noreferrer">Forethreat</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="cloud" style="--topic: var(--topic-cloud)">
+      <h2>Cloud &amp; Infrastructure <span class="count">3 stories</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Oracle reportedly borrows up to $15.7 billion from Broadcom for OpenAI&#39;s chips</p>
+          <div class="detail"><strong>Oracle</strong> arranged to borrow up to <strong>$15.7 billion</strong> from <strong>Broadcom</strong> to buy OpenAI&#39;s Jalapeño chips, which Broadcom helped design, The Information reported. Oracle could then lease them to OpenAI. Separately, the Financial Times says OpenAI plans to sell custom chips to other companies.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Suppliers are now lending customers the money to buy their chips, which spreads the risk if AI demand falls short.</span></div>
+          <div class="sources"><a href="https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026" target="_blank" rel="noopener noreferrer">Quartz</a><a href="https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/" target="_blank" rel="noopener noreferrer">Techzine</a><a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a" target="_blank" rel="noopener noreferrer">Financial Times</a></div>
+        </li>
+        <li>
+          <p class="headline">Lawsuit claims an Nvidia inspector was paid to ignore chips smuggled to China</p>
+          <div class="detail">A former <strong>Super Micro</strong> sales director alleges that an <strong>Nvidia</strong> employee inspecting Asian data centers was paid off to overlook evidence of chips headed to China. The claim, in an amended complaint in San Francisco federal court, is tied to an alleged <strong>$2.5 billion</strong> smuggling scheme. It has not been proven.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Export limits depend on knowing where chips end up, so corrupted inspections would undermine the rules just as Congress tightens them.</span></div>
+          <div class="sources"><a href="https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/" target="_blank" rel="noopener noreferrer">CBS News</a><a href="https://www.newsmax.com/world/globaltalk/nvidia-smuggling-lawsuit/2026/12/30/id/1281182" target="_blank" rel="noopener noreferrer">Newsmax</a></div>
+        </li>
+        <li>
+          <p class="headline">California&#39;s new data center laws start shifting grid costs onto operators</p>
+          <div class="detail">A package of <strong>seven</strong> California data center laws covers power costs, energy reporting, water use and labor. Key rules apply to sites signing new high-voltage grid connection deals from <strong>January 1</strong>. State utility regulators must still work out how operators will cover the costs their demand creates.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>Who pays for AI&#39;s electricity is a national fight, and California&#39;s answer could become a model for protecting household power bills.</span></div>
+          <div class="sources"><a href="https://www.stoel.com/insights/publications/california-governor-signs-data-center-legislation-california-public-utilities-commission-will-address-implementation" target="_blank" rel="noopener noreferrer">Stoel Rives</a><a href="https://www.coxcastle.com/publication-governor-signs-seven-data-center-bills-addressing-energy-and-noise-reporting-water-use-labor-standards-electricity-rates-and-ceqa-review" target="_blank" rel="noopener noreferrer">Cox Castle</a><a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" target="_blank" rel="noopener noreferrer">The Verge</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" id="other" style="--topic: var(--topic-other)">
+      <h2>Other <span class="count">1 story</span></h2>
+      <ul class="items">
+        <li>
+          <p class="headline">Virginia declares a cyber emergency and activates its National Guard</p>
+          <div class="detail"><strong>Virginia</strong> declared a state of emergency over &quot;escalating cyber threats&quot; and activated its <strong>National Guard</strong>, NBC News reported. It is the <strong>fifth state</strong> in December to declare an emergency over cyberattacks or AI threats.</div>
+          <div class="why"><span class="why-label">Why it matters</span><span>States are starting to treat cyberattacks like natural disasters, a sign that ordinary IT defenses are no longer seen as enough.</span></div>
+          <div class="sources"><a href="https://www.techmeme.com/270101/p8#a270101p8" target="_blank" rel="noopener noreferrer">NBC News via Techmeme</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      Sources: Techmeme Ride Home · The Verge · AWS News Blog · Ars Technica · TechCrunch · Techmeme · Hacker News<br />
+      Generated automatically by the tech-brief pipeline &middot; 2027-01-02T06:02:56.852Z
+    </footer>
+  </div>
+</body>
+</html>
